@@ -29,10 +29,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Se debe conservar en un lugar fresco y seco
-- Atún claro ligero en aceite de oliva virgen extra
+- El primer atún claro con la mitad de grasa
 - Mantiene todo su sabor y jugosidad gracias a su toque justo de aceite
 - Adecuado para toda la familia
-- El primer atún claro con la mitad de grasa
+- Atún claro ligero en aceite de oliva virgen extra
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B091V47NBB{{</world>}}

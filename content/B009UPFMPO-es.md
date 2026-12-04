@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Conservar en lugar fresco y seco
-- Listo para consumo
 - Sin conservantes ni colorantes
-- Bajo en grasa
+- Conservar en lugar fresco y seco
 - Elaborado con pescado natural
+- Listo para consumo
+- Bajo en grasa
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B009UPFMPO{{</world>}}

@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Tejido de alto rendimiento
 - Diseño transpirable
+- Tejido de alto rendimiento
 - Ajuste atlético
 
 [🛒 Aquí!!!]({{< param buyurl >}})

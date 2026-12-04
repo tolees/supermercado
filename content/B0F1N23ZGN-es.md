@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Sabor a mantequilla con forma de animales
-- Formato de 90 gramos, optimo tanto para compartir como para comer de manera individual
 - Aperitivo de maíz
+- Formato de 90 gramos, optimo tanto para compartir como para comer de manera individual
 - Vuelve la marca Matutano, para traer memorias y nuevos productos para toda la familia
 
 [🛒 Aquí!!!]({{< param buyurl >}})

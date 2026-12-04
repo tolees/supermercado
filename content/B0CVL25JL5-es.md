@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Duration: 10.0 unknown_modifier
 - Material feature: Hipoalergénico
-- Product benefit: Delineador de ojos intenso y duradero probado oftalmológicamente
+- Duration: 10.0 unknown_modifier
 - Special feature: Mezclable
+- Product benefit: Delineador de ojos intenso y duradero probado oftalmológicamente
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CVL25JL5{{</world>}}

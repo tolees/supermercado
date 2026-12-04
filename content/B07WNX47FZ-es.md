@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Mantener en un lugar fresco y seco
-- Multipack con una selección de productos Haribo
 - Surtido de golosinas
 - Ideal para fiestas de cumpleaños y para compartir entre amigos
+- Multipack con una selección de productos Haribo
 - Varias formas y sabores
 
 [🛒 Visítala!!!]({{< param buyurl >}})

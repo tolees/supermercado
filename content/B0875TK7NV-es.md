@@ -32,8 +32,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 - Composición: Guaraná 30mg, Té verde 37.5mg, Diente de león 27mg, Cola de Caballo 67.5mg, Ulmaria 54mg, Hibiscus 30mg, Rabos de Cereza 22.5mg y Alcachofa 23.3mg.
 - AQUILEA Quemagrasas 15 Sticks Solubles Sabor Fresa - Para Favorecer a la Quema de Grasa - Complemento Alimenticio
 - No recomendado a menores de 12 años. No recomendado en caso de tratamiento concomitante con diuréticos. Contiene cafeína.
-- Complemento alimenticio que ayuda a la quema de grasa.
 - Uriach Consumer Healthcare, S.L. Av. Camin Reial, 51-57 08184 Palau-solità i Plegamans (Barcelona)
+- Complemento alimenticio que ayuda a la quema de grasa.
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0875TK7NV{{</world>}}

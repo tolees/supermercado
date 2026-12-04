@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Acabado ultrabrillante, brillante y fragancia afrutada
-- Fácil de aplicar gracias a la punta biselada del aplicador
-- Decimos no a las pruebas en animales. Cosnova está listado internacionalmente con essence y CATRICE en PETA Alemania, así como PETA.
-- Un color, brillante, brillante, radiantemente fresco
-- Textura no adhesiva
 - Vegano, sin alcohol, parabenos, partículas microplásticas, sin nanopartículas, sin gluten, sin acetona
+- Acabado ultrabrillante, brillante y fragancia afrutada
+- Decimos no a las pruebas en animales. Cosnova está listado internacionalmente con essence y CATRICE en PETA Alemania, así como PETA.
+- Fácil de aplicar gracias a la punta biselada del aplicador
+- Textura no adhesiva
+- Un color, brillante, brillante, radiantemente fresco
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0B8ZG4QQF{{</world>}}

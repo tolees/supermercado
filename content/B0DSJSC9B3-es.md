@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Crema multifuncional con color: protege, perfecciona e hidrata la piel
+- Dermatológicamente testado, no comedogénico
 - Fórmula enriquecida con extracto de Crambé marítima, con propiedades energizantes y protectoras
 - Una vez aplicada, su textura se vuelve fresca y suave como si se tratase de una segunda piel, con una cobertura modulable de ligera a media y con un acabado terso y natural
-- Dermatológicamente testado, no comedogénico
 - Contiene factor de protección SPF 30, para proteger la piel de los rayos UVB
 
 [🛒 Aquí!!!]({{< param buyurl >}})

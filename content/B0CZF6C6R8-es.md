@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Sérum anti encrespamiento
-- Para reducir la fragilidad del cabello
-- Para cabello largo
 - La siguiente información se aplica a cada unidad del paquete
+- Sérum anti encrespamiento
+- Para cabello largo
+- Para reducir la fragilidad del cabello
 - Todo tipo de cabello
 
 [🛒 Aquí!!!]({{< param buyurl >}})

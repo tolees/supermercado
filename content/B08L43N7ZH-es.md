@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- De textura crujiente
 - Ideal para compartir
+- Con sabor Original
 - Hecho de maíz
 - Conservar en un lugar fresco y seco
-- De textura crujiente
-- Con sabor Original
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B08L43N7ZH{{</world>}}

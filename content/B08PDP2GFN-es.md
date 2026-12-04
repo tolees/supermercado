@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Proporciona un alto impacto de color
-- Crea una película elástica
-- Delineador deslizante para un look de duración
 - Resistente al agua
+- Delineador deslizante para un look de duración
+- Crea una película elástica
+- Proporciona un alto impacto de color
 - Para definir y exaltar los ojos
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Almacenar en un lugar fresco
-- Zumo de naranja sin pulpa
-- Una vez abierto el envase, conservar en el frigorífico
-- 100 % zumo de naranja
 - Agitar antes de servir
+- 100 % zumo de naranja
+- Zumo de naranja sin pulpa
+- Almacenar en un lugar fresco
+- Una vez abierto el envase, conservar en el frigorífico
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B01DUWB6HU{{</world>}}

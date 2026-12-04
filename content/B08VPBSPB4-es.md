@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- La combinación óptima, lo mejor del mar y lo mejor de la tierra
 - Cuida tu ingesta de sal sin renunciar al sabor
 - Atún claro en aceite de oliva bajo en sal
-- Tu nueva forma de consumir atún gracias al nuevo envase Vuelca Fácil
-- La combinación óptima, lo mejor del mar y lo mejor de la tierra
 - Se debe conservar en un lugar fresco y seco
+- Tu nueva forma de consumir atún gracias al nuevo envase Vuelca Fácil
 - Adecuado para toda la familia
 
 [🛒 Comprar!!!]({{< param buyurl >}})

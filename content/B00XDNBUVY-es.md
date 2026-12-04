@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Atún claro en aceite de oliva La Española
-- Pensado para los amantes del aceite de oliva
 - Se debe conservar en un lugar fresco y seco
-- Adecuado para toda la familia
+- Atún claro en aceite de oliva La Española
 - La combinación óptima, lo mejor del mar y lo mejor de la tierra
+- Adecuado para toda la familia
+- Pensado para los amantes del aceite de oliva
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B00XDNBUVY{{</world>}}

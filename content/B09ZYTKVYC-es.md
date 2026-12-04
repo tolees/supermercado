@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Color intenso
-- Comodidad
 - Larga duración, hasta 8h
 - Tecnología Color Protect para un color inalterable
 - Textura cremosa y suave
+- Color intenso
+- Comodidad
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B09ZYTKVYC{{</world>}}

@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Nariz: compleja, frutos secos, taninos de vino, roble
 - Acabado de larga duración
+- Nariz: compleja, frutos secos, taninos de vino, roble
 - Color: ámbar brillante
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Ingredientes: Granito de ALMEDRA
 - Alérgenos: Contiene almendra. Puede contener trazas de cacahuetes, de otros frutos de cáscara, soja, leche y derivados.
-- País de Origen: España/USA
 - Conservar en lugar limpio, fresco y seco. Mantener alejado de la acción de la luz solar.
+- País de Origen: España/USA
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B091FZV9S6{{</world>}}

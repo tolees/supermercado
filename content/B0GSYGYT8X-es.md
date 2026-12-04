@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Protege de la sudoración y el olor
 - Tiene un aroma bien equilibrado de los cítricos y la energía de salvia y la albahaca
-- Antitranspirante en aerosol Rexona Men
 - Protección para 48 horas
+- Protege de la sudoración y el olor
+- Antitranspirante en aerosol Rexona Men
 - La siguiente información se aplica a cada unidad del paquete
 
 [🛒 Aquí!!!]({{< param buyurl >}})

@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Especialmente suave para la piel, sin perfume ni alcohol
 - Limpia, refresca e hidrata
+- Especialmente suave para la piel, sin perfume ni alcohol
 - Fórmula con ingredientes de origen 100% natural
 - Elimina el maquillaje impermeable y el rimel, y limpia la piel
 - Adecuado para el uso diario

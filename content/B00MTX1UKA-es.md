@@ -28,13 +28,13 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Dyc 5 + miniatura dyc 8
-- Procedencia: spain
-- Contenido de alcohol (alc/vol.): 40.0 percent by volume
 - Tipo de alcohol: Gift Baskets Spirits
-- Marca dyc 5
 - Tipo de alcohol: gift baskets spirits
+- Contenido de alcohol (alc/vol.): 40.0 percent by volume
 - 1000 ml
+- Procedencia: spain
+- Dyc 5 + miniatura dyc 8
+- Marca dyc 5
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B00MTX1UKA{{</world>}}

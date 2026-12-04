@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Bebida de vino
-- Vermouth con un perfil equilibrado entre lo dulce y lo salado
 - Beber con moderación
+- Vermouth con un perfil equilibrado entre lo dulce y lo salado
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CBK4QQFJ{{</world>}}

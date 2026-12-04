@@ -30,8 +30,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - Fuente natural de cálcio
 - Comida para bebés
-- Contienen 0% azúcares añadidos
 - Yogures con plátano y melocotón
+- Contienen 0% azúcares añadidos
 - Adecuado desde los 6 meses
 
 [🛒 Aquí!!!]({{< param buyurl >}})

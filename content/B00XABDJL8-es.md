@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Geles dulces
-- Irresistible sabor a fresa
 - Deliciosas piezas en forma de lengua recubierto de pica
+- Irresistible sabor a fresa
+- Geles dulces
 - Apto para veganos
 - Gran sabor
 

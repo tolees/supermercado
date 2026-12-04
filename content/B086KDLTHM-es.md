@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Listerine Mentol Enjuague Bucal Sin Alcohol Menta Suave Pack de 2 x 1 L | Colutorio sin alcohol Para un aliento fresco duradero Protección completa para tu salud oral diaria Para uso diario'
-date: 2026-12-02 19:17:50
+date: 2026-12-03 22:17:11
 image: 'https://m.media-amazon.com/images/I/519J2J9b3CL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B086KDLTHM/?tag=tolees-21'
 descuento: '14.78'
-average: '10.231838565022155'
+average: '10.243911111110847'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

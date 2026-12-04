@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Libre de grasa animal o industrial
+- Uso diario
 - En su composición incluye aceite de olea europea
 - Jabón elaborado de forma natural
-- Uso diario
 - Con propiedades calmantes y nutritivas
-- Libre de grasa animal o industrial
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B00V6ASCB2{{</world>}}

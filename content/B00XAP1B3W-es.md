@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Deliciosas piezas de regaliz enrolladas en forma de disco
-- De distintos colores y sabores con un toque ácido
 - Conservar en lugar fresco y seco
 - Geles dulces
+- De distintos colores y sabores con un toque ácido
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B00XAP1B3W{{</world>}}

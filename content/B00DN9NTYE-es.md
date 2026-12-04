@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - ETIQUETAS: Este producto es apto para celíacos y, además, está libre de alérgenos
-- HIGIENE PERSONAL. Están libres de grasa animal o industrial
+- MODO DE USO: Humedecer la pastilla con agua y aplicar sobre la zona deseada
 - PROPIEDADES: Indicado para todo tipo de pieles
 - Desmaquillante en formato sólido, libre de grasa animal o industrial, formulado con proteínas de leche. Es un excelente limpiador y exfoliante para eliminar a fondo las impurezas generadas por los maquillajes
-- MODO DE USO: Humedecer la pastilla con agua y aplicar sobre la zona deseada
+- HIGIENE PERSONAL. Están libres de grasa animal o industrial
 - BENEFICIOS: Ayuda a eliminar restos e impurezas causados por el maquillaje y otros tratamientos
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Envasado en Polonia
-- Conservar en un lugar fresco y seco
-- Este envase contiene 15 porciones
 - Apto para dietas vegetarianas
+- Conservar en un lugar fresco y seco
 - Una mezcla de cereales con fruta deshidratada, chips de coco deshidratado con azúcar y avellanas
+- Este envase contiene 15 porciones
+- Envasado en Polonia
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0B9NJS9KJ{{</world>}}

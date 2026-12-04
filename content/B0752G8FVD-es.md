@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Fórmula con proteínas de seda que ayuda a hidratar los labios
+- El color se desliza suavemente a través de los labios
 - Fácil de aplicar
 - Color intenso, sensación aterciopelada
-- El color se desliza suavemente a través de los labios
+- Fórmula con proteínas de seda que ayuda a hidratar los labios
 - Barra de labios con hidratación y acabado matte satinado
 
 [🛒 Aquí!!!]({{< param buyurl >}})

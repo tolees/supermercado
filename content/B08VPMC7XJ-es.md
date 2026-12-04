@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Calvo Atún Claro en Aceite de Oliva Virgen Extra Pack3 x 65g'
-date: 2026-12-01 12:46:28
+date: 2026-12-03 22:05:43
 image: 'https://m.media-amazon.com/images/I/419btwBc6hL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B08VPMC7XJ/?tag=tolees-21'
 descuento: '0.00'
-average: '3.9554666666666676'
+average: '3.9693506493506501'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

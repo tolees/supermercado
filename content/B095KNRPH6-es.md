@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Ideal para cualquier momento del día
 - Una vez abierto, consevar en el frigorifico
-- Contiene fibra y vitaminas
 - El producto tiene una nueva receta
 - Lista para servir
+- Contiene fibra y vitaminas
+- Ideal para cualquier momento del día
 - Está hecho con ingredientes frescos y naturales
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

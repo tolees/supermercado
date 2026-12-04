@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Eucerin Anti-Pigment Gel Limpiador facial 400 ml gel antimanchas para una piel de aspecto renovado y radiante al instante exfoliante facial para reducir las manchas oscuras'
-date: 2026-12-02 13:10:05
+date: 2026-12-04 09:05:41
 image: 'https://m.media-amazon.com/images/I/31V63zkTBVL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0DV9RFP1P/?tag=tolees-21'
 descuento: '32.31'
-average: '15.307777777777778'
+average: '15.475999999999999'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

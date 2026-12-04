@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- un producto practico
 - perfecto para coberturas, rellenos de chocolate y chocolate a la taza.
 - Perfecto para coberturas, rellenos de chocolate y chocolate a la taza.
 - fácil de usar
+- un producto practico
 - Producto de alta calidad
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

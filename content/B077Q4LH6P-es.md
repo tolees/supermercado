@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Fuerte y absorbente
 - Tejido estampado blanco
-- 60 hojas por rollo
 - Paquete de 3 rollos
+- Fuerte y absorbente
+- 60 hojas por rollo
 - 14,4 m por rollo
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

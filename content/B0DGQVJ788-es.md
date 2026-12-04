@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Fórmula ligera y modulable
 - De larga duración; definir; fácil de retirar; natural
 - Acabado mate de larga duración
 - Para una tez cálida perfecta
-- Fórmula ligera y modulable
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DGQVJ788{{</world>}}

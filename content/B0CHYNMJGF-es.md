@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Oftalmológicamente testado
 - Su minicepillo de Hytrel permite una definición extraordinaria
-- Modulando las capas de aplicación, se puede conseguir un resultado a medida
-- Tiene una fórmula enriquecida con aceite de argán para lucir unas pestañas suaves
 - Su textura extracremosa envuelve las pestañas en un intenso color negro
+- Oftalmológicamente testado
+- Tiene una fórmula enriquecida con aceite de argán para lucir unas pestañas suaves
+- Modulando las capas de aplicación, se puede conseguir un resultado a medida
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CHYNMJGF{{</world>}}

@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Ideal como regalo
-- Notas de nogal y frutos pasificados
+- De color topacio, con reflejos caoba y oro viejo
 - Envejecimiento en barricas de roble con el método solera
 - Notas aromáticas e intenso
-- De color topacio, con reflejos caoba y oro viejo
+- Ideal como regalo
+- Notas de nogal y frutos pasificados
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B00AATCZPE{{</world>}}

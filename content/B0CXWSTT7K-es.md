@@ -30,8 +30,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - Fórmula limpia y vegana.
 - Textura rica y suave.
-- Aplicador único XXL.
 - Efecto labios rellenos.
+- Aplicador único XXL.
 - Enriquecida con ácido hialurónico y escualeno.
 
 [🛒 Visítala!!!]({{< param buyurl >}})

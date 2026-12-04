@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Colgate Triple Acción Pasta de Dientes 6x75ml | Protección Anticaries Dientes Blancos y Aliento Fresco'
-date: 2026-11-20 13:18:36
+date: 2026-12-03 18:06:50
 image: 'https://m.media-amazon.com/images/I/51gxMJl5UKL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CBKDDMPF/?tag=tolees-21'
 descuento: '8.65'
-average: '7.9379710144927662'
+average: '7.9377142857142982'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

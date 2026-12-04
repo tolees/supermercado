@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Ideal para agregar su propio aroma favorito, como regalo para otras personas, etc.
+- Derretir y Verter Jabón Base Leche de Cabra - 1Kg
 - Base Vegetal
 - Biodegradable
-- Derretir y Verter Jabón Base Leche de Cabra - 1Kg
+- Ideal para agregar su propio aroma favorito, como regalo para otras personas, etc.
 - Libre de parabeno
 
 [🛒 Comprar!!!]({{< param buyurl >}})

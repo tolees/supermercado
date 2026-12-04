@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Davidoff Cool Water Eau de Toilette para Mujer | Fragancia floral almizclada con melón jugoso lirio del valle y almizcle colonia fresca y delicada con una suave elegancia.'
-date: 2026-11-28 19:56:31
+date: 2026-12-03 19:51:06
 image: 'https://m.media-amazon.com/images/I/31QNsgk6AaL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0GVK76YW2/?tag=tolees-21'
 descuento: '12.01'
-average: '27.945'
+average: '26.831428571428575'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

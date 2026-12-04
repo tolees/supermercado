@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- La película super flexible permite conseguir capa tras capa un volumen espectacular sin apelmazar las pestañas
 - Máscara de pestañas que aporta un volumen intenso y pestañas más largas sin grumos
 - Fórmula ultra negra de larga duración
-- La película super flexible permite conseguir capa tras capa un volumen espectacular sin apelmazar las pestañas
 - Cepillo de fibra en zigzag, con micro espacios para acumular fórmula y cargar al máximo
 - Enriquecida con colágeno
 

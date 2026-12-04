@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Sin colorantes ni aromas artificiales
 - Avena tostada en crujientes granolas con fruta deshidratada y frutos secos
 - La siguiente información se aplica a cada unidad del paquete
-- Sin colorantes ni aromas artificiales
 - Con cereales integrales
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

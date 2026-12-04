@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Fórmula de aceite de ducha sin microplásticos
-- Contiene un 55 % de aceites naturales de cuidado
-- La botella está hecha de plástico 100 % reciclado
 - pH respetuoso con la piel
+- La botella está hecha de plástico 100 % reciclado
 - Aceite de ducha de cuidado intensivo, también adecuado para pieles secas
+- Contiene un 55 % de aceites naturales de cuidado
 - Aceite de limpieza corporal dermatológicamente probado
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

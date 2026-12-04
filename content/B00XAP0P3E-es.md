@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Sabor a tutti-frutti
 - Caramelos de goma
 - Conservar en lugar fresco y seco
 - Deliciosas piezas en forma de delfines azules
+- Sabor a tutti-frutti
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B00XAP0P3E{{</world>}}

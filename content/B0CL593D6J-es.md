@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Aporta un delicioso y cálido aroma que refresca tu día
 - Con Axe Eau de Toilette Dark Temptation vuélvete tan irresistible como el chocolate
 - Aplícatelo cuando quieras y destaca entre la multitud
 - Axe Eau de Toilette Dark Temptation 100 ml
+- Aporta un delicioso y cálido aroma que refresca tu día
 - Es una fragancia ganadora que añade un último toque a tu estilo desenfadado
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

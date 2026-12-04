@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Adecuado para preparar postres
+- Se pueden endulzar bebidas frías o calientes
+- Fácil de usar
 - Es un producto vegano
 - Edulcorante de mesa a base de eritritol ecológico
-- Adecuado para preparar postres
-- Fácil de usar
-- Se pueden endulzar bebidas frías o calientes
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0BGHXLPV3{{</world>}}

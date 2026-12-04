@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- De color oro brillante
-- Aroma es afrutado con un toque veraniego
 - Sabor con un equilibrio delicado y fuertes notas de piña
+- Aroma es afrutado con un toque veraniego
 - El roble americano le aporta toques de vainilla que le otorgan su particular sabor
 - Se recomienda servir solo o con hielo en un vaso de cristal ancho
+- De color oro brillante
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B00CKL4R24{{</world>}}

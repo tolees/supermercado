@@ -28,16 +28,16 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Siempre siga las instrucciones del fabricante de cafetera.
-- Empaquetado en Bélgica.
-- Vainas de café crema 100% arábica
-- Rico y suave, con finas notas afrutadas
-- Embalado bajo atmósfera protectora.
-- Grosor: 3/5
-- Adecuado para una dieta vegetariana y vegana.
-- Rainforest Alliance Certified: el café que obtenemos para este producto es Rainforest Alliance Certificado, lo que significa que no solo sabe bien, sino que también es bueno. Con cada taza apoyarás a cientos de agricultores y sus familias en todo el mundo y también harás algo bueno para la selva tropical. Buen café para una buena causa.
-- 36 almohadillas
 - Senseo no está asociado con Amazon.
+- Rico y suave, con finas notas afrutadas
+- Adecuado para una dieta vegetariana y vegana.
+- Siempre siga las instrucciones del fabricante de cafetera.
+- 36 almohadillas
+- Embalado bajo atmósfera protectora.
+- Vainas de café crema 100% arábica
+- Empaquetado en Bélgica.
+- Rainforest Alliance Certified: el café que obtenemos para este producto es Rainforest Alliance Certificado, lo que significa que no solo sabe bien, sino que también es bueno. Con cada taza apoyarás a cientos de agricultores y sus familias en todo el mundo y también harás algo bueno para la selva tropical. Buen café para una buena causa.
+- Grosor: 3/5
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B09G36VTDZ{{</world>}}

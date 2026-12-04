@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Deja un aliento fresco
 - No contiene azúcar
-- De textura dura
 - Con un embalaje práctico y fácil de transportar
+- Deja un aliento fresco
+- De textura dura
 - Con un fresco sabor a eucalipto
 
 [🛒 Aquí!!!]({{< param buyurl >}})

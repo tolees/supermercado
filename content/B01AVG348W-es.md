@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Adecuado para regalar
 - Fragancia agradable
+- Adecuado para regalar
 - Producto de calidad óptima
 
 [🛒 Aquí!!!]({{< param buyurl >}})

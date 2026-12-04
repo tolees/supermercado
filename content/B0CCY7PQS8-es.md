@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'COOSUR - Aceite de Oliva Virgen Extra Hojiblanca 3 Litros'
-date: 2026-11-01 20:52:30
+date: 2026-12-03 08:55:28
 image: 'https://m.media-amazon.com/images/I/41DY+4TMh3L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CCY7PQS8/?tag=tolees-21'
 descuento: '18.09'
-average: '21.7164705882354'
+average: '21.418333333333433'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

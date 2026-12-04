@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - Nota de cata (nariz): Aromas a melocotón blanco, manzana verde, melon, con notas tropicales
 - Varietales: Airén, Chardonnay, Macabeo, Parellada, Xarel·lo
-- Consumir bien frío, a temperatura entre 6-8º
 - Espumoso bajo en alcohol
+- Consumir bien frío, a temperatura entre 6-8º
 - Nota de cata (boca): En boca, Podemos encontrar un final a lima limón, y un buen balance entre acidez y burbuja fina
 
 [🛒 Comprar!!!]({{< param buyurl >}})

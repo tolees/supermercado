@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Lápiz de ojos resistente al agua de color vibrante
 - Textura ultra suave enriquecida con vitamina E y con aceite de joboba
 - Disponible en 3 acabados: semi mate, brillante y metalizado
+- Lápiz de ojos resistente al agua de color vibrante
 - Puede utilizarse como liner o sombra de ojos
 - Fórmula resistene al agua a prueba de roces
 

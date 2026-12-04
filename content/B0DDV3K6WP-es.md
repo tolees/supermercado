@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Leche y miel: gel de ducha hidratante y cuidado para uso diario
-- Dermatológicamente probado: apto para todo tipo de piel
 - 2 gel de ducha de 500 ml
+- Dermatológicamente probado: apto para todo tipo de piel
 - Modo de empleo: aplicar gel en las palmas húmedas o una esponja, masajear y luego enjuagar
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Sencillo y sabroso
-- Puede contener trazas de pescado, huevos, crustáceos, apio, moluscos, mostaza, sésamo
 - Listo en 3 minutos
-- Conservar en lugar fresco y seco, protegido de la luz
+- Sencillo y sabroso
 - Plato de inspiración asiática
+- Puede contener trazas de pescado, huevos, crustáceos, apio, moluscos, mostaza, sésamo
+- Conservar en lugar fresco y seco, protegido de la luz
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B071ZMQ7QN{{</world>}}

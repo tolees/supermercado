@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- nan perfume duradero con calidad garantizada.
-- Presentación compacta de alta calidad, fácil de usar y llevar contigo.
 - Disfruta de una experiencia de frescura con cada aplicación.
 - Ideal para uso diario, aporta comodidad inmediata.
+- nan perfume duradero con calidad garantizada.
+- Presentación compacta de alta calidad, fácil de usar y llevar contigo.
 - nan Little Unicorn Con Maquillaje Maleta Infantil 1Un – Other Beauty auténtico y reconocido.
 
 [🛒 Comprar!!!]({{< param buyurl >}})

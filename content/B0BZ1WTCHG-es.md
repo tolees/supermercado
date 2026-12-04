@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Fuente de fibra
-- Sin aceite de palma y sin conservantes ni colorantes artificiales
 - Un snack para fiestas y cumpleaños
+- Sin aceite de palma y sin conservantes ni colorantes artificiales
 - Snacks horneados con ingredientes naturales
+- Fuente de fibra
 - Elaborados con tomate y orégano
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

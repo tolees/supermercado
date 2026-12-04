@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Fabricado con 4 generación de conocimientos y experiencia de Tea Master.
 - Té verde
+- Ahmad Tea Green Té verde , hojas sueltas 500g
+- Fabricado con 4 generación de conocimientos y experiencia de Tea Master.
 - 500 g de té verde suelto
 - Té suelto de calidad exclusiva
-- Ahmad Tea Green Té verde , hojas sueltas 500g
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B00GRS0C6G{{</world>}}

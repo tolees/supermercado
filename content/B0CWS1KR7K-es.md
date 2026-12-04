@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- 🍃 Snack saludable: perfecto para llevar al trabajo, al gym o disfrutar entre comidas.
-- 🧘‍♀️ Bienestar en cada bocado: antioxidantes y nutrientes esenciales para cuerpo y mente.
 - 💪 Energía al instante: una rica fuente de proteínas, fibra y grasas saludables para recargar tu día.
+- 🧘‍♀️ Bienestar en cada bocado: antioxidantes y nutrientes esenciales para cuerpo y mente.
+- 🍃 Snack saludable: perfecto para llevar al trabajo, al gym o disfrutar entre comidas.
 - 🥜 Variedad irresistible: mezcla de nueces, almendras, avellanas, pasas y más. ¡El equilibrio perfecto de sabor y textura!
 - 🌿 100% natural y fresco: sin conservantes, sin azúcar añadida, solo ingredientes de la mejor calidad.
 

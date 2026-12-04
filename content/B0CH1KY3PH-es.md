@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Acabado Smokey
 - Aplica con su aplicador automático donde desees
+- Acabado Smokey
 - Lápiz de ojos efecto tatuaje semi-permanente
 - La siguiente información se aplica a cada unidad del paquete
 - Tattoo Liner Smokey viene con un sacapuntas incorporado dentro de la esponja difuminadora

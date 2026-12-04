@@ -30,9 +30,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - El elegante frasco rectangular se inspira en el estilo contemporáneo
 - Emprende un viaje global por la moda con la Fashion Collection de Prêt à Porter: ¿qué ciudad visitarás primero?
-- Una fragancia seductora que evoca el romanticismo de la ciudad de la luz
 - Prêt à Porter, The Fashion Collection, PARIS Eau de Parfum para mujer, 100ml
 - Un exquisito acorde de macaroon Isphahan rosado y afrutado desvela una sofisticada firma amaderada almizclada con toques ambarinos
+- Una fragancia seductora que evoca el romanticismo de la ciudad de la luz
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DCW5NS15{{</world>}}

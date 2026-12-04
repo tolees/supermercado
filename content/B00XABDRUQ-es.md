@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Modelo 0001653
 - Geles dulces
 - Irresistible sabor a fresa
+- Modelo 0001653
 - Deliciosas piezas en forma de spaghetti
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

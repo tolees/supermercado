@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Espuma con cinco acciones
 - Con activo hidratante
+- Espuma con cinco acciones
 - Extracto de bambú
-- Rizos vivos y elásticos
 - La siguiente información se aplica a cada unidad del paquete
+- Rizos vivos y elásticos
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DRY124YH{{</world>}}

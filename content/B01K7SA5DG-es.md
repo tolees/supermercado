@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Protege contra la corrosión del cristal
 - Mantiene el brillo de la vajilla lavado tras lavado
 - Finish Gel para el lavavajillas con su rápida disolución aporta la limpieza y el brillo que necesitas
-- Protege contra la corrosión del cristal
 - Gracias a su fácil disolución, ofrece resultados increíbles incluso en ciclos cortos.
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

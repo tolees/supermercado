@@ -29,12 +29,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Sopa sin glutamato
-- Es una deliciosa sopa deshidratada de fideos, setas y coco con auténtico sabor oriental
-- Sopa sin conservantes
-- Sopa elaborada sin colorantes
-- La siguiente información se aplica a cada unidad del paquete
 - Sopa Deshidratada Thai 69g
+- La siguiente información se aplica a cada unidad del paquete
 - Sopa elaborada con ingredientes procedentes de agricultura sostenible
+- Es una deliciosa sopa deshidratada de fideos, setas y coco con auténtico sabor oriental
+- Sopa elaborada sin colorantes
+- Sopa sin conservantes
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DP4X29Y2{{</world>}}

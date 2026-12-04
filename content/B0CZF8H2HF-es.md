@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- La siguiente información se aplica a cada unidad del paquete
-- 99% de pureza, protección 100% mejor contra los depósitos de cal vs no usar la sal Finish
 - Llena el depósito de sal siguiendo las instrucciones del fabricante, comprobando el nivel de sal y manteniéndolo lleno
-- Mejora el rendimiento del lavavajillas y lo protege de los efectos negativos que provoca el agua dura
 - Finish Sal para el lavavajillas previene las marcas de cal y ablanda el agua
+- 99% de pureza, protección 100% mejor contra los depósitos de cal vs no usar la sal Finish
+- Mejora el rendimiento del lavavajillas y lo protege de los efectos negativos que provoca el agua dura
 - Finish es la marca recomendada por los principales fabricantes de lavavajillas
+- La siguiente información se aplica a cada unidad del paquete
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CZF8H2HF{{</world>}}

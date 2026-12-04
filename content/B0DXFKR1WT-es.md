@@ -29,10 +29,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Caja de 20 sticks de caramelos, práctico formato bolsillo
-- Conservar en lugar fresco y seco
-- Un consumo excesivo puede producir efectos laxantes
 - Caramelos duros refrescantes sin azúcar
+- Un consumo excesivo puede producir efectos laxantes
 - Su intenso frescor y sabor te ayudará a refrescarte en cualquier momento del día
+- Conservar en lugar fresco y seco
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DXFKR1WT{{</world>}}

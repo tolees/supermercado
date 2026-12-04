@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Ideal como regalo
-- Listo para servir
 - El sabor miel, vainilla, caramelo
-- De color marrón dorado ​
 - Aroma de flores
+- Ideal como regalo
+- De color marrón dorado ​
+- Listo para servir
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B00E0EV3DU{{</world>}}

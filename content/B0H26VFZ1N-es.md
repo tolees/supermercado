@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Spontex Megamax Estropajos de Esponja | Esponjas XL para Lavar Platos | 20 Paquetes de 5 Unidades 100 en Total'
-date: 2026-10-10 15:38:50
+date: 2026-12-03 21:45:48
 image: 'https://m.media-amazon.com/images/I/41V9eCnv9KL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

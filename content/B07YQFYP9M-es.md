@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Fórmula nutritiva para la limpieza diaria de manos
 - Deja la piel hidratada
 - Ayudan a retener los niveles naturales de humedad de la piel
-- Fórmula nutritiva para la limpieza diaria de manos
 - Cuida eficazmente las manos y elimina la suciedad y los gérmenes
 
 [🛒 Comprar!!!]({{< param buyurl >}})

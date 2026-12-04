@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Irresistible sabor a fresa
 - Ideales para compartir
 - Conservar en lugar fresco y seco
 - Regaliz rojo en forma de disco desenrrollable
+- Irresistible sabor a fresa
 - Un snack para niños y adultos también
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

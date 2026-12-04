@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Compatibilidad con la piel dermatológicamente probada
-- Crema universal, ideal para la vida cotidiana en cualquier situación en la que la piel lo necesite
 - Crema hidratante para toda la familia
+- Crema universal, ideal para la vida cotidiana en cualquier situación en la que la piel lo necesite
 - Crema corporal y facial sin conservantes
 - Cuidado intensivo y protección para todo tipo de pieles
 

@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Barritas sin aromas y conservantes artificiales
-- Están ricas en fibra
 - Barritas de cereales integrales con frutos rojos
 - Con un sabor dulce y textura crujiente
+- Están ricas en fibra
 - Ideales como snack
 
 [🛒 Aquí!!!]({{< param buyurl >}})

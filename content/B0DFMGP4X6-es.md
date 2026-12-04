@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Nutrición diaria equilibrada y completa
 - Glucosamina y condroitina para el apoyo de las articulaciones
-- Formato de croqueta ideal para perros de todos los tamaños
 - Prebióticos para el bienestar de la microbiota intestinal
+- Formato de croqueta ideal para perros de todos los tamaños
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DFMGP4X6{{</world>}}

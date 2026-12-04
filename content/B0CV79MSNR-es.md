@@ -30,14 +30,14 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - Cuenta con un aplicador metálico redondo que masajea suavemente la zona de debajo de los ojos, lo que ayuda a reducir la apariencia de las bolsas y suaviza el aspecto de la piel al mismo tiempo que proporciona una sensación refrescante.
 - Este corrector de textura cremosa y cobertura total se difumina perfectamente y cubre por completo las imperfecciones y las ojeras, dejando un acabado luminoso y natural.
-- El sérum corrector 2 en 1 Bourjois Healthy Mix combina la cobertura de un corrector con el poder de un sérum para el contorno de los ojos.
-- Su fórmula vegana, formulada con un 84 % de ingredientes de origen natural, está enriquecida con extracto de arándano para potenciar la producción de colágeno y reducir las líneas de expresión y las arrugas semana tras semana.
+- Contiene mezcla de cafeína con propiedades antioxidantes
 - Ilumina, refresca y proporciona un efecto lifting instantáneo en la zona de debajo de los ojos.
-- Sérum corrector de la gama Healthy Mix de Bourjois, cuida la piel con una mezcla saludable de vitaminas C, E y B5
 - Fórmula es limpia y vegana
 - Hecha con un 80% de ingredientes naturales
-- Contiene mezcla de cafeína con propiedades antioxidantes
+- Sérum corrector de la gama Healthy Mix de Bourjois, cuida la piel con una mezcla saludable de vitaminas C, E y B5
+- Su fórmula vegana, formulada con un 84 % de ingredientes de origen natural, está enriquecida con extracto de arándano para potenciar la producción de colágeno y reducir las líneas de expresión y las arrugas semana tras semana.
 - Ayuda a afinar las lineas de expresión
+- El sérum corrector 2 en 1 Bourjois Healthy Mix combina la cobertura de un corrector con el poder de un sérum para el contorno de los ojos.
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CV79MSNR{{</world>}}

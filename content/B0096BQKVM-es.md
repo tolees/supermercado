@@ -30,9 +30,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Para el cabello: Normal
 - Productos de belleza y el cuidado personal
+- Tipo de producto Agua de perfume
 - Dolce & Gabbana es un nombre de marca reconocido
 - Marca Dolce Gabbana
-- Tipo de producto Agua de perfume
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0096BQKVM{{</world>}}

@@ -30,9 +30,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - El color es ámbar claro
 - Apto como regalo para una ocasión especial
+- Se puede servir solo o como base para cócteles
 - En la boca es ligero, agradable, dulce
 - Conservar en un lugar fresco y seco
-- Se puede servir solo o como base para cócteles
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B001TOEMYQ{{</world>}}

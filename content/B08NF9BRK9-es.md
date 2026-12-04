@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Sin amoniaco
 - Cero daño
 - Duración de 4 a 5 lavados
 - Mascarilla que deposita particulas de color para mantener o transformar tu color en casa.
+- Sin amoniaco
 - Coloración temporal
 
 [🛒 Comprar!!!]({{< param buyurl >}})

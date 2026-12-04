@@ -28,13 +28,13 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- El embalaje puede variar
+- Alto contenido de fibra
+- Envasado en atmósfera protectora para mantener su frescura
+- Conservar en un lugar fresco y seco. Una vez abierto, volver a cerrar herméticamente y conservar refrigerado
+- No apto para alérgicos a los frutos de cáscara, los cacahuetes, el sésamo, la soja y los sulfitos, ni para celíacos, debido al método de producción
 - Puede contener fragmentos del hueso de la fruta
 - Apto para dietas vegetarianas y veganas
-- El embalaje puede variar
-- No apto para alérgicos a los frutos de cáscara, los cacahuetes, el sésamo, la soja y los sulfitos, ni para celíacos, debido al método de producción
-- Alto contenido de fibra
-- Conservar en un lugar fresco y seco. Una vez abierto, volver a cerrar herméticamente y conservar refrigerado
-- Envasado en atmósfera protectora para mantener su frescura
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CCTZL73K{{</world>}}

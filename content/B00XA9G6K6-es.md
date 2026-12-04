@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Adecuado como regalo
-- Ideal con hielo
-- Muy armonioso en aroma
-- Es suave al paladar
 - De color rojo vivo
+- Ideal con hielo
+- Es suave al paladar
+- Muy armonioso en aroma
+- Adecuado como regalo
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B00XA9G6K6{{</world>}}

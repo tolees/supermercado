@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tu salsa de tomate frito para acompañar tus platos de arroz o pasta
-- SOLÍS una marca que ofrece la calidad y el sabor especial
-- Tomate frito sin gluten y sin aditivos ni conservantes
-- En Solís se trabaja con agricultores de las Vegas del Guadiana, Extremadura, que generación tras generación cuidan de los tomates
 - Se utilizan prácticas sostenibles respectuosas con el medio ambiente; hay responsabilidad con el consumo del agua, un bien escaso en el planeta
+- SOLÍS una marca que ofrece la calidad y el sabor especial
+- En Solís se trabaja con agricultores de las Vegas del Guadiana, Extremadura, que generación tras generación cuidan de los tomates
+- Tu salsa de tomate frito para acompañar tus platos de arroz o pasta
+- Tomate frito sin gluten y sin aditivos ni conservantes
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B079ZYKBRS{{</world>}}

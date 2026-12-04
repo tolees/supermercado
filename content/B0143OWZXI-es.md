@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Se puede servir con hielo
-- Con notas de plantas botánicas
 - Es una bebida elaborada según una receta tradicional
 - Ideal para cócteles
 - Es de color transparente y brillante
+- Se puede servir con hielo
+- Con notas de plantas botánicas
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0143OWZXI{{</world>}}

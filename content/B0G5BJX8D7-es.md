@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Mezcla de café molido descafeinado
-- Sabor inconfundible y aroma envolvente
-- La siguiente información se aplica a cada unidad del paquete
 - Conservar en un lugar fresco y seco
-- Con un empaque que conserva el sabor
+- La siguiente información se aplica a cada unidad del paquete
+- Sabor inconfundible y aroma envolvente
 - Con un intenso aroma a café
+- Mezcla de café molido descafeinado
+- Con un empaque que conserva el sabor
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0G5BJX8D7{{</world>}}

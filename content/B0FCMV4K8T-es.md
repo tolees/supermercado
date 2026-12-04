@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Puede contener ocasionalmente trozos de cáscara.
-- Apto para dietas vegetarianas y veganas.
 - Alto contenido de fibra
+- Apto para dietas vegetarianas y veganas.
 - Envasado en atmósfera protectora.
 
 [🛒 Aquí!!!]({{< param buyurl >}})

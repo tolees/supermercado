@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Old Spice Original Desodorante En Barra Para Hombres 50 ml x 6 Fresco 24 Horas Todos Los Días Con Uso Diario Perfume Duradero Fragancia Excepcional Protección Contra El Mal Olor'
-date: 2026-12-02 00:26:22
+date: 2026-12-04 00:14:35
 image: 'https://m.media-amazon.com/images/I/41lekdcVC2L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B00MH9B2P4/?tag=tolees-21'
 descuento: '26.28'
-average: '11.82999999999986'
+average: '11.919230769230639'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Origen: España
 - Alérgenos: pescado, crustaceos y marisco
 - Calamares en conserva con Salsa Americana.
-- Origen: España
-- Apertura fácil
 - Mantener en un lugar fresco y seco
+- Apertura fácil
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B01IU99UEE{{</world>}}

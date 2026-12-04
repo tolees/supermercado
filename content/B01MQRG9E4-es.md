@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- BB Cream con una fórmula ligera
 - Protege la piel, corrige las manchas y cubre por complete
 - También iguala el tono y matifica los brillos
-- Proporciona un acabo luminoso y natural
 - Con factor de protección solar SPF 15
+- BB Cream con una fórmula ligera
+- Proporciona un acabo luminoso y natural
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B01MQRG9E4{{</world>}}

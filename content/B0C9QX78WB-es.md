@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Formato barra para una aplicación más rápida
-- La siguiente información se aplica a cada unidad del paquete
-- Ayuda a ocultar pigmentaciones, capilares rotos, manchas y pequeñas imperfecciones
 - Ideal para todo tipo de pieles
 - Cobertura muy alta acabado suave e hidratado
+- Formato barra para una aplicación más rápida
+- Ayuda a ocultar pigmentaciones, capilares rotos, manchas y pequeñas imperfecciones
+- La siguiente información se aplica a cada unidad del paquete
 - Suaviza las líneas finas y las arrugas
 
 [🛒 Aquí!!!]({{< param buyurl >}})

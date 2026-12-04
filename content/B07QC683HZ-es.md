@@ -29,10 +29,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Cuidado de la piel y el cabello
-- Dermatológicamete testado
 - Piel más suave y lisa
 - Mejora la hidratación de la piel
 - Con colágeno y lipo-proteínas naturales
+- Dermatológicamete testado
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B07QC683HZ{{</world>}}

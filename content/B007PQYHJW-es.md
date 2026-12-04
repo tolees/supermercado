@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Género: Mujer
-- Marca: Batiste
 - Tipo de producto: Champú
 - El embalaje puede variar
+- Marca: Batiste
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B007PQYHJW{{</world>}}

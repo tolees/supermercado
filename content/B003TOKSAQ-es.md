@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- sólo unidades de embalaje completas
 - ristra de salchichas, deshidratado natural
 - en caja expositora
-- sólo unidades de embalaje completas
 - contenido mínimo en carne 94 %
 
 [🛒 Aquí!!!]({{< param buyurl >}})

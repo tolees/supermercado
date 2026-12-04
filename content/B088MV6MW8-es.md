@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Inulina vegetal sin gluten > de origen vegetal y apta para celíacos.
-- Inulina de Agave > fibra alimentaria soluble obtenida mediante un proceso de secado del agave.
-- Inulina BIO > inulina ecológica, procedentes de cultivos ecológicos,
 - Inulina fibra > alto contenido en fibra alimentaria dietética: fibra para adelgazar.
+- Inulina BIO > inulina ecológica, procedentes de cultivos ecológicos,
+- Inulina de Agave > fibra alimentaria soluble obtenida mediante un proceso de secado del agave.
+- Inulina vegetal sin gluten > de origen vegetal y apta para celíacos.
 - Prebióticos inulina > promueve el crecimiento de bacterias beneficiosas de la flora intestinal.
 
 [🛒 Aquí!!!]({{< param buyurl >}})

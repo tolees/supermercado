@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cerveza de estilo Blanca de Trigo. Alc. 5,2% vol.
-- Caja de 24 botellas de 33cl
-- Cuerpo suave y cremoso
-- Incorporación de piel de naranja y semillas de cilantro
-- Final refrescante y floral
 - Sabor afrutado y toques cítricos
+- Incorporación de piel de naranja y semillas de cilantro
+- Cerveza de estilo Blanca de Trigo. Alc. 5,2% vol.
+- Cuerpo suave y cremoso
+- Caja de 24 botellas de 33cl
+- Final refrescante y floral
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B07PJ5TNB4{{</world>}}

@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Puños ajustables
-- Pliegue con lazo suelto en la parte posterior
 - Bolsillo en el pecho
+- Pliegue con lazo suelto en la parte posterior
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CRL6SXQY{{</world>}}

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'CeraVe Cerave Loción Hidratante de Rostro Crema hidratante noche 52 ml | Hidrata y ayuda a restaurar la barrera protectora del rostro con textura ultra-ligera diseñada para reparar.'
-date: 2026-12-02 08:46:24
+date: 2026-12-04 11:03:05
 image: 'https://m.media-amazon.com/images/I/319MtGoTNrL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07C5XYT19/?tag=tolees-21'
 descuento: '32.08'
-average: '11.381111111111021'
+average: '11.400526315789389'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

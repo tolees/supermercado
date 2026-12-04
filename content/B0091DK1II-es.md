@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- En nariz tiene una intensidad aromática muy equilibrada
-- Color ambarino dorado, con viva transparencia, brillante, luminoso
-- En boca es redondo, equilibrado, de toques tostados de dulcedumbre
 - Sabor profundo, persistente y equilibrado
+- Color ambarino dorado, con viva transparencia, brillante, luminoso
+- En nariz tiene una intensidad aromática muy equilibrada
+- En boca es redondo, equilibrado, de toques tostados de dulcedumbre
 - 35 porcentaje en volumen de alcohol
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Hidrata y broncea la piel de manera natural
 - Marca: Garnier
 - Fácil de aplicar
+- Hidrata y broncea la piel de manera natural
 - Aporta en una hora, un bronceado dorado y uniforme, sin marcas durante 1 semana
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

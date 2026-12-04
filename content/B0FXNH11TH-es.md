@@ -29,9 +29,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Listos para consmuir
-- Conservar en un lugar fresco y seco
 - La siguiente información se aplica a cada unidad del paquete
 - Con avena integrale y chocolate negro
+- Conservar en un lugar fresco y seco
 - Ideales con leche
 - Granolas crujientes vegetarianas
 

@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Fresa, cola y cereza.
 - Sin azúcar pero con el sabor de siempre
+- Fresa, cola y cereza.
 - Sin Gluten
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

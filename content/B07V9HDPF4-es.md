@@ -28,14 +28,14 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Alérgenos: Huevo
 - Salsa mayonesa cremosa con sabor tradicional
 - Ingredientes: agua, aceite de soja 36%, vinagre de vino, almidón modificado, huevo 4,1%, azúcar, sal, yema de huevo 1%, conservante (sorbato de potasio), regulador de acidez (ácido láctico), espesantes (goma xantana, goma guar), Antioxidante (EDTA de calcio y disodio), color (extracto de paprika)
 - Sin gluten
-- Ideal para ensaladilla rusa, pasteles y huevos rellenos
-- Ideal para untar y cocinar
 - Apto para vegetarianos
 - Una vez abierto conservar en frigorífico
+- Alérgenos: Huevo
+- Ideal para untar y cocinar
+- Ideal para ensaladilla rusa, pasteles y huevos rellenos
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B07V9HDPF4{{</world>}}

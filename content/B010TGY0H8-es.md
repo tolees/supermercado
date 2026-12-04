@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Champú en seco dry me (1) 65 ml
-- Producto de la marca wella
 - El mejor producto para el cuidado de tu pelo
+- Producto de la marca wella
 - Producto que combina tradición e innovación
 
 [🛒 Aquí!!!]({{< param buyurl >}})

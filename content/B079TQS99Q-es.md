@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tipo de producto: agua de perfume
 - Producto de la marca Dior
+- Tipo de producto: agua de perfume
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B079TQS99Q{{</world>}}

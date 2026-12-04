@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Este paquete de cartón está hecho con min. 80% de fibra reciclada.
 - Vitaminas D & E
 - 100% completo y equilibrado
-- Sin aromas artificiales añadidos y conservantes artificiales añadidos
 - Fuente de ácidos grasos Omega-6
+- Este paquete de cartón está hecho con min. 80% de fibra reciclada.
+- Sin aromas artificiales añadidos y conservantes artificiales añadidos
 - Sin colorantes, tan irresistible
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

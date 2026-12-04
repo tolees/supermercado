@@ -1,7 +1,7 @@
 ---
 layout: post
-title: 'Estrella Galicia - Especial Mini Cerveza Lager 24 Botellines x 20 cl'
-date: 2026-08-29 08:46:30
+title: 'Estrella Galicia - Especial Mini Cerveza Lager 24 Botellines x 20 cl | Maltas Pilsen y Tostada Lúpulos Nugget y Perle Formato Mini Ideal Compartir 5 5% Volumen de Alcohol'
+date: 2026-12-04 10:07:31
 image: 'https://m.media-amazon.com/images/I/51IGe0PMeZL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B07VCG57Y1-es Estrella Galicia - Especial Mini Cerveza Lager 24...'
 sku: 'B07VCG57Y1-es'
 tags: [ 'cerveza','estrella','galicia','🇪🇸', ]
-actualPrice: 11.99 EUR
+actualPrice: 11.39 EUR
 currency: EUR
-price: 11.99
+price: 11.39
 comparePrice: 14.1 EUR
-prodname: 'Estrella Galicia - Especial Mini Cerveza Lager 24 Botellines x 20 cl'
+prodname: 'Estrella Galicia - Especial Mini Cerveza Lager 24 Botellines x 20 cl | Maltas Pilsen y Tostada Lúpulos Nugget y Perle Formato Mini Ideal Compartir 5 5% Volumen de Alcohol'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07VCG57Y1/?tag=tolees-21'
-descuento: '14.96'
-average: '10.6299999999999'
+descuento: '19.22'
+average: '10.669999999999904'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
@@ -28,11 +28,6 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Elaborada con agua de la ciudad de A Coruña, MALTAS Pilsen y tostada, MAÍZ, LÚPULO Nugget y Perle Hallertau y LEVADURA seleccionada. Alc 5.5% vol
-- Es una cerveza lager especial de sabor equilibrado y refrescante, que marida bien con una amplia variedad de platos, como quesos frescos, verduras y hortalizas frías, setas, pescados blancos y carnes
-- Pack de cervezas lager con un sabor neutro, ligero y matices muy marcados de lúpulo. Se recomienda su consumo entre 4 y 5º
-- De color dorado brillante y aroma a la cebada y la malta de la que proviene, con notas tostadas y evocaciones a frutos secos
-- Ha sido galardonada con numerosos premios internacionales, como el World Beer Challenge, la medalla de Oro en el Brussels Beer Challenge o el European Beer Star
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B07VCG57Y1{{</world>}}

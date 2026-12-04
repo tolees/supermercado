@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Puleva Café con Leche Capuccino Deliss para Llevar Sin Gluten 12x240ml | Café con leche sabor capuccino listo para tomar formato botella para llevar. Sin gluten. Pack 12 unidades de 240 ml.'
-date: 2026-11-30 16:23:16
+date: 2026-12-03 08:11:24
 image: 'https://m.media-amazon.com/images/I/51xJJpLq7LL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0FTSWK1F2/?tag=tolees-21'
 descuento: '19.00'
-average: '11.08'
+average: '10.74'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Producto de alta calidad
 - Sin grasas hidrogenadas
+- Producto de alta calidad
 - Sin hidrogenadas
 - Fácil de usar
 

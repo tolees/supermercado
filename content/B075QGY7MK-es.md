@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- AUTÉNTICA fragancia de Perfumes Pacha Ibiza
 - Descubre Ibiza Psicodelic, la fragancia masculina que evoca recuerdos de la noche más increíble de tu vida, con noches interminables, en las que no bailar y disfrutar ni siquiera es una opción; el perfume que te llevará a un viaje inolvidable
 - CUÁNDO: vida nocturna
 - TIPO: atrevida y provocativa
-- AUTÉNTICA fragancia de Perfumes Pacha Ibiza
 - Para: él
 
 [🛒 Visítala!!!]({{< param buyurl >}})

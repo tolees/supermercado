@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- No contienen azúcar
-- Conservar en lugar fresco y seco
 - Caramelos duros con sabor de café
 - Con café espresso
+- No contienen azúcar
+- Conservar en lugar fresco y seco
 - Ideales en cualquier momento del día
 
 [🛒 Visítala!!!]({{< param buyurl >}})

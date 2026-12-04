@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Stracciatella
-- Listo en sólo 3 minutos
 - schmeckt Locker de fácil y cremoso
+- Listo en sólo 3 minutos
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B003R7KSJG{{</world>}}

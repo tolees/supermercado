@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Marca: Clinique
-- Productos de belleza y el cuidado personal
 - Tipo de producto: Colorete
+- Productos de belleza y el cuidado personal
 - Modelo Blushing Blush Powder Blush #15
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

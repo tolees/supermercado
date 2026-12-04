@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Apto para dietas vegetarianas y veganas
 - Pasta alimenticia simple de semola de trigo duro
+- Este envase contiene aproximadamente 6 porciones
 - Conservar en un lugar fresco y seco
 - Fabricado en Italia
-- Apto para dietas vegetarianas y veganas
-- Este envase contiene aproximadamente 6 porciones
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CT3Q17FP{{</world>}}

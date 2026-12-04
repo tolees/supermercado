@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Envasado en atmósfera protectora
-- Fácil y rápido de preparar
 - Una vez abierto conservar en un recipiente hermético
-- Café soluble natural
 - Se disuelve en agua o leche
+- Café soluble natural
+- Fácil y rápido de preparar
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B00XABHK04{{</world>}}

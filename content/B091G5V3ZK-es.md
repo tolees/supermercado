@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Varios orígenes: Argentina/España/Perú
-- Alérgenos: Puede contener trazas de otros frutos de cáscara, leche, soja y derivados
 - Ingredientes: CACAHUETES y deliciosos frutos secos tex mex y bbq.
 - Conservar en lugar limpio, fresco y seco.
+- Alérgenos: Puede contener trazas de otros frutos de cáscara, leche, soja y derivados
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B091G5V3ZK{{</world>}}

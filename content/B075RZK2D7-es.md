@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Barritas de cereales integrales Nestlé Nesquik con chocolate
-- La caja contiene 12 barritas de 25g cada una
 - Barritas Nesquik con fibra, vitaminas del grupo B, calcio, hierro y ácido fólico
+- La caja contiene 12 barritas de 25g cada una
 - Con todo el sabor a los Cereales Nesquik y su inconfundible sabor a chocolate
 
 [🛒 Visítala!!!]({{< param buyurl >}})

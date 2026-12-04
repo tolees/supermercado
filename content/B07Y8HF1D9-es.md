@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- En boca es suave y amable, c
 - Color rojo brillante profundo con matices púrpuras
-- Notas elegantes de coco y vainilla
 - El paladar equilibrado, armónico y de gran persistencia
+- En boca es suave y amable, c
 - Con uvas de la variedad Malbec
+- Notas elegantes de coco y vainilla
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B07Y8HF1D9{{</world>}}

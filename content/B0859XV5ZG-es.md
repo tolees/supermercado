@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Fácil de aplicar
 - Aporta luminosidad
+- Fácil de aplicar
 - Producto de calidad óptima
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

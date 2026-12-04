@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Vino blanco de mesa.
-- Maridaje: pescado, marisco fresco y ensaladas templadas.
-- Color amarillo pajizo con reflejos verdosos. En nariz es afrutado con aromas de hinojo.
-- Variedad de uva: Verdejo de Castilla y León
 - Formato: Bag in Box con 15 litros de capacidad (equivale a 20 botellas de 750ml)
+- Variedad de uva: Verdejo de Castilla y León
+- Maridaje: pescado, marisco fresco y ensaladas templadas.
+- Vino blanco de mesa.
+- Color amarillo pajizo con reflejos verdosos. En nariz es afrutado con aromas de hinojo.
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B07S4TBV9B{{</world>}}

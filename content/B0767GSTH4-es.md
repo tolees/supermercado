@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Lávate las manos en su abundante espuma y resérvate ese ratito de positividad cada día
-- Una fragancia única, llena de placer
 - Textura suave y cremosa que ayuda a mantener la tersura natural de tu piel
 - Jabón de Manos Moussel Classique Original 300ml
+- Una fragancia única, llena de placer
 - ¡Alegría en tus manos!
 - ¿Nuestro consejo? No te apresures, canta y ¡pásatelo bien!
 

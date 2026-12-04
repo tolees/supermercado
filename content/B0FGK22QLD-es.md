@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Producto sin gluten
 - Conservar en lugar fresco y seco
+- Producto sin gluten
 - La siguiente información se aplica a cada unidad del paquete
 - Contiene lactosa
 

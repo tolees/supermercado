@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Referencia: 4743318150239 / 89692
 - Cuidado capilar de la marca Natura Siberica
 - Tipo de producto: Acondicionador
-- Cantidad: 250 mililitros
 - Las mejores marcas de belleza a los mejores precios
+- Referencia: 4743318150239 / 89692
+- Cantidad: 250 mililitros
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0BV73NYV4{{</world>}}

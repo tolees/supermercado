@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- productos para mascotas
 - Sin colorantes añadidos
 - Ayuda a la tolerancia del alimento
 - Comida completa y equilibrada
-- productos para mascotas
 - Se debe conservar en un lugar fresco y seco
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

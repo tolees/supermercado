@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Es destilado y mezclado para ser un suave y natural licor de ron
-- Es ligero, suave y refrescante
-- Con notas de coco y vainilla
 - Es perfecto para mezclar
+- Con notas de coco y vainilla
+- Es ligero, suave y refrescante
 - Tiene un color cristalino
+- Es destilado y mezclado para ser un suave y natural licor de ron
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B075RPLRT5{{</world>}}

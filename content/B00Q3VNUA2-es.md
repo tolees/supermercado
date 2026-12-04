@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Inspirado en arte vibrante y estilo lugar en Nueva York
-- Una fragancia elegante para mujeres modernas y artísticas
 - Cuenta con notas de hoja de violeta, cáscara de mandarina, fresia
 - Mezclado con capullos de amapola roja, oris, madera de teca, almizcle, ámbar
+- Una fragancia elegante para mujeres modernas y artísticas
 - Ideal para cualquier ocasión
 
 [🛒 Visítala!!!]({{< param buyurl >}})

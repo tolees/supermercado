@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - No contiene lejía
+- Elimina los residuos de aceite
 - Con aroma de mandarina y iris blanco
 - Elimina virus y bacterias
-- Elimina los residuos de aceite
 - Adecuado para el uso diario
 
 [🛒 Aquí!!!]({{< param buyurl >}})

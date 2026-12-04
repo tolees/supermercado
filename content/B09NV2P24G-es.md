@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Extras: por defecto
-- Bajos de pierna: estrechos
-- Género: Pantalones
 - Forro: por defecto
 - Marca: Under Armour
+- Género: Pantalones
+- Bajos de pierna: estrechos
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B09NV2P24G{{</world>}}

@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cuadro clave para las llaves almacenar 80
 - Calidad Profesional
+- Cuadro clave para las llaves almacenar 80
 - Incluye llaveros y etiquetas
 
 [🛒 Aquí!!!]({{< param buyurl >}})

@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Cada pack contiene aproximadamente 13 tortitas
 - Cada caja contiene 8 packs
-- 44Kcal por Tortita
 - Tortitas de maíz sabor setas, trufa & queso (8unidades)
+- 44Kcal por Tortita
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0BWNCRGHW{{</world>}}

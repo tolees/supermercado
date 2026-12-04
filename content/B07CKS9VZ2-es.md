@@ -29,10 +29,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - FORMATO IDEAL PARA VERANO: Dos productos esenciales para disfrutar del sol con protección solar.
-- PROTECCIÓN EFICAZ: La crema solar cuerpo ofrece protección media-alta contra los rayos UVA/UVB.
-- MARCA BABARIA: Fórmula dermatológicamente testada y reconocida por su calidad como protector solar cuerpo.
 - CUIDADO POST-SOLAR: El After Sun con Aloe Vera calma e hidrata la piel tras la exposición solar.
+- MARCA BABARIA: Fórmula dermatológicamente testada y reconocida por su calidad como protector solar cuerpo.
 - PACK COMPLETO DE CUIDADO SOLAR: Incluye protector solar corporal SPF 30 y After Sun con Aloe Vera.
+- PROTECCIÓN EFICAZ: La crema solar cuerpo ofrece protección media-alta contra los rayos UVA/UVB.
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07CKS9VZ2{{</world>}}

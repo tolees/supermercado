@@ -30,9 +30,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Variedad de uva: Verdejo
 - Temperatura de servicio: 6-8ºC
+- Maridaje: carnes blancas, ensaladas y atún.
 - Vino blanco D.O. Rueda
 - Nota de cata: Vino aromático y afrutado, con buena estructura y complejidad en boca.
-- Maridaje: carnes blancas, ensaladas y atún.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B07RZS56HN{{</world>}}

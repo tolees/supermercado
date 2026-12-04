@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Corteza no comestible
 - Conservar entre +2°C y +6°C
-- Listo para consumir
+- Corteza no comestible
 - Ingredientes: Leche de oveja, Sal, Conservador E- 252, Cuajo de origen animal (cordero), Fermentos lácticos.
+- Listo para consumir
 - País de origen: España
 
 [🛒 Comprar!!!]({{< param buyurl >}})

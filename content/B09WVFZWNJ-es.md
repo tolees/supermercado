@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Ideal como snack
-- Es un producto apto para vegetarianos
-- No contienen gluten
 - Tienen un alto contenido de fibra
+- Es un producto apto para vegetarianos
+- Ideal como snack
+- No contienen gluten
 - Galletas rellenas de crema de chocolate
 
 [🛒 Comprar!!!]({{< param buyurl >}})

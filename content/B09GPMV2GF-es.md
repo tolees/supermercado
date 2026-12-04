@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Sin conservantes
-- Puede contener trazas de leche, huevo
-- Bajo en grasa
-- Agitar antes de abrir
 - Conservar a temperatura ambiente, en un lugar fresco y seco
+- Bajo en grasa
+- Sin conservantes
+- Agitar antes de abrir
+- Puede contener trazas de leche, huevo
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B09GPMV2GF{{</world>}}

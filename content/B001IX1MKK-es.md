@@ -28,12 +28,12 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Knorr Caldo Pescado 12 pastillas
-- Número 1 en ventas
-- Su envase está hecho con 100% cartón de origen sostenible
-- Bajo en grasas
 - Sin gluten, sin conservantes, sin colorantes y sin lactosa. Con aceite de oliva virgen extra.
+- Bajo en grasas
 - Elaborado con verduras y hortalizas de origen sostenible
+- Su envase está hecho con 100% cartón de origen sostenible
+- Número 1 en ventas
+- Knorr Caldo Pescado 12 pastillas
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B001IX1MKK{{</world>}}

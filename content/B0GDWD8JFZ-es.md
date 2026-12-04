@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Dermatológicamente testado
 - La siguiente información se aplica a cada unidad del paquete
+- Dermatológicamente testado
 - Botella reciclada
 - Aroma especiado y refrescante que aporta energía
 - Gel de ducha con fórmula 3 en 1: para cuerpo, cabello y rostro

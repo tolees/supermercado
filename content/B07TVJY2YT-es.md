@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Servilletas Respetuosas con el medio ambiente
-- 90 unidades
-- 33x33cm
 - Doble Capa
+- Servilletas Respetuosas con el medio ambiente
+- 33x33cm
+- 90 unidades
 - Certificadas con Ecolabel (Etiqueta Ecológica Europea) y FSC (papel procedente de bosque sostenibles)
 
 [🛒 Visítala!!!]({{< param buyurl >}})

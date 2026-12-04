@@ -29,10 +29,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Protección SPF 20 y escudo anticontaminación
-- Acabado mate difuminado que se asemeja a la piel
-- Textura de polvo a crema aterciopelada que absorbe el exceso de aceite y cubre imperfecciones
-- Hasta 25 horas de uso y control de aceite durante todo el día
 - Cobertura completa mate con un efecto de enfoque suave
+- Textura de polvo a crema aterciopelada que absorbe el exceso de aceite y cubre imperfecciones
+- Acabado mate difuminado que se asemeja a la piel
+- Hasta 25 horas de uso y control de aceite durante todo el día
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CXXXV71V{{</world>}}

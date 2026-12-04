@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Agradable sensación en la piel
 - Fragancia personal
 - Adecuado para regalar
+- Agradable sensación en la piel
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B00O9MZ1UY{{</world>}}

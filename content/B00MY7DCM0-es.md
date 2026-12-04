@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Mezcla de sabores
-- ALL PROFITS TO THE PLANET: Propiedad de la organización sin ánimo de lucro Fondazione Capellino, Almo Nature reinvierte el 100% de sus beneficios en la protección de la biodiversidad y los derechos de los animales.
-- 100% Natural
-- Potencia la hidratación
 - Alto porcentaje de carne y pescado
+- Potencia la hidratación
+- ALL PROFITS TO THE PLANET: Propiedad de la organización sin ánimo de lucro Fondazione Capellino, Almo Nature reinvierte el 100% de sus beneficios en la protección de la biodiversidad y los derechos de los animales.
+- Mezcla de sabores
+- 100% Natural
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B00MY7DCM0{{</world>}}

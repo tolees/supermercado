@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Redescubre la belleza que hay en ti
-- Los productos de la marca Revlon están fabricados con ingredientes de primera calidad
-- Productos de Maquillaje para Mujer
 - Sombra de ojos Colorstay Looks Book de Revlon
+- Productos de Maquillaje para Mujer
+- Los productos de la marca Revlon están fabricados con ingredientes de primera calidad
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B00NY9ML4M{{</world>}}

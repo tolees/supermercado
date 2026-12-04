@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Delicioso mix de diferentes piezas
 - Varias formas y sabores
 - Surtido de caramelos de goma
-- Delicioso mix de diferentes piezas
 - Bolsa de 1 kg
 
 [🛒 Aquí!!!]({{< param buyurl >}})

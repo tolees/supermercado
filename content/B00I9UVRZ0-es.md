@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Ideal solo, con leche o azúcar
-- Fácil de preparar
-- Cápsulas de café listo para usar
-- Conservar en lugar fresco y seco
 - Con un sabor intenso
+- Conservar en lugar fresco y seco
+- Cápsulas de café listo para usar
+- Fácil de preparar
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B00I9UVRZ0{{</world>}}

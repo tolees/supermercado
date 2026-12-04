@@ -29,10 +29,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Elaborada con cera natural, extraída directamente de plantas y flores naturales
-- Exquisita fragancia afrutada con aceites esenciales
-- Vela aromática antitabaco, elimina el olor a tabaco y funciona como ambientador para el hogar
-- Con las fragancias Air Wick tu hogar se siente en el aire
 - Fragancia que dura hasta el último instante
+- Exquisita fragancia afrutada con aceites esenciales
+- Con las fragancias Air Wick tu hogar se siente en el aire
+- Vela aromática antitabaco, elimina el olor a tabaco y funciona como ambientador para el hogar
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B082BQ27ZP{{</world>}}

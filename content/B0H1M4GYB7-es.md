@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Galletas Gullón Karamel Speculoos 200g'
-date: 2026-10-23 15:31:53
+date: 2026-12-03 17:09:14
 image: 'https://m.media-amazon.com/images/I/4192XioRUsL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0H1M4GYB7/?tag=tolees-21'
 descuento: '16.67'
-average: '1.145'
+average: '1.0966666666666667'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
