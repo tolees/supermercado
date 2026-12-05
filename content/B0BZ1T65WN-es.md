@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Snacks horneados con ingredientes naturales
-- Elaborados con ajo y perejil
 - Un snack para fiestas y cumpleaños
+- Elaborados con ajo y perejil
+- Snacks horneados con ingredientes naturales
 - Sin aceite de palma y sin conservantes ni colorantes artificiales
 - Fuente de fibra
 

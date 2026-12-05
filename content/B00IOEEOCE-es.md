@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Diesel Only The Brave Eau de Toilette de hombre valiente 35 ml | Aroma fuerte y determinado que encapsula la energía para buscar el éxito y superarse cada día'
-date: 2026-11-20 05:47:30
+date: 2026-12-04 12:58:41
 image: 'https://m.media-amazon.com/images/I/31FYFIgFHIL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B00IOEEOCE-es Diesel Only The Brave Eau de Toilette de hombre valiente...'
 sku: 'B00IOEEOCE-es'
 tags: [ 'de','eau','toilette','🇪🇸', ]
-actualPrice: 23.71 EUR
+actualPrice: 22.52 EUR
 currency: EUR
-price: 23.71
+price: 22.52
 comparePrice: 27.65 EUR
 prodname: 'Diesel Only The Brave Eau de Toilette de hombre valiente 35 ml | Aroma fuerte y determinado que encapsula la energía para buscar el éxito y superarse cada día'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B00IOEEOCE/?tag=tolees-21'
-descuento: '14.25'
-average: '26.042000000000044'
+descuento: '18.55'
+average: '25.781111111111152'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

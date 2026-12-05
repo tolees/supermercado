@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Tipo de producto: Mascara de pestañas
-- Marca: Clinique
 - Productos de belleza y el cuidado personal
+- Marca: Clinique
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B001VD3YV2{{</world>}}

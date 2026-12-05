@@ -28,14 +28,14 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Puede contener ocasionalmente trozos de cáscara
-- No apto para alérgicos a otros frutos de cáscara y a los cacahuetes, debido al método de producción
-- Envasado en atmósfera protectora para mantener su frescura
-- Apto para dietas vegetarianas y veganas
 - Alto contenido de fibra
-- Fuente de proteínas
 - La siguiente información se aplica a cada unidad del paquete
+- Fuente de proteínas
+- Apto para dietas vegetarianas y veganas
+- No apto para alérgicos a otros frutos de cáscara y a los cacahuetes, debido al método de producción
 - Los niños pequeños se pueden atragantar con los frutos secos
+- Envasado en atmósfera protectora para mantener su frescura
+- Puede contener ocasionalmente trozos de cáscara
 - Le informazioni seguenti si applicano a ciascuna unità della confezione
 
 [🛒 Visítala!!!]({{< param buyurl >}})

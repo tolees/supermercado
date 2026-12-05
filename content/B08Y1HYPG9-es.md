@@ -28,14 +28,14 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Adecuado para todas las preparaciones dependiendo de la molienda
-- 2 paquetes, 2 x 1 kg, total 2 kg
-- La procedencia del café utilizado para este producto goza de la certificación Rainforest Alliance
-- Intensidad, 35
-- 100 por ciento arábica
-- Tostado y envasado en Bélgica
 - Suave y delicado, este café es reconocido sus sabores armonizados y la acidez sutil
+- 2 paquetes, 2 x 1 kg, total 2 kg
+- Tostado y envasado en Bélgica
 - Puede variar el color del embalaje del producto
+- Adecuado para todas las preparaciones dependiendo de la molienda
+- 100 por ciento arábica
+- Intensidad, 35
+- La procedencia del café utilizado para este producto goza de la certificación Rainforest Alliance
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B08Y1HYPG9{{</world>}}

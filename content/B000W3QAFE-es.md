@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Sensación ligera
-- No obstruye los poros
 - Sin aceite, sin fragancia
 - Base de maquillaje líquida
+- No obstruye los poros
 - A prueba de roces, a prueba del día a día
+- Sensación ligera
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B000W3QAFE{{</world>}}

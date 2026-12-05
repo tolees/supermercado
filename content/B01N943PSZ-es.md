@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Sólo añadir leche y agitar
-- Fácil preparación
 - Bases perfectas
 - 215g
+- Sólo añadir leche y agitar
+- Fácil preparación
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B01N943PSZ{{</world>}}

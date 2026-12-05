@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Irresistible sabor a regaliz
-- Deliciosas piezas en forma de rombos
-- Número de items: 1
 - Unidad de medida: gramo
+- Deliciosas piezas en forma de rombos
+- Irresistible sabor a regaliz
+- Número de items: 1
 - Dulces de regaliz
 - Unidades: 1000.0
 

@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Have a break, have a KitKat cereales
 - Delicioso sabor a chocolate y galleta KitKat ahora en el desayuno
 - KitKat cereales, con cacao de origen sostenible
+- Have a break, have a KitKat cereales
 - Crujiente cereal integral y delicioso sabor a galleta KitKat
 - Explosión de sabor a chocolate KitKat
 

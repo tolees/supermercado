@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Resultado natural e instantáneo que dura hasta dos días
 - La fórmula pigmentada aporta un tono natural
+- Resultado natural e instantáneo que dura hasta dos días
 - Tinte para cejas de larga duración
 - EL aplicador preciso aporta definición a cada pelo y la brocha permite difuminar y dar naturalidad
 - Cejas llenas y de aspecto natural

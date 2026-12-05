@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - ESPECIALMENTE PARA PIELES SENSIBLES: Todos los productos Naïf están elaborados con ingredientes naturales, están dermatológicamente probados y libres de SLES, microplásticos, parabenos y aceites minerales.
-- APTO PARA TODO TIPO DE CABELLO: Adecuado para todo tipo de cabello de niños, incluido el cabello rizado y grueso.
 - PRÁCTICO: Champú suave y acondicionador suave en uno.
+- APTO PARA TODO TIPO DE CABELLO: Adecuado para todo tipo de cabello de niños, incluido el cabello rizado y grueso.
 - PERFECTO PARA EL CUIDADO DIARIO: Proporciona hidratación y protege contra la deshidratación.
 - FRAGANCIA SUAVE: Huele celestial sin los 26 alérgenos más comunes.
 

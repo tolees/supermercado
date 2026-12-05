@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Deliciosas piezas en forma de lengua recubierto de pica
-- Irresistible sabor a fresa
-- Geles dulces
 - Apto para veganos
+- Deliciosas piezas en forma de lengua recubierto de pica
+- Geles dulces
 - Gran sabor
+- Irresistible sabor a fresa
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B00XABDJL8{{</world>}}

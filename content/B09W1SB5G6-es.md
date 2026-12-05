@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Conservar en lugar fresco y seco
-- Tiene un aroma tradicional y casero
 - No tiene gluten ni conservantes
 - Producto elaborado únicamente con ingredientes naturales
+- Conservar en lugar fresco y seco
+- Tiene un aroma tradicional y casero
 - Adecuado para sopas y la mayoría de los platos
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

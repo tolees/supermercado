@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Fragancia de mujer
-- Para uso diario
 - Fragancia de larga duración para todo tipo de pieles
+- Para uso diario
+- Fragancia de mujer
 - Marca del producto: adidas
 
 [🛒 Comprar!!!]({{< param buyurl >}})

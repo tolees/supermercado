@@ -29,11 +29,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Género: Mujer
-- Tipo de producto: Champú
 - La siguiente información se aplica a cada unidad del paquete
-- Marca: Batiste
 - El embalaje puede variar
+- Tipo de producto: Champú
 - Le informazioni seguenti si applicano a ciascuna unità della confezione
+- Marca: Batiste
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DJMQTHPB{{</world>}}

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Finish Abrillantador para lavavajillas - 3x800ml - 600 lavados - Sin marcas | VAJILLA IMPECABLE Y CON UN BRILLO PERFECTO LISTOS PARA SERVIR. PARA UN BRILLO MEJORADO SIN MARCAS DE AGUA'
-date: 2026-12-02 14:33:23
+date: 2026-12-05 15:39:41
 image: 'https://m.media-amazon.com/images/I/51WpzRoAXiL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07QDNVB73/?tag=tolees-21'
 descuento: '6.18'
-average: '17.895098591548937'
+average: '17.86201680672233'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

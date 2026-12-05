@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- De la marca VIET NAM
-- Soja VIET NAM
-- País de origen: Vietnam
-- Calidad superior
 - Contenido: 1 x 1 kg
+- Soja VIET NAM
+- Calidad superior
+- País de origen: Vietnam
+- De la marca VIET NAM
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B089NDQRLF{{</world>}}

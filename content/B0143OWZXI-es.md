@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Es una bebida elaborada según una receta tradicional
-- Ideal para cócteles
 - Es de color transparente y brillante
 - Se puede servir con hielo
+- Ideal para cócteles
 - Con notas de plantas botánicas
 
 [🛒 Aquí!!!]({{< param buyurl >}})

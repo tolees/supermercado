@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Aplicar sobre cabello mojado, masajear suavemente el cuero cabelludo y después aclarar
 - Consigue unos rizos adecuados durante 4 días; adecuado para combatir el encrespamiento y la humedad
-- El Compromiso Fructis: fórmulas testadas bajo control dermatológico, envases con un 50% de plástico reciclado, 100% reciclables y producidos en fábricas comprometidas con el desarrollo sostenible
+- Aplicar sobre cabello mojado, masajear suavemente el cuero cabelludo y después aclarar
 - Formulado con aceite de pistacho y pectina de fruta
+- El Compromiso Fructis: fórmulas testadas bajo control dermatológico, envases con un 50% de plástico reciclado, 100% reciclables y producidos en fábricas comprometidas con el desarrollo sostenible
 - 380 ml
 
 [🛒 Comprar!!!]({{< param buyurl >}})

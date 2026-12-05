@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Tipo de producto: laca
-- Género : unisex adultos
 - Marca : Schwarzkopf
+- Género : unisex adultos
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B00MTITMKA{{</world>}}

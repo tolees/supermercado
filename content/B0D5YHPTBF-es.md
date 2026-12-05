@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'ANIAN - Gel Higiene Íntima Mujer 250 ml con Extracto de Caléndula y Manzanilla Formulado con pH 5 Limpia y Respeta la Zona Íntima Anti-irritante y Calmante del Picor +90% Ingredientes Naturales'
-date: 2026-11-21 12:20:40
+date: 2026-12-04 18:06:33
 image: 'https://m.media-amazon.com/images/I/21EVSZPmkzL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B0D5YHPTBF-es ANIAN - Gel Higiene Íntima Mujer 250 ml con Extracto de...'
 sku: 'B0D5YHPTBF-es'
 tags: [ 'manzanilla','🇪🇸', ]
-actualPrice: 1.49 EUR
+actualPrice: 1.66 EUR
 currency: EUR
-price: 1.49
+price: 1.66
 comparePrice: 2.45 EUR
 prodname: 'ANIAN - Gel Higiene Íntima Mujer 250 ml con Extracto de Caléndula y Manzanilla Formulado con pH 5 Limpia y Respeta la Zona Íntima Anti-irritante y Calmante del Picor +90% Ingredientes Naturales'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0D5YHPTBF/?tag=tolees-21'
-descuento: '39.18'
-average: '1.49'
+descuento: '32.24'
+average: '1.575'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

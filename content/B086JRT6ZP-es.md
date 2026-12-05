@@ -28,14 +28,14 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Liso
 - Apto Microondas
 - Apto lavavajillas
-- Fácil de limpiar
 - 6 tazas 9cl y 6 platos
 - Fácil de limpiar
 - Reciclable
 - Liso
+- Liso
+- Fácil de limpiar
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B086JRT6ZP{{</world>}}

@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Elaborada con aceite de girasol alto oleico
-- Alto en fibra
 - Sabor yogur con avena y frutos rojos
+- Alto en fibra
+- Elaborada con aceite de girasol alto oleico
 - País de Origen: España
 
 [🛒 Visítala!!!]({{< param buyurl >}})

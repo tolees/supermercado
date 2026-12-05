@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Larga duración: cada recambio dura hasta 70 días
-- Fragancia Ropa Limpia; infusionado con 2 veces más aceites esenciales naturales vs los anteriores recambios de Air Wick Active Fresh Autospray
 - Aparato con control de intensidad y botón boost para un impulso adicional de frescura; la botella del recambio es reciclable y está fabricada con un 50% de plástico reciclado
 - 24/7 Spray Automático Active Fresh: y mejor teconologia que combate sin esfuerzo los malos olores, con fragancias sin aerosol
+- Fragancia Ropa Limpia; infusionado con 2 veces más aceites esenciales naturales vs los anteriores recambios de Air Wick Active Fresh Autospray
+- Larga duración: cada recambio dura hasta 70 días
 - La siguiente información se aplica a cada unidad del paquete
 - Libre de ftalatos, propulsores y colorantes
 

@@ -28,13 +28,13 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Agua mineral natural Bezoya con mineralización muy débil (residuo seco muy bajo: 27mg/litro)
-- Conservar en lugar fresco, seco y preservado de olores intensos
-- Indicada para la preparación de alimentos infantiles
+- Con un residuo seco muy bajo (27mg/l); proviene del Manantial Bezoya Trescasas (Segovia) o Bezoya de Ortigosa del Monte (Segovia)
 - Garrafa de 5 litros de agua mineral natura
 - Botella 100% plástico reciclado
+- Conservar en lugar fresco, seco y preservado de olores intensos
+- Agua mineral natural Bezoya con mineralización muy débil (residuo seco muy bajo: 27mg/litro)
+- Indicada para la preparación de alimentos infantiles
 - Proteger de la luz solar
-- Con un residuo seco muy bajo (27mg/l); proviene del Manantial Bezoya Trescasas (Segovia) o Bezoya de Ortigosa del Monte (Segovia)
 - En Bezoya queremos dar lo mejor, por eso desarrollamos iniciativas para cuidar el medio ambiente
 
 [🛒 Visítala!!!]({{< param buyurl >}})

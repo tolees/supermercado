@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Weider Vegan Protein 750g Sabor Cappuccino 23g/dosis de Proteína 100% Vegetal de Guisante Aislado Pisane y Arroz Con Vitamina B12 y Stevia Sin Gluten Sin Azúcar'
-date: 2026-12-03 07:53:24
+date: 2026-12-05 08:00:11
 image: 'https://m.media-amazon.com/images/I/41PwwdlIHuL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

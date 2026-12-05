@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- El paquete puede variar
 - Formulado con ingredientes vegetales activos
-- Gel de coloración permanente color 6N Rubio Oscuro
-- Fácil de aplicar
-- 100% cobertura de canas
 - Sin amoníaco o parafinas
+- Gel de coloración permanente color 6N Rubio Oscuro
+- 100% cobertura de canas
+- Fácil de aplicar
+- El paquete puede variar
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B00TTWU38Y{{</world>}}

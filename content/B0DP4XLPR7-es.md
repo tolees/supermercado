@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- La siguiente información se aplica a cada unidad del paquete
-- Un snack para fiestas y cumpleaños
-- Elaborados con jamón y tomate
-- Fuente de fibra
-- Sin aceite de palma y sin conservantes ni colorantes artificiales
 - Snacks horneados con ingredientes naturales
+- La siguiente información se aplica a cada unidad del paquete
+- Sin aceite de palma y sin conservantes ni colorantes artificiales
+- Fuente de fibra
+- Elaborados con jamón y tomate
+- Un snack para fiestas y cumpleaños
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DP4XLPR7{{</world>}}

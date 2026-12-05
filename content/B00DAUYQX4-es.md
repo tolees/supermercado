@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Las notas olfativas principales de este producto son fresco acuático, cítrico y floral.
 - Este producto está indicado para hSombras.
 - De la marca Paco Rabanne.
 - Contiene 100 ml.
-- Las notas olfativas principales de este producto son fresco acuático, cítrico y floral.
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B00DAUYQX4{{</world>}}

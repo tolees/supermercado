@@ -1,7 +1,7 @@
 ---
 layout: post
-title: 'NaturaleBio Matcha Latte Bio Mezcla en Polvo con Proteína | 80 g. Mezcla de matcha sin leche con proteína de arroz inulina y MCT para lattes smoothies y bebidas.'
-date: 2026-11-15 13:16:58
+title: 'NaturaleBio Matcha Latte Bio Mezcla en Polvo con Proteína 80g | Mezcla de matcha sin leche con proteína de arroz inulina y MCT para lattes smoothies y bebidas.'
+date: 2026-12-05 00:31:08
 image: 'https://m.media-amazon.com/images/I/51QyEUeXV1L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B0G546GRYK-es NaturaleBio Matcha Latte Bio Mezcla en Polvo con Proteína...'
 sku: 'B0G546GRYK-es'
 tags: [ 'arroz','🇪🇸', ]
-actualPrice: 9.49 EUR
+actualPrice: 9.01 EUR
 currency: EUR
-price: 9.49
+price: 9.01
 comparePrice: 11.99 EUR
-prodname: 'NaturaleBio Matcha Latte Bio Mezcla en Polvo con Proteína | 80 g. Mezcla de matcha sin leche con proteína de arroz inulina y MCT para lattes smoothies y bebidas.'
+prodname: 'NaturaleBio Matcha Latte Bio Mezcla en Polvo con Proteína 80g | Mezcla de matcha sin leche con proteína de arroz inulina y MCT para lattes smoothies y bebidas.'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0G546GRYK/?tag=tolees-21'
-descuento: '20.85'
-average: '9.49'
+descuento: '24.85'
+average: '9.33'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

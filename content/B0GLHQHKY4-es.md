@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Bolsa de 151g: Perfecta para compartir, regalar o disfrutar de celebraciones
-- Momentos especiales: Ideal para Pascua u otras ocasiones donde quieras un toque dulce.
+- Cacao certificado Rainforest Alliance: Compromiso con la calidad y la sostenibilidad
 - Deliciosas piezas de chocolate con leche rellenas de avellana y crujiente galleta
 - Textura única: Combina cremosidad, crujido y el sabor icónico de KITKAT.
-- Cacao certificado Rainforest Alliance: Compromiso con la calidad y la sostenibilidad
+- Bolsa de 151g: Perfecta para compartir, regalar o disfrutar de celebraciones
+- Momentos especiales: Ideal para Pascua u otras ocasiones donde quieras un toque dulce.
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0GLHQHKY4{{</world>}}

@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Alimento 100% completo y equilibrado
 - Delicadas y refinadas mousse con una deliciosa cascada de salsa
 - Reciclable Por favor separe la tapa de la pirámide
-- Alimento 100% completo y equilibrado
 - Con una forma perfecta para ofrecer una exquisita experiencia culinaria
 - Elaborado con ingredientes de alta calidad
 

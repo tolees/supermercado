@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Cadena de luces de batería de 11 m y 110 LED para interior y exterior | 8 modos IP44 resistente al agua Árbol de Navidad Fairy Lights con temporizador para Navidad jardín fiesta boda'
-date: 2026-12-04 06:26:15
+date: 2026-12-05 14:24:14
 image: 'https://m.media-amazon.com/images/I/51iIAaMPwWL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

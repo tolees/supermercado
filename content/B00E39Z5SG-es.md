@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Con tonos clásicos y en tendencia
+- Cepillo de aplicación redondeado para una aplicación precisa
 - Dispone de una paleta de colores variada
 - Fórmula de gel de larga duración
-- Cepillo de aplicación redondeado para una aplicación precisa
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B00E39Z5SG{{</world>}}

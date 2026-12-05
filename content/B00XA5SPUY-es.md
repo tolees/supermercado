@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Merienda rápida apta para cualquier momento del día
 - Conservar en lugar fresco y seco
 - Es adecuado para una dieta equilibrada y diversificada
-- Merienda rápida apta para cualquier momento del día
 - Tiene un alto contenido en fibras y está elaborado con aceite de girasol alto oleico
 - Elaborado sin azúcares añadidos por menos calorías
 

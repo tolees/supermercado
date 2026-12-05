@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'CALVIN KLEIN EVERYONE Eau de Parfum para mujer | Fragancia femenina floral con notas de bergamota y lirio blanco | Atemporal y larga duración | 30 ml'
-date: 2026-12-01 22:08:15
+date: 2026-12-04 13:06:01
 image: 'https://m.media-amazon.com/images/I/214MrPjFdrL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B000C1UBQU/?tag=tolees-21'
 descuento: '0.00'
-average: '28.546'
+average: '30.104285714285712'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

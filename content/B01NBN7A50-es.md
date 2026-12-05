@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Ausonia Compresas Ultrafina Día & Noche Con Alas 9 unidades Para Un Flujo Muy Abundante Hasta 9 Horas De Protección'
-date: 2026-11-26 16:40:52
+date: 2026-12-04 17:59:04
 image: 'https://m.media-amazon.com/images/I/51ipBfE609L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B01NBN7A50/?tag=tolees-21'
 descuento: '33.17'
-average: '1.6344999999999914'
+average: '1.6219047619047537'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

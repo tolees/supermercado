@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Base de Plantas y minerales ingredientes
-- fácil de usar
 - Suaviza y cuida tu ropa
+- fácil de usar
 - piel sensible
 
 [🛒 Aquí!!!]({{< param buyurl >}})

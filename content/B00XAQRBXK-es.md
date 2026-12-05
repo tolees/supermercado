@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Deliciosas piezas redondeadas de color rosa y recubiertas de azúcar
 - Conservar en lugar fresco y seco
+- Deliciosas piezas redondeadas de color rosa y recubiertas de azúcar
 - Caramelos de goma
 - Sabor a Fresa-nata
 

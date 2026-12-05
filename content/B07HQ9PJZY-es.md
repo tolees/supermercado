@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Producto de alta calidad
 - NIVEA CREMA MANOS A.VERA 100 ml
+- Producto de alta calidad
 - NIVEA es un nombre de marca reconocido
 - Producto nuevo
 

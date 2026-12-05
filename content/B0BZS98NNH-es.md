@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Referencia: S71004159
-- Color: Multicolor
 - ¡Si lo que quieres es calidad al mejor precio no sigas buscando!
 - Medidas: 21,84 x 5,84 x 1,78 centímetros
 - Recambio para Cepillo de Dientes Eléctrico de la marca Oral-B
+- Referencia: S71004159
+- Color: Multicolor
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0BZS98NNH{{</world>}}

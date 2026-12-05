@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Bebida de aspecto claro
 - Aromas florales frescos
 - Ideal para preparar cócteles
-- Bebida de aspecto claro
 - Con notas cítricas fuertes
 - Ideal con platos de ostras al estilo del sudoeste
 

@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Alto en proteínas y bajo en grasas y calorías
 - Pescado de carne blanca y suave textura
 - Estuchado, fácil apertura
 - Mantener en un lugar fresco y seco
-- Alto en proteínas y bajo en grasas y calorías
 - Preservado en aceite de oliva
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

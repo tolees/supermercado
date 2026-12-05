@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Pegamento decorativo brillante para manualidades, regalos, tarjetas, fotos
-- Efecto de purpurina pastel de caramelo
-- Boquilla fina para una aplicación precisa
 - Aplicación sin goteo
+- Boquilla fina para una aplicación precisa
 - Verde, azul, morado, rosa, rojo, amarillo
+- Efecto de purpurina pastel de caramelo
+- Pegamento decorativo brillante para manualidades, regalos, tarjetas, fotos
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B017LP6I4I{{</world>}}

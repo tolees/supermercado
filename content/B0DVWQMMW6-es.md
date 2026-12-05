@@ -31,8 +31,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 - Con protección de 4 celdas
 - Fórmula de gel ultraligera
 - Para alergias al sol y acné de Mallorca
-- Coral friendly
 - Resistente al agua
+- Coral friendly
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DVWQMMW6{{</world>}}

@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Atenúa las cicatrices
+- Fórmula no grasa de rápida absorción
 - Enriquecida con Ácido Hialurónico
 - Regeneradora
-- Fórmula no grasa de rápida absorción
+- Atenúa las cicatrices
 - Previene las estrías
 
 [🛒 Aquí!!!]({{< param buyurl >}})

@@ -29,10 +29,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - El color se desliza suavemente a través de los labios
+- Barra de labios con hidratación y acabado matte satinado
 - Fácil de aplicar
 - Color intenso, sensación aterciopelada
 - Fórmula con proteínas de seda que ayuda a hidratar los labios
-- Barra de labios con hidratación y acabado matte satinado
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0752G8FVD{{</world>}}

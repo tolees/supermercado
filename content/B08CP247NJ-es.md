@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Efecto desenredante
-- Repara el cabello seco y dañado
 - Brillo y control del encrespado
+- Repara el cabello seco y dañado
 - Facilita el peinado y el uso de la plancha
 
 [🛒 Visítala!!!]({{< param buyurl >}})

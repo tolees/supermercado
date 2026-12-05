@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Sabor intenso, afrutado, tostado, con taninos redondos y buen final
-- Protos Roble es un elegante vino elaborado 100% con uvas tinto fino de la Ribera del Duero con 6 meses de crianza en roble americano
-- Platos recomendados: Carnes de lechazo y caza, platos de pescado en salsa, arroces, pastas, carnes ligeras, sopas, verduras y hortalizas
-- La temperatura de servicio recomendada es de 14 - 17ºC. Es un vino elegante y completo, elaborado para disfrutar que puede evolucionar favorablemente durante los próximos 2-3 años.
 - Aroma expresivo, potente, complejo, con fruta fresca, especias dulces, notas de bayas rojas y con notas subyacentes de vainilla de la madera
+- Platos recomendados: Carnes de lechazo y caza, platos de pescado en salsa, arroces, pastas, carnes ligeras, sopas, verduras y hortalizas
+- Protos Roble es un elegante vino elaborado 100% con uvas tinto fino de la Ribera del Duero con 6 meses de crianza en roble americano
+- Sabor intenso, afrutado, tostado, con taninos redondos y buen final
+- La temperatura de servicio recomendada es de 14 - 17ºC. Es un vino elegante y completo, elaborado para disfrutar que puede evolucionar favorablemente durante los próximos 2-3 años.
 - Color cereza con ribete púrpura, limpio y brillante
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

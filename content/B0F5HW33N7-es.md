@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Contenido : 1 X 152 GR
-- Refinar al gusto con tofu, algas, salsa de pescado u otras verduras
-- La siguiente información se aplica a cada unidad del paquete
 - Saquitos de sopa instantánea Miso
-- Producto de Japón
 - Sin gluten
+- La siguiente información se aplica a cada unidad del paquete
+- Contenido : 1 X 152 GR
+- Producto de Japón
+- Refinar al gusto con tofu, algas, salsa de pescado u otras verduras
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0F5HW33N7{{</world>}}

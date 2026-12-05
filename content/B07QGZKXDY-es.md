@@ -29,10 +29,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Aplicar sobre cabello mojado o seco de largos a puntas y dejar el cabello secar al aire
-- 200 ml
-- Envase 100% reciclable
-- Leche de almendra ecológica procedente de la región de Pinoso (Alicante, España) y Savia de Agave originaria de México
 - Un desayuno diario para un pelo naturalmente hidratado, suave y sin apelmazar
+- 200 ml
+- Leche de almendra ecológica procedente de la región de Pinoso (Alicante, España) y Savia de Agave originaria de México
+- Envase 100% reciclable
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07QGZKXDY{{</world>}}

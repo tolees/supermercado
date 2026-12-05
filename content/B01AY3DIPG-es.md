@@ -28,13 +28,13 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Sabrosa y delicada; muy refrescante y suave; su paso por boca se caracteriza el recuerdo de los cereales ligeramente tostados
 - Contenido de alcohol (alc/vol.): 4.6 percent by volume
 - Como servir: Consumirla a unos 4-6 grados, para poder disfrutar de su sabor y su carácter refrescante
-- Cerveza suave
 - Alc. 4,6% vol.
-- Pack de 12 latas 33cl
 - Procedencia: Spain
-- Sabrosa y delicada; muy refrescante y suave; su paso por boca se caracteriza el recuerdo de los cereales ligeramente tostados
+- Pack de 12 latas 33cl
+- Cerveza suave
 - Tipo de alcohol: Lagers
 
 [🛒 Aquí!!!]({{< param buyurl >}})

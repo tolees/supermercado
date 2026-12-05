@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- No contiene azúcar
-- Con un embalaje práctico y fácil de transportar
 - Deja un aliento fresco
 - De textura dura
+- No contiene azúcar
+- Con un embalaje práctico y fácil de transportar
 - Con un fresco sabor a eucalipto
 
 [🛒 Aquí!!!]({{< param buyurl >}})

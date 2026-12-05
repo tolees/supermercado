@@ -29,12 +29,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Indicado para piel seca o mixta
-- Piel perfecta, cobertura media
-- Le informazioni seguenti si applicano a ciascuna unità della confezione
-- Cobertura media para un acabado natural
-- Hidrata y oculta las imperciones, poros y ojeras
 - Aplica la base de maquillaje con los dedos o una brocha des del centro hasta el exterior para mezclarla con el tono de tu piel
+- Hidrata y oculta las imperciones, poros y ojeras
+- Piel perfecta, cobertura media
 - La siguiente información se aplica a cada unidad del paquete
+- Cobertura media para un acabado natural
+- Le informazioni seguenti si applicano a ciascuna unità della confezione
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DZHPKNDD{{</world>}}

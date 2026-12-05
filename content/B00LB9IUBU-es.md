@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Notas de fondo: sándalo, ámbar, caramelo y vainilla
-- Notas de corazón: jazmín sambac y madreselva
 - Es una fragancia de la familia olfativa Floral Frutal Gourmand para mujeres
+- Notas de corazón: jazmín sambac y madreselva
 - Notas de salida: bayas silvestres
 
 [🛒 Comprar!!!]({{< param buyurl >}})

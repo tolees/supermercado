@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Personalización con la aplicación HomeRun
-- Potencia de succión doble* with carpet boost * frente a XU2100/20
 - 70 days hassle free
+- Potencia de succión doble* with carpet boost * frente a XU2100/20
+- Personalización con la aplicación HomeRun
 - Maximum coverage of your floor with LDS radar navigation
 - Vacuum and mop in one go
 

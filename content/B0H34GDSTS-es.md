@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Con té frío
 - Refrescante
 - Sin azúcar añadido
-- Sabor melocotón
 - Formato lata 330ml
-- Con té frío
+- Sabor melocotón
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0H34GDSTS{{</world>}}

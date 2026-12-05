@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Con una suave fragancia floral
-- Una fórmula energizante enriquecida con pigmentos morados y vitamina E
 - Resalta los tonos rubios
+- Una fórmula energizante enriquecida con pigmentos morados y vitamina E
 - Elimina los tonos cobrizos
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

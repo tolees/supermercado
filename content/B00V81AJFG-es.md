@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Notas de corazón: flor de osmanthus, jazmín y gardenia
-- Tipo: fresco y con encanto
 - Para: ella
+- Tipo: fresco y con encanto
 - Notas de salida: cítricos frescos, mandarina italiana y manzana verde
+- Notas de corazón: flor de osmanthus, jazmín y gardenia
 - Familia olfativa: floral oriental
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

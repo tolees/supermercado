@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Conservar en lugar fresco y seco
+- Tiene un sabor suave y delicado gracias a los cítricos mediterráneos y las fresas
 - La siguiente información se aplica a cada unidad del paquete
 - Apto como ingrediente para cócteles
 - El color es un rosa brillante y claro
-- Tiene un sabor suave y delicado gracias a los cítricos mediterráneos y las fresas
+- Conservar en lugar fresco y seco
 - Es refrescante y dulce al paladar
 
 [🛒 Aquí!!!]({{< param buyurl >}})

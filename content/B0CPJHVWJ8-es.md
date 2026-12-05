@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cada caja contiene 7 bolsas
 - No frito
+- Cada caja contiene 7 bolsas
 - El placer de picotear con Bicentury
 - Mini Tortitas sabor queso
 

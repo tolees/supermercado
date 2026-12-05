@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Caribbean Cream 680g de Cuétara'
-date: 2026-10-21 09:27:14
+date: 2026-12-04 15:55:55
 image: 'https://m.media-amazon.com/images/I/51rvXkmKmdL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0DGL9TM6Q/?tag=tolees-21'
 descuento: '3.51'
-average: '2.71'
+average: '2.718'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

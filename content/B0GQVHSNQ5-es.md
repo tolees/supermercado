@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Un pequeño placer para deleitar, complementario a la comida principal de tu gato
+- Con Salmón, con guarnición de arroz y zanahorias
 - Cada sobre de 45g proporciona una ración individual
 - Cortes delicados, cocinados cuidadosamente en un caldo delicioso
-- Con Salmón, con guarnición de arroz y zanahorias
-- Un pequeño placer para deleitar, complementario a la comida principal de tu gato
 - Soup Royale Con Salmón, con guarnición de arroz y zanahorias. Con Bacalo. Con Solla Un pequeño placer para deleitar, que complementa la comida principal de tu gato Elaborado con ingredientes de alta calidad Sin colorantes - Cortes delicados, cocinados cuidadosamente en un delicioso caldo - Exquisitas recetas de sopas que deleitarán a tu gato - Cada sobre de 45g ofrece una ración individual
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

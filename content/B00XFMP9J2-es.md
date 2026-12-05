@@ -30,9 +30,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - Con un sabor dulce
 - Zumo de naranjas apartir de concentrado
+- Una vez abierto conservar en el frigorífico
 - Agitar antes de usar
 - Ideal en cualquier momento del día
-- Una vez abierto conservar en el frigorífico
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B00XFMP9J2{{</world>}}

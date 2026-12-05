@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Antitranspirante Roll-on Dove Men+Care Clean Comfort 50 ml
+- Gel de ducha Dove Men+Care Clean Comfort 55 ml
 - Dentífrico Signal White Now 14 ml
 - Champú Tresemmé Hidratación Intensa 100 ml
-- Gel de ducha Dove Men+Care Clean Comfort 55 ml
+- Antitranspirante Roll-on Dove Men+Care Clean Comfort 50 ml
 - Cepillo de dientes plegable Signal
 
 [🛒 Aquí!!!]({{< param buyurl >}})

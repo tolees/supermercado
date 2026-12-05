@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Origen: DO Rías Baixas
-- Graduación: 12.5% vol.
+- Color amarillo con tonos acerados, finísimo carbónico y brillante. flores blancas (acacia y azahar), frutas tropicales.
 - Puede disfrutarlo desde ahora, bien conservado aguantará 2 años.
 - Ideal para combinar con pescado, marisco, queso, ensalada, pasta.
-- Color amarillo con tonos acerados, finísimo carbónico y brillante. flores blancas (acacia y azahar), frutas tropicales.
+- Origen: DO Rías Baixas
+- Graduación: 12.5% vol.
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B08LFDSJPL{{</world>}}

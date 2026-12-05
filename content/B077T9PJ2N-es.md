@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Listo en 1 minuto
+- Sin conservantes ni gluten
+- Producto troceado sin huesos
 - Pollo al ajillo con patatas asadas
 - Envase adecuado para microondas
-- Listo en 1 minuto
-- Producto troceado sin huesos
-- Sin conservantes ni gluten
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B077T9PJ2N{{</world>}}

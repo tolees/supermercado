@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Pantene Pro-V Repara y Protege Champú 3 en 1 para Pelo Dañado 6x300ml | Champú Acondicionador y Tratamiento en una Fórmula Pro-V con Antioxidantes'
-date: 2026-10-26 15:17:52
+date: 2026-12-04 21:14:42
 image: 'https://m.media-amazon.com/images/I/51imDrNPEdL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B08YG7XXLC/?tag=tolees-21'
 descuento: '33.23'
-average: '20.0829545454544'
+average: '20.078913043478121'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

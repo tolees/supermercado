@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Para un maquillaje óptimo
-- Deslizamiento fácil
-- Fácil de aplicar
 - La siguiente información se aplica a cada unidad del paquete
+- Fácil de aplicar
+- Deslizamiento fácil
+- Para un maquillaje óptimo
 - Le informazioni seguenti si applicano a ciascuna unità della confezione
 
 [🛒 Comprar!!!]({{< param buyurl >}})

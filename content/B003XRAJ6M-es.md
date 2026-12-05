@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Manos suaves y protegidas
 - Formato:500ml
-- Para todo tipo de pieles
 - Testado dermatológicamente
 - Un aroma limpio y refrescante
+- Para todo tipo de pieles
+- Manos suaves y protegidas
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B003XRAJ6M{{</world>}}

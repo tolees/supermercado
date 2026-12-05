@@ -28,15 +28,15 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Una receta sabrosa con proteínas de alta calidad
-- Sistema resellable para asegurar la máxima frescura
-- Alimento para perros adultos: Una dieta equilibrada y completa al 100 %
-- Prebióticos naturales para mejorar los sistemas digestivos sensibles
-- Sin aromas, colorantes ni conservantes artificiales. Sin soja, trigo ni cebada añadidos
-- Razas medianas y grandes
 - Carne y derivados de origen animal: aproximadamente el 30 % (los derivados de origen animal son aptos para el consumo humano)
+- Alimento para perros adultos: Una dieta equilibrada y completa al 100 %
+- Sistema resellable para asegurar la máxima frescura
 - Diseñado por nutricionistas de animales y revisado por veterinarios
+- Razas medianas y grandes
+- Prebióticos naturales para mejorar los sistemas digestivos sensibles
 - Biotina y zinc para una piel y pelo saludables. Vitamina D para unos huesos fuertes
+- Una receta sabrosa con proteínas de alta calidad
+- Sin aromas, colorantes ni conservantes artificiales. Sin soja, trigo ni cebada añadidos
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B07GFLKX76{{</world>}}

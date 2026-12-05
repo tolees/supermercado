@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Amstel Cerveza Lager Pack Lata 24 x 33cl'
-date: 2026-11-21 01:25:53
+date: 2026-12-04 18:21:23
 image: 'https://m.media-amazon.com/images/I/41RWlw0Q-oL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B07CNQ5KHG-es Amstel Cerveza Lager Pack Lata 24 x 33cl'
 sku: 'B07CNQ5KHG-es'
 tags: [ 'cerveza','🇪🇸', ]
-actualPrice: 10.99 EUR
+actualPrice: 11.75 EUR
 currency: EUR
-price: 10.99
+price: 11.75
 comparePrice: 17.29 EUR
 prodname: 'Amstel Cerveza Lager Pack Lata 24 x 33cl'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07CNQ5KHG/?tag=tolees-21'
-descuento: '36.44'
-average: '12.373953488372056'
+descuento: '32.04'
+average: '12.364427480915994'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

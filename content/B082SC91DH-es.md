@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Gel de baño cremoso Proteins Yogur & Avena enriquecido con proteínas de yogur y extractos naturales de avena.
-- CrueltyFree
 - Cremosidad e hidratación suave para pieles sensibles.
+- CrueltyFree
 - Extractos naturales: avena
 - Las proteínas del yogur y de la avena calman la piel, mejoran la elasticidad y aportan un efecto refrescante.
 

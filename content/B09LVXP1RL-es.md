@@ -31,8 +31,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 - Ligeramente dulce al paladar con un final increíble
 - Es una bebida elaborada según una receta tradicional
 - Tiene un olor limpio y agradable a frutos secos y madera, seguido de suaves notas de vainilla
-- Ideal para después de la cena
 - Adecuado como un regalo
+- Ideal para después de la cena
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B09LVXP1RL{{</world>}}

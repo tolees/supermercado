@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Con 4 sabores diferentes
-- Vienen envueltos individualmente
-- Ideal para compartir
-- Selección de turrones clásicos
 - Conservar en un lugar fresco y seco
+- Selección de turrones clásicos
+- Vienen envueltos individualmente
+- Con 4 sabores diferentes
+- Ideal para compartir
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0C4BL6SN7{{</world>}}

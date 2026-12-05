@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Poder anti manchas incluso en frío
 - Aporta luminosidad a tus prenda
-- Detergente en polvo con poder quitamanchas
 - Su fórmula penetra en profundidad y elimina las manchas resecas
+- Detergente en polvo con poder quitamanchas
 - Para blancos y colores
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

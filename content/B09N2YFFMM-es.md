@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Controla los brillos sin secar la piel
-- Apto para pieles sensibles y no obstruye poros; dermatológicamente testado
-- Fórmula Vegana
-- Item_form: Polvo
 - Cobertura media y ligera pero que dura todo el día
+- Controla los brillos sin secar la piel
+- Fórmula Vegana
+- Apto para pieles sensibles y no obstruye poros; dermatológicamente testado
+- Item_form: Polvo
 - A prueba de sudor y resistente al agua
 
 [🛒 Visítala!!!]({{< param buyurl >}})

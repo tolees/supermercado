@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Ricas en calcio y proteínas, así como ácidos grasos y Omega 3
 - Una opción para convertir cualquier momento en una ocasión especial
-- Adecuado para toda la familia
-- Se debe conservar en un lugar fresco y seco
+- Ricas en calcio y proteínas, así como ácidos grasos y Omega 3
 - Sardinillas en aceite de oliva
+- Se debe conservar en un lugar fresco y seco
+- Adecuado para toda la familia
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B01IU8EDDS{{</world>}}

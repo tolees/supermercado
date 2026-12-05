@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Sabor profundo, persistente y equilibrado
 - Color ambarino dorado, con viva transparencia, brillante, luminoso
 - En nariz tiene una intensidad aromática muy equilibrada
+- Sabor profundo, persistente y equilibrado
 - En boca es redondo, equilibrado, de toques tostados de dulcedumbre
 - 35 porcentaje en volumen de alcohol
 

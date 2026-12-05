@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- 4. No daña el cabello
 - 3. Máxima sedación y suavidad
 - 1. Limpieza suave del cabello y el cuero cabelludo
-- 4. No daña el cabello
 - 2. Protege y cuida el cuero cabelludo
 - 5. Antirizaje
 

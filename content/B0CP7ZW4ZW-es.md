@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- INGREDIENTES DE ORIGEN NATURAL: Realizado con el 95% de ingredientes naturales en fórmula biodegradable que limpia e hidrata sin resecar
-- LIMPIEZA DELICADA: Su textura suave y espumosa te brinda una limpieza delicada, para uso diario
-- PIEL SUAVE Y REVITALIZADA: Descubre la suavidad de la piel de un bebé con el Gel de Ducha Colonia, realizado con Extracto de Flor de Naranjo, y una fragancia fresca y delicada que despierta los sentidos y revitaliza la piel
 - SIN PARABENOS: Este gel de baño no contiene parabenos, es testado dermatológicamente y es apto para pieles sensibles, adecuado para uso diario y para enriquecer tus momentos de cuidado personal
+- LIMPIEZA DELICADA: Su textura suave y espumosa te brinda una limpieza delicada, para uso diario
+- INGREDIENTES DE ORIGEN NATURAL: Realizado con el 95% de ingredientes naturales en fórmula biodegradable que limpia e hidrata sin resecar
+- PIEL SUAVE Y REVITALIZADA: Descubre la suavidad de la piel de un bebé con el Gel de Ducha Colonia, realizado con Extracto de Flor de Naranjo, y una fragancia fresca y delicada que despierta los sentidos y revitaliza la piel
 - SENSATIONS: Descubre la línea Natural Honey Sensations, con productos que transforman tu rutina diaria en una experiencia sensorial de cuidado para tu piel
 
 [🛒 Comprar!!!]({{< param buyurl >}})

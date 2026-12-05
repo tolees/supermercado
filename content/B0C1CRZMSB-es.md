@@ -29,9 +29,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - El sabor más intenso para tomarte un break
-- Barrita recubierta de chocolate negro
 - Deliciosas barritas de crujiente galleta recubiertas de delicioso chocolate negro
 - 100% cacao de cultivo sostenible seleccionado a través de NESTLE Cocoa Plan; certificado Rainforest Alliance
+- Barrita recubierta de chocolate negro
 - Apto para vegetarianos
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

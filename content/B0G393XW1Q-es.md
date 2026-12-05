@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'H&S DermaXPro Champú Anticaspa Anticaída con Cafeína 800ml | Complejo de Ceramidas Hidrata el Cuero Cabelludo Seco Ayuda a Reforzar la Barrera Cutánea'
-date: 2026-10-26 10:39:42
+date: 2026-12-05 08:35:12
 image: 'https://m.media-amazon.com/images/I/31nNpZ--oEL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0G393XW1Q/?tag=tolees-21'
 descuento: '23.09'
-average: '9.90666666666668'
+average: '9.913076923076936'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

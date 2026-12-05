@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Los Doritos más picantes ahora enrollados
-- Crujido más explosivo
 - Bolsa individual
+- Crujido más explosivo
 - Tus doritos ahora con sabor picante
 
 [🛒 Aquí!!!]({{< param buyurl >}})

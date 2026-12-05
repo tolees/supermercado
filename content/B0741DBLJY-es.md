@@ -29,9 +29,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Caramelos de goma
-- Deliciosas piezas en forma de estrellitas
-- Mix de sabores frutales
 - Conservar en lugar fresco y seco
+- Mix de sabores frutales
+- Deliciosas piezas en forma de estrellitas
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0741DBLJY{{</world>}}

@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Cada caja contiene 8 packs
-- Cada pack contiene aproximadamente 13 tortitas
-- Tortitas de maíz sabor olivas y cebollino (8unidades)
 - 44kcal por Tortita
+- Tortitas de maíz sabor olivas y cebollino (8unidades)
+- Cada pack contiene aproximadamente 13 tortitas
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0BWNG9XVN{{</world>}}

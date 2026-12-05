@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Nestlé Caja Roja Selection 322gr'
-date: 2026-12-03 13:31:23
+date: 2026-12-04 17:44:53
 image: 'https://m.media-amazon.com/images/I/31HLo352VpL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

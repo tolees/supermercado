@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Contiene sulfitos
-- Bebida de vino y zumo de uva
 - Almacenar en un sitio seco y oscuro
+- Bebida de vino y zumo de uva
 - Realizado con endulcolantes
 - Servir a temperatura ambiente
 

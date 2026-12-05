@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Amazon Basics Bolsas de basura para perros con dispensador y clip para correa sin perfume 600 bolsas 40 paquetes de 15 bolsas'
-date: 2026-12-02 08:50:59
+date: 2026-12-04 12:27:07
 image: 'https://m.media-amazon.com/images/I/41yjV8iXySL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B00NABTG60/?tag=tolees-21'
 descuento: '12.93'
-average: '12.769454545454547'
+average: '12.727857142857145'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

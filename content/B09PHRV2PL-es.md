@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Activo Antibacteriano, Agente Desodorante y Clorohidrato de Aluminio.
-- Antitranspirante, 0% Alcohol.
 - Babaria desodorante Skin Protect +.
 - Aplicar sobre las axilas, una vez estén limpias y secas. Interrumpir el uso si aparecen irritaciones. Dejar secar antes de vestirse.
+- Antitranspirante, 0% Alcohol.
 - skin type: Normal
+- Activo Antibacteriano, Agente Desodorante y Clorohidrato de Aluminio.
 - Protege la sudoración eficazmente durante 48h.
 
 [🛒 Visítala!!!]({{< param buyurl >}})

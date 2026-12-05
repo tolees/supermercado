@@ -29,11 +29,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - La siguiente información se aplica a cada unidad del paquete
-- En la boca es con cuerpo y toques de humo de madera dulce
-- Apto como regalo para una ocasión especial
-- El color es ámbar
-- Conservar en un lugar fresco y seco
 - Se puede servir solo o como base para cócteles
+- Conservar en un lugar fresco y seco
+- En la boca es con cuerpo y toques de humo de madera dulce
+- El color es ámbar
+- Apto como regalo para una ocasión especial
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DJMRHYQQ{{</world>}}

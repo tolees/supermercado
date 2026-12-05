@@ -29,9 +29,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Paleta De Maquillaje
+- shiseido
 - maquillaje
 - shise.col.laquerink lipshine - 308 [shiseido]
-- shiseido
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B07FKPN1WV{{</world>}}

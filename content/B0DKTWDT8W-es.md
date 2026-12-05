@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Con una textura cremosa
-- Elaboración tradicional
 - Galletas tradicionales con pepitas de chocolate
+- Elaboración tradicional
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DKTWDT8W{{</world>}}

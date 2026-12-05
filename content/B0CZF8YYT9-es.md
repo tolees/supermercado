@@ -30,9 +30,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - Tiene una textura ligera que no resalta las arrugas
 - Elimina las ojeras al instante
-- La siguiente información se aplica a cada unidad del paquete
-- Se aplica con facilidad gracias a su esponja
 - Enmascara los ojos hinchados y oculta las líneas finas de expresión
+- Se aplica con facilidad gracias a su esponja
+- La siguiente información se aplica a cada unidad del paquete
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CZF8YYT9{{</world>}}

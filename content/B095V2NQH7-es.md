@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Funda envoltorio de yute de gran calidad para regalo (Rojo, Beige, Azul)
 - Pingus
-- Flor de Pingus
 - Botella de Vino de 75 cl
+- Flor de Pingus
+- Funda envoltorio de yute de gran calidad para regalo (Rojo, Beige, Azul)
 - Vino Tinto Ribera del Duero
 
 [🛒 Visítala!!!]({{< param buyurl >}})

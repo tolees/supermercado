@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Embotellada en origen en Brakel, Bélgica
-- Conservar en lugar fresco y seco
 - Agua mineral natural
+- Conservar en lugar fresco y seco
+- Embotellada en origen en Brakel, Bélgica
 - Contiene minerales naturales
 - Sabor perfectamente equilibrado
 

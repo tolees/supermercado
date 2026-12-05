@@ -1,25 +1,25 @@
 ---
 layout: post
-title: 'Kim Ve Wong Salsa Soja Frasco 150ml'
-date: 2026-10-09 05:01:20
+title: 'Kim Ve Wong Salsa Soja Frasco 150ml | Fermentada de forma tradicional. Contiene trigo y soja. Apto para verduras arroz carnes pescados y sushi'
+date: 2026-12-04 23:13:03
 image: 'https://m.media-amazon.com/images/I/418IWRI7jlL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
 author: 'tole.es'
-slug: 'B00DN9IQDS-es Kim Ve Wong Salsa Soja Frasco 150ml'
+slug: 'B00DN9IQDS-es Kim Ve Wong Salsa Soja Frasco 150ml | Fermentada de forma...'
 sku: 'B00DN9IQDS-es'
-tags: [ 'soja','🇪🇸', ]
-actualPrice: 2.79 EUR
+tags: [ 'arroz','soja','trigo','🇪🇸', ]
+actualPrice: 2.09 EUR
 currency: EUR
-price: 2.79
-comparePrice: 2.79 EUR
-prodname: 'Kim Ve Wong Salsa Soja Frasco 150ml'
+price: 2.09
+comparePrice: 2.76 EUR
+prodname: 'Kim Ve Wong Salsa Soja Frasco 150ml | Fermentada de forma tradicional. Contiene trigo y soja. Apto para verduras arroz carnes pescados y sushi'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B00DN9IQDS/?tag=tolees-21'
-descuento: '0.00'
-average: '2.89050000000001'
+descuento: '24.28'
+average: '2.8177272727272817'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

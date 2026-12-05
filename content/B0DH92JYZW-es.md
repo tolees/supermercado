@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Sin efectos secundarios (somnolencia), Fácil para tomar, sin sabor, sin olor
-- Campos de aplicación: Respiración - Malestar estacional
-- Cápsulas Allergoforce con aceites esenciales 100% naturales que incluyen el de manzanilla alemana, beneficioso en caso de irritaciones
-- 12-18 años: 1 cápsula al día durante 14 días en periodos sensibles. Adultos: 2 cápsulas al día durante 14 días a lo largo de todo el periodo sensible. Dejar un descanso de 5 días entre curas
 - Con aceites esenciales 100% naturales : Hinojo, Jengibre, Menta piperita, Manzanilla alemana, Limón, Pino silvestre
+- Cápsulas Allergoforce con aceites esenciales 100% naturales que incluyen el de manzanilla alemana, beneficioso en caso de irritaciones
+- Campos de aplicación: Respiración - Malestar estacional
+- Sin efectos secundarios (somnolencia), Fácil para tomar, sin sabor, sin olor
+- 12-18 años: 1 cápsula al día durante 14 días en periodos sensibles. Adultos: 2 cápsulas al día durante 14 días a lo largo de todo el periodo sensible. Dejar un descanso de 5 días entre curas
 - La siguiente información se aplica a cada unidad del paquete
 
 [🛒 Visítala!!!]({{< param buyurl >}})

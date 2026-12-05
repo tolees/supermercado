@@ -28,13 +28,13 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Paté en tarrinas sabor pollo
+- Paté en tarrinas sabor pollo
 - Indicado para perros adultos (1-10 años) pequeños (1-8 años)
+- Fácil de digerir
 - Indicado para perros adultos (1-10 años) pequeños (1-8 años)
 - Alimento completo y equilibrado para perros pequeños
 - Sin colorantes ni conservantes
-- Paté en tarrinas sabor pollo
-- Paté en tarrinas sabor pollo
-- Fácil de digerir
 - Alimento completo y equilibrado para perros pequeños
 
 [🛒 Aquí!!!]({{< param buyurl >}})

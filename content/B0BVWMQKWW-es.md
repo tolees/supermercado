@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Gallina Blanca Caldo Casero de Cocido 100% Natural 1L Paquete de 4 | Sin conservantes sin gluten y bajo en grasa'
-date: 2026-10-29 20:06:35
+date: 2026-12-05 12:30:30
 image: 'https://m.media-amazon.com/images/I/516OU1YPKHL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0BVWMQKWW/?tag=tolees-21'
 descuento: '3.53'
-average: '7.00904761904762'
+average: '7.111739130434783'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

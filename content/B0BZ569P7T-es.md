@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Old Spice Night Panther Desodorante en Barra para Hombre 4x50ml | Frescura Durante 24 Horas Fragancia Duradera Protección contra el Mal Olor Sin Aluminio Invisible en Ropa Blanca y Negra'
-date: 2026-10-22 07:04:48
+date: 2026-12-05 07:08:41
 image: 'https://m.media-amazon.com/images/I/41qvvKve1rL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0BZ569P7T/?tag=tolees-21'
 descuento: '22.99'
-average: '10.8034482758621'
+average: '10.815483870967771'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

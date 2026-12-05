@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Calvo Atún Claro en Aceite de Oliva Virgen Extra Pack3 x 65g'
-date: 2026-12-03 22:05:43
+date: 2026-12-05 10:31:43
 image: 'https://m.media-amazon.com/images/I/419btwBc6hL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B08VPMC7XJ-es Calvo Atún Claro en Aceite de Oliva Virgen Extra Pack3 x 65g'
 sku: 'B08VPMC7XJ-es'
 tags: [ 'aceite','atún','claro','de','extra','oliva','virgen','🇪🇸', ]
-actualPrice: 4.49 EUR
+actualPrice: 4.36 EUR
 currency: EUR
-price: 4.49
-comparePrice: 4.49 EUR
+price: 4.36
+comparePrice: 4.52 EUR
 prodname: 'Calvo Atún Claro en Aceite de Oliva Virgen Extra Pack3 x 65g'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B08VPMC7XJ/?tag=tolees-21'
-descuento: '0.00'
-average: '3.9693506493506501'
+descuento: '3.54'
+average: '3.9792405063291145'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -29,10 +29,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Doble Capa
+- Certificadas con Ecolabel (Etiqueta Ecológica Europea) y FSC (papel procedente de bosque sostenibles)
 - Servilletas Respetuosas con el medio ambiente
 - 33x33cm
 - 90 unidades
-- Certificadas con Ecolabel (Etiqueta Ecológica Europea) y FSC (papel procedente de bosque sostenibles)
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07TVJY2YT{{</world>}}

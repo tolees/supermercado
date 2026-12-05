@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Dove Jabón original en pastilla para cara cuerpo y manos con 1/4 de crema hidratante 90 g'
-date: 2026-10-21 10:21:22
+date: 2026-12-04 23:24:19
 image: 'https://m.media-amazon.com/images/I/41nARRrgtrL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0B1N5CLG8/?tag=tolees-21'
 descuento: '25.83'
-average: '1.20555555555555'
+average: '1.1739999999999948'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

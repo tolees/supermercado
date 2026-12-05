@@ -30,9 +30,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - ISFM, la Asociación Internacional de Medicina Felina, reconoce la contribución nutricional de PURINA al bienestar felino
 - Reduce los alérgenos sobre el pelo del gato*
+- Pavo de alta calidad3 como ingrediente nº 1
 - Probado que ayuda a una digestión saludable gracias a prebióticos naturales
 - Apoya un sistema inmunitario saludable gracias a un alto nivel de proteina y vitaminas C y E
-- Pavo de alta calidad3 como ingrediente nº 1
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B093CB1MSY{{</world>}}

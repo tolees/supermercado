@@ -30,9 +30,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Con fragancia afrutada nutritiva
 - Este tratamiento capilar Gliss con HAPTIQ System crea microenlaces y refuerza la estructura del cabello
-- Resultados visibles y palpables
-- El 97% de los ingredientes son de origen natural
 - Cabello brillante y suave, con una fragancia afrutada
+- El 97% de los ingredientes son de origen natural
+- Resultados visibles y palpables
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CR6QVXV1{{</world>}}

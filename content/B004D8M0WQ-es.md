@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'ORLANDO Tomate Frito Clásico Brik de 3 x 212g sin gluten'
-date: 2026-10-23 19:48:54
+date: 2026-12-05 11:26:07
 image: 'https://m.media-amazon.com/images/I/51DiczhIYeL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B004D8M0WQ/?tag=tolees-21'
 descuento: '0.00'
-average: '2.12642857142857'
+average: '2.1018749999999988'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Dermatológicamente testado, Sin ingredientes de origen animal
 - Su textura cremosa y suave está enriquecida con un complejo a base de ácido hialurónico y extracto de nuez italiana de origen sostenible
 - Acondicionador nutritivo, desarrollado en colaboración con Rossano Ferretti, Global Celebrity Hairstylist
 - Mejora el aspecto del cabello dañado y la resistencia a la rotura
+- Dermatológicamente testado, Sin ingredientes de origen animal
 - Su fórmula vegana contiene un 98 % de ingredientes procedentes de materias primas de origen natural
 
 [🛒 Visítala!!!]({{< param buyurl >}})

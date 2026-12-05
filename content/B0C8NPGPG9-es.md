@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Preparados con ingredientes naturales seleccionados de alta calidad
 - Sin colorantes, aromatizantes y conservantes artificiales añadidos
 - Alimento 100% completo y equilibrado
+- Preparados con ingredientes naturales seleccionados de alta calidad
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0C8NPGPG9{{</world>}}

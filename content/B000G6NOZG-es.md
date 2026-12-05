@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- De la marca Ralph Lauren
-- Contiene 75ml
 - Este producto está indicado para hSombras
+- Contiene 75ml
+- De la marca Ralph Lauren
 - Las notas olfativas principales de este producto son cítrico, floral y afrutado
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

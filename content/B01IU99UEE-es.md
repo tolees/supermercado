@@ -1,25 +1,25 @@
 ---
 layout: post
-title: 'ALBO - Calamares en Salsa Americana  110g'
-date: 2025-10-23 05:33:01
-image: 'https://m.media-amazon.com/images/I/51MHr2T42bL._SL500_._SL400_.jpg'
+title: 'Albo Conserva de Calamares en Salsa Americana en Trozos Lata 112 g'
+date: 2026-12-05 12:39:06
+image: 'https://m.media-amazon.com/images/I/51J7NAID0qL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
 author: 'tole.es'
-slug: 'B01IU99UEE-es ALBO - Calamares en Salsa Americana 110g'
+slug: 'B01IU99UEE-es Albo Conserva de Calamares en Salsa Americana en Trozos...'
 sku: 'B01IU99UEE-es'
-tags: [ 'Alimentación y bebidas','Arborist Merchandising Root','Conservas','Conservas de pescado y marisco','albo','🇪🇸', ]
-actualPrice: 2.81 EUR
+tags: [ 'albo','conserva','🇪🇸', ]
+actualPrice: 2.86 EUR
 currency: EUR
-price: 2.81
-comparePrice: 2.81 EUR
-prodname: 'ALBO - Calamares en Salsa Americana  110g'
+price: 2.86
+comparePrice: 2.86 EUR
+prodname: 'Albo Conserva de Calamares en Salsa Americana en Trozos Lata 112 g'
 country: 'es'
 flag: '🇪🇸'
-brand: 'ALBO'
+brand: ''
 buyurl: 'https://www.amazon.es/dp/B01IU99UEE/?tag=tolees-21'
 descuento: '0.00'
-average: '2.81'
+average: '2.835'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
@@ -28,11 +28,6 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Origen: España
-- Alérgenos: pescado, crustaceos y marisco
-- Calamares en conserva con Salsa Americana.
-- Mantener en un lugar fresco y seco
-- Apertura fácil
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B01IU99UEE{{</world>}}

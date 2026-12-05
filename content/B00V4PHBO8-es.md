@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Envase: 400 ml
-- Para piel sensible
 - Gel de baño
+- Para piel sensible
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B00V4PHBO8{{</world>}}

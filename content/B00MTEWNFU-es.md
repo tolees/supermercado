@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Se debe conservar en un lugar fresco y seco
 - Disfrútala sola, o como guarnición
-- Ensalada rusa con atún
 - óptima para aquellas personas con un ritmo de vida dinámico
+- Se debe conservar en un lugar fresco y seco
+- Ensalada rusa con atún
 - Adecuado para toda la familia
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

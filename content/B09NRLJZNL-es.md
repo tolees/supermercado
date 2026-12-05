@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - Bebida con zumo de frutas concentrado en formato PET 1L. Agitar antes de usar, una vez abierto conservar en el frigorífico
 - Granini - Bebida de frutas Arándanos y Uva a partir de Zumo de frutas 1L Clásicos Mix
-- Zumo de arándanos y uva como principales ingredientes, con propiedades altamente diuréticas
 - Bebida con zumo de arándanos y uva con un contenido de fruta de 68%. Este es el contenido óptimo de fruta para que su sabor y textura sea así de buena
+- Zumo de arándanos y uva como principales ingredientes, con propiedades altamente diuréticas
 - Bebida de arándanos y uva hecha a partir de zumo de arándano y uva con vitamina E y D
 
 [🛒 Comprar!!!]({{< param buyurl >}})

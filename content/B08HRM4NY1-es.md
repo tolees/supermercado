@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Disfruta de los beneficios de Halls, brindando un momento de frescor en tu garganta en cualquier momento
 - Con ingredientes de calidad, Halls garantiza un sabor intenso y delicioso; combinando el sabor a sandía sin azúcar con un toque refrescante
-- Cada paquete contiene 4 envases de 32 g, diseñados para su fácil transporte, permitiendo degustarlos en cualquier ocasión, ya sea en el trabajo, en casa o mientras viajáis
+- Disfruta de los beneficios de Halls, brindando un momento de frescor en tu garganta en cualquier momento
 - Halls Caramelos Refrescantes es la elección para quienes buscan un delicioso sabor sandía
+- Cada paquete contiene 4 envases de 32 g, diseñados para su fácil transporte, permitiendo degustarlos en cualquier ocasión, ya sea en el trabajo, en casa o mientras viajáis
 - Halls llegó a España en los años 70 convirtiéndose a día de hoy en el número uno de caramelos refrescantes en España
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

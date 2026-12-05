@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Las notas olfativas principales de este producto son amaderado y afrutado.
-- Contiene 50 ml.
-- De la marca Burberry.
 - Este producto está indicado para mujeres.
+- Las notas olfativas principales de este producto son amaderado y afrutado.
+- De la marca Burberry.
+- Contiene 50 ml.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0009OAH1O{{</world>}}

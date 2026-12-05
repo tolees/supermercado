@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Sopa Deshidratada Knorr de Letritas 82g
 - Sopa para niños en formato sobre
-- ¡Con más pasta y un 25% menos de sal!**
-- Una sopa elaborada sin conservantes*, sin colorantes y sin glutamato
+- Sopa Deshidratada Knorr de Letritas 82g
 - Sopa para niños elaborada con verduras frescas procedentes de la agricultura sostenible
 - ¡Las sopas para niños más divertidas!
+- Una sopa elaborada sin conservantes*, sin colorantes y sin glutamato
+- ¡Con más pasta y un 25% menos de sal!**
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B08MRT3JP2{{</world>}}

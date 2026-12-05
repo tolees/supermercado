@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Se puede servir sola o can leche, azúcar o miel
-- Tiene un sabor intenso
 - Café tostado y molido
-- Apto para compartir con los amigos
 - La siguiente información se aplica a cada unidad del paquete
+- Tiene un sabor intenso
+- Se puede servir sola o can leche, azúcar o miel
+- Apto para compartir con los amigos
 - Envase inteligente para conserva el aroma
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

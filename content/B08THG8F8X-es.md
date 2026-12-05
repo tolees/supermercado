@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Mejora la experiencia de beber café
 - Cafetera hogareña
+- Mejora la experiencia de beber café
 - Para hacer espressos
 
 [🛒 Aquí!!!]({{< param buyurl >}})

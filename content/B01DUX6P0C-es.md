@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Cereales sin colorantes ni aromas artificiales
+- Cereales sin colorantes ni aromas artificiales
 - Con cereales integrales
-- Cereales sin colorantes ni aromas artificiales
-- Cereales sin colorantes ni aromas artificiales
 - Granolas que se mantienen deliciosamente crujientes incluso con leche caliente
 - Despierta tus sentidos con la deliciosa combinación de crujientes granolas de avena, irresistibles pepitas de chocolate y avellanas tostadas
 

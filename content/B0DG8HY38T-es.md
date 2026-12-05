@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Ingredientes 100% naturales, sin gluten, sin colorantes ni conservantes
-- Comida española fácil de preparar: al baño maria, en cazo o al microondas
 - Disfruta de un plato típico de la cocina casera española, con la calidad de LITORAL
+- Comida española fácil de preparar: al baño maria, en cazo o al microondas
 - Fabada Asturiana con selecto embutido elaborado en Asturias (Morcilla y chorizo Asturiano)
 
 [🛒 Aquí!!!]({{< param buyurl >}})

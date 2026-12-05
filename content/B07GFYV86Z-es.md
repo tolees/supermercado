@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'by Amazon - Alimento seco Completo para Gatos Adultos con Pollo Pavo y Verduras 1 Pack de 3 kg'
-date: 2026-11-26 09:36:20
+date: 2026-12-04 15:03:04
 image: 'https://m.media-amazon.com/images/I/41kVfSd2MeL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07GFYV86Z/?tag=tolees-21'
 descuento: '0.00'
-average: '5.905'
+average: '5.934'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

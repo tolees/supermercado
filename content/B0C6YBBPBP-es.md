@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Es vegana, clean y con materiales reciclados y reciclables
-- Corrector líquido Multi Perfector de Max Factor, que disimula, ilumina y cubre
 - Hidrata hasta 24h, es ligera, resistente al agua y no apelmaza
+- Corrector líquido Multi Perfector de Max Factor, que disimula, ilumina y cubre
+- Es vegana, clean y con materiales reciclados y reciclables
 - Aplicador de gran tamaño para una aplicación sencilla
 - Su fórmual es de cobertura media, suave y uniforme, y contiene pigmentos reflectantes de la luz
 

@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - Tonos cálidos en bronce y melocotón para un cutis armonioso
 - Perfecto para un brillo natural – ideal para todo tipo de piel
-- Set de maquillaje de 7 piezas para un brillo radiante y veraniego
 - Incluye glow tint, stick facial, paleta de sombras y otros esenciales
+- Set de maquillaje de 7 piezas para un brillo radiante y veraniego
 - Para rostro, ojos y labios – crea un look fresco y luminoso
 
 [🛒 Comprar!!!]({{< param buyurl >}})

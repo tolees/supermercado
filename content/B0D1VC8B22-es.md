@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Pantene Pro-V Miracles Bond Repair Champú Mascarilla y Acondicionador Pelo | Formatos de 300 y 150 ml Cuidado Intensivo para el Cabello Seco y Dañado'
-date: 2026-12-02 21:03:00
+date: 2026-12-04 21:30:15
 image: 'https://m.media-amazon.com/images/I/41VDUtH+K2L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0D1VC8B22/?tag=tolees-21'
 descuento: '22.56'
-average: '18.99'
+average: '18.49'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

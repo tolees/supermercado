@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Prebióticos para el bienestar de la microbiota intestinal
 - Nutrición diaria equilibrada y completa
 - Glucosamina y condroitina para el apoyo de las articulaciones
-- Prebióticos para el bienestar de la microbiota intestinal
 - Formato de croqueta ideal para perros de todos los tamaños
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

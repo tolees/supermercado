@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Lotus Biscoff Crema para Untar | Cremoso | Tarro PET | 400g | Sabor a Galleta Caramelizada | Vegano | Sin Frutos Secos | Sin Colorantes ni Aromas Añadidos'
-date: 2026-12-01 13:12:03
+date: 2026-12-05 09:14:19
 image: 'https://m.media-amazon.com/images/I/41B3uVe5IXL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0BPMM551J/?tag=tolees-21'
 descuento: '34.04'
-average: '3.2628037383177522'
+average: '3.2488073394495367'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

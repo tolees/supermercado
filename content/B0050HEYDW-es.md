@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Color: Marrón rojizo oscuro intenso
 - Final: Largo y persistente
-- Nariz: Vainilla dulce de bourbon, toques de mazapán y almendras
 - Sabor: A nuez, ligeramente amargo
+- Nariz: Vainilla dulce de bourbon, toques de mazapán y almendras
+- Color: Marrón rojizo oscuro intenso
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0050HEYDW{{</world>}}

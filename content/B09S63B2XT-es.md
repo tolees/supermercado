@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Apto para un regalo
 - Marca del producto: Schwarzkopf
+- Apto para un regalo
 - Hecho de ingredientes de calidad
 - Para uso diario
 

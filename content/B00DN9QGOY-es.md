@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Elaborado en un establecimiento que también utiliza frutos de cáscara, soja.
 - Sin gluten
+- Elaborado en un establecimiento que también utiliza frutos de cáscara, soja.
 - Ecológico
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- English Breakfast Tea. Descafeinado. Desde 1706. Complejo & Balanceado
+- Una mezcla tradicional de tés negros, que crea un sabor rico y satisfactorio.
 - Intensidad media: 4 de 5
 - Ingredientes: Té negro descafeinado
-- Una mezcla tradicional de tés negros, que crea un sabor rico y satisfactorio.
+- English Breakfast Tea. Descafeinado. Desde 1706. Complejo & Balanceado
 - Formato: 25 bolsitas
 
 [🛒 Aquí!!!]({{< param buyurl >}})

@@ -29,9 +29,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Fórmula limpia y vegana.
+- Efecto labios rellenos.
 - Textura rica y suave.
 - Enriquecida con ácido hialurónico y escualeno.
-- Efecto labios rellenos.
 - Aplicador único XXL.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

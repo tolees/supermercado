@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Fórmula suave y cremosa para un uso cómodo durante todo el día
+- Color intenso hasta 8 horas
 - Tecnología Color Protect para proteger el color
 - Colores intensos que llaman la atención
-- Color intenso hasta 8 horas
 - Color duradero y labio sedoso
-- Fórmula suave y cremosa para un uso cómodo durante todo el día
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0047X6QEA{{</world>}}

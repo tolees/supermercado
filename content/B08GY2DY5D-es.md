@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Babaria - Crema Corporal Coco | Ultra Hidratante y Antioxidante | Todo Tipo De Pieles | Reafirmante Hidratación 24h Con Vitamina C | 500ml'
-date: 2026-11-07 08:38:25
+date: 2026-12-04 21:21:37
 image: 'https://m.media-amazon.com/images/I/31gIRYFrSeL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B08GY2DY5D-es Babaria - Crema Corporal Coco | Ultra Hidratante y...'
 sku: 'B08GY2DY5D-es'
 tags: [ 'babaria','🇪🇸', ]
-actualPrice: 7.15 EUR
+actualPrice: 4.99 EUR
 currency: EUR
-price: 7.15
-comparePrice: 9.75 EUR
+price: 4.99
+comparePrice: 8.94 EUR
 prodname: 'Babaria - Crema Corporal Coco | Ultra Hidratante y Antioxidante | Todo Tipo De Pieles | Reafirmante Hidratación 24h Con Vitamina C | 500ml'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B08GY2DY5D/?tag=tolees-21'
-descuento: '26.67'
-average: '6.1340000000000021'
+descuento: '44.18'
+average: '5.8071428571428587'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

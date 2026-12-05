@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Pastillas para el lavavajillas para uso profesional
 - Apto para ciclos cortos de 1-5 minutos
-- Limpieza en profundidad
 - Eficaz en manchas difíciles de comida como carne picada, yema de huevo, zumos de fruta, vino
+- Limpieza en profundidad
 - Eficaz contra la grasa
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

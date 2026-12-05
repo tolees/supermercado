@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Sin efecto apelmazado
-- Se elimina con un ligero cepillado
 - Protege el cabello de la humedad
+- Se elimina con un ligero cepillado
 - Mantiene el peinado perfecto
+- Sin efecto apelmazado
 - Con micro-difusor para una vaporización ultra fina
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

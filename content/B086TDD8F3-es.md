@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Aplicador de trazo súper preciso
-- Consigue un look más premium
 - Amplia gama de tonos y acabados
+- Consigue un look más premium
 - Color intenso
 - Fórmula que dura hasta 24H y WTP
 

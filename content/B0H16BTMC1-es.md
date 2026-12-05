@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'H&S Old Spice Captain Champú Anticaspa 800ml | Actúa desde el Primer Lavado Hasta 100% de Protección contra la Caspa Clínicamente Probado Fragancia Duradera'
-date: 2026-12-03 15:24:29
+date: 2026-12-05 10:07:46
 image: 'https://m.media-amazon.com/images/I/31ZeJYntNsL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

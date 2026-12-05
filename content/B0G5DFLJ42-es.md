@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- La siguiente información se aplica a cada unidad del paquete
-- Mimosín es el suavizante que lleva cuidando tu ropa desde hace más de 40 años
 - Cuidado: ayuda a suavizar las fibras de tu ropa, dejándolas suaves
 - Mayor frescor: fórmula con x2 duración del frescor
 - Extra-fragancia: Mimosín Frescor Floral aporta a la ropa una óptima fragancia duradera con notas florales, con una base afrutada y refrescante de melocotón
+- Mimosín es el suavizante que lleva cuidando tu ropa desde hace más de 40 años
+- La siguiente información se aplica a cada unidad del paquete
 - Tecnología Stay Fresh: diseñado para preservar el aroma y liberar frescor cuando la ropa está recién lavada, en tu armario y durante su uso
 
 [🛒 Visítala!!!]({{< param buyurl >}})

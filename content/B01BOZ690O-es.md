@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Con una fórmula reparadora con Dexpantenol.
 - Alivia inmediatamente la sensación de tirantez de la piel, proporcionando un confort instantáneo.
+- Con una fórmula reparadora con Dexpantenol.
 - Calma y protege durante todo el día.
 - Enriquecido con aceites protectores.
 - Mira en profundidad.

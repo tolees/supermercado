@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - ORIGEN NATURAL: Hasta un 99% de ingredientes de origen natural.
-- CHAMPÚ: Champú Calmante para cuero cabelludo sensible y seco.
 - CALMANTE: Formulado con Té Blanco, Provitamina B5, propiedades antioxidantes y calmantes y glicerina vegetal para dejar el cabello hidratado y suave
 - SUAVE PARA LA PIEL: Formulado sin siliconas, ideal para cuero cabelludo seco y delicado.
+- CHAMPÚ: Champú Calmante para cuero cabelludo sensible y seco.
 - SUAVE PARA LA PIEL: Formulado con ingredientes de origen natural - adecuado para pieles y cueros cabelludos sensibles
 
 [🛒 Aquí!!!]({{< param buyurl >}})

@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Imponente rojo granate; su aroma nos obsequia con ahumados, pan de higos, toffee y cuero; en boca es intenso y se expande a medida que lo degustamos; taninos todavía vivos
-- Bebida de vino
 - Beber con moderación
+- Bebida de vino
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CQXPM2XK{{</world>}}

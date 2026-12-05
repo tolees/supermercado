@@ -29,9 +29,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Producto de alta calidad
-- Género, mujer
-- Tipo de producto, gel fijador
 - Marca, wella
+- Tipo de producto, gel fijador
+- Género, mujer
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B076JQPY1Z{{</world>}}

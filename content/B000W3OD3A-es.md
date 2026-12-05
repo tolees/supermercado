@@ -29,10 +29,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Cobertura alta, acabado luminoso y natural
-- Libre de aceites, adecuado para todo tipo de pieles
-- Cobertura líquida de larga duración
-- Fórmula a prueba de roces, no mancha ni se transfiere
 - No comedogénico; no obstruye los poros
+- Fórmula a prueba de roces, no mancha ni se transfiere
+- Cobertura líquida de larga duración
+- Libre de aceites, adecuado para todo tipo de pieles
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B000W3OD3A{{</world>}}

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'KICK THE RULES - Crema de Chocolate con Tequila - 15º - Botella de 0 7L - Tequila de Chocolate'
-date: 2026-10-10 22:44:30
+date: 2026-12-04 12:36:27
 image: 'https://m.media-amazon.com/images/I/31DhDVgwtAL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B09VQGXZLV/?tag=tolees-21'
 descuento: '0.00'
-average: '10.6144444444444'
+average: '10.729999999999963'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

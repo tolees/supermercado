@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Producto sin gluten
-- Copos gruesos de avena
 - Se pueden consumir directamente o mezclada con leche
-- De agricultura ecológica
+- Producto sin gluten
 - Ideal como desayuno o merienda
+- Copos gruesos de avena
+- De agricultura ecológica
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07P57WXBH{{</world>}}

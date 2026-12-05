@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Original Source Gel de Ducha Limón y Árbol de Té 250 ml Pack de 6'
-date: 2026-10-07 04:19:31
+date: 2026-12-05 11:46:49
 image: 'https://m.media-amazon.com/images/I/51Z-0ZrLC+L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

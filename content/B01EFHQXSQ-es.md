@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Con olor de rosa
-- Desodorante roll on para mujeres
 - Proporciona protección contra la transpiración
+- Desodorante roll on para mujeres
 - Con un práctico packaging que se puede llevar a cualquier parte
+- Con olor de rosa
 - Calma, protege y cuida la piel
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

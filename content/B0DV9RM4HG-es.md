@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Crema de la marca Eucerin
-- Medidas: 4 x 4 x 17 centímetros
 - ¡Si lo que quieres es calidad al mejor precio no sigas buscando!
-- Color: Multicolor
+- Medidas: 4 x 4 x 17 centímetros
 - Referencia: S05126495
+- Color: Multicolor
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DV9RM4HG{{</world>}}

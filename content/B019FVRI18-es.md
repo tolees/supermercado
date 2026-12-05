@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Con aromas cítricos y frutas blancas y de hueso,
 - VARIEDADES: Albariño
 - Grado alcohólico: 12,1 % vol
 - DO: Rías Baixas
-- Con aromas cítricos y frutas blancas y de hueso,
 - Color amarillo pálido, con aspecto limpio, brillante,
 
 [🛒 Aquí!!!]({{< param buyurl >}})

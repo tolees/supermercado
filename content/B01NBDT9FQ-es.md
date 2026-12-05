@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Conservar en un lugar fresco y seco
 - Limpio y brillante
-- Notas de fruta, sobre un fondo de madera tostada y suaves aromas de vainilla, coco y especias
 - De color rojo cereza
+- Notas de fruta, sobre un fondo de madera tostada y suaves aromas de vainilla, coco y especias
 - Ideal para acompañar embutidos, arroces, verduras, setas, carnes blancas y rojas
+- Conservar en un lugar fresco y seco
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B01NBDT9FQ{{</world>}}

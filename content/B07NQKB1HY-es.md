@@ -29,10 +29,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Réplica exacta
-- Colección harry potter
-- Alta calidad
 - Caja ilustrada con ventana
+- Colección harry potter
 - Licencia oficial
+- Alta calidad
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B07NQKB1HY{{</world>}}

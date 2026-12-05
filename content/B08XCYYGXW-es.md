@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Preparado alimentico al cacao
-- Cacao en polvo espeso, ideal para hosteleria
 - Experimenta la cremosidad y el sabor de este Chocolate a la taza
+- Preparado alimentico al cacao
 - Cacao procedente de cultivo responsable gracias al Cocoa Plan de NESTLÉ
+- Cacao en polvo espeso, ideal para hosteleria
 - Certificado por RainForest Alliance
 
 [🛒 Aquí!!!]({{< param buyurl >}})

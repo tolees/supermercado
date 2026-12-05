@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Adecuado para ojos sensibles
 - Producto de calidad óptima
+- Adecuado para ojos sensibles
 - Bolígrafo de gel altamente pigmentado
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

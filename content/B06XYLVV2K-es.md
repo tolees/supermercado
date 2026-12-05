@@ -30,9 +30,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - 16 cápsulas/120 g
 - Un clásico italiano ahora en una cápsula
-- Intensidad: 10/tostado medio
-- Las cápsulas solo son adecuadas para cafeteras Lavazza A Modo Mio
 - Sabor equilibrado, completo y persistente
+- Las cápsulas solo son adecuadas para cafeteras Lavazza A Modo Mio
+- Intensidad: 10/tostado medio
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B06XYLVV2K{{</world>}}

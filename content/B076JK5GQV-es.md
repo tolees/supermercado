@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Producto que combina tradición e innovación
 - Tipo de producto - laca
+- Producto que combina tradición e innovación
 - Marca - wella
 - Género - mujer
 

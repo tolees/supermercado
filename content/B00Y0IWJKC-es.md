@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Champú para cabellos
-- Champú tratamiento antiácido de 250 ml
 - Agradable sensación en el pelo
+- Champú tratamiento antiácido de 250 ml
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B00Y0IWJKC{{</world>}}

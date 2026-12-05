@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Caramelos de goma
-- Irresistible sabor a nata-fresa
 - Deliciosas piezas redondeadas recubiertas de azúcar
+- Irresistible sabor a nata-fresa
+- Caramelos de goma
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0713WXGZM{{</world>}}

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Mayonesa casera Calvé frasco 430 ml'
-date: 2026-12-01 20:32:04
+date: 2026-12-05 15:11:29
 image: 'https://m.media-amazon.com/images/I/41TIcJ8iMjL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B01IUJ2EE2/?tag=tolees-21'
 descuento: '24.91'
-average: '1.8121052631579058'
+average: '1.8166666666666775'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

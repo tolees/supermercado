@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Mimosín Suavizante Concentrado Caricias 105 lavados'
-date: 2026-12-02 23:00:39
+date: 2026-12-04 12:59:10
 image: 'https://m.media-amazon.com/images/I/411c0sTX8YL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0F2B62GY6/?tag=tolees-21'
 descuento: '0.00'
-average: '5.2793749999999982'
+average: '5.3582352941176454'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

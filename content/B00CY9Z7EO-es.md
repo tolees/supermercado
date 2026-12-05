@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Parafarmacia
 - 0
 - Higiene
+- Parafarmacia
 - De la marca Vichy
 
 [🛒 Visítala!!!]({{< param buyurl >}})

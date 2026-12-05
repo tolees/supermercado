@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Scottex Papel Higiénico Megarollo Doble rollo 48 rollos equivalen a 96 rollos regulares - 4 packs de 12 rollos'
-date: 2026-11-22 14:11:12
+date: 2026-12-04 18:53:55
 image: 'https://m.media-amazon.com/images/I/51QYIseRGhL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B07CCWK2X5-es Scottex Papel Higiénico Megarollo Doble rollo 48 rollos...'
 sku: 'B07CCWK2X5-es'
 tags: [ 'scottex','🇪🇸', ]
-actualPrice: 30.8 EUR
+actualPrice: 30.78 EUR
 currency: EUR
-price: 30.8
-comparePrice: 30.8 EUR
+price: 30.78
+comparePrice: 30.78 EUR
 prodname: 'Scottex Papel Higiénico Megarollo Doble rollo 48 rollos equivalen a 96 rollos regulares - 4 packs de 12 rollos'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07CCWK2X5/?tag=tolees-21'
 descuento: '0.00'
-average: '25.426348195328576'
+average: '25.448985200845158'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

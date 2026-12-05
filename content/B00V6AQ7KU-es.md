@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Sustitutivo de una comida para control de peso
 - Dos barritas sustituyen una comida
+- Sustitutivo de una comida para control de peso
 - Barrita sabor leche fermentada y limón bañada en chocolate blanco
 
 [🛒 Visítala!!!]({{< param buyurl >}})

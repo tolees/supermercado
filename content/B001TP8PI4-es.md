@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Se recomienda servir a 17°C
+- Aroma a frutos rojos con una nota especiada
 - En boca es cálido, firme, con fina acidez
 - Marida bien con carnes guisadas, paellas y quesos semicurados
-- Se recomienda servir a 17°C
 - Producto originario de Catalunya
-- Aroma a frutos rojos con una nota especiada
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B001TP8PI4{{</world>}}
