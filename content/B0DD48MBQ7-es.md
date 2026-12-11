@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Whisky Blended Escocia
 - Producto de Escocia, Reino Unido
+- Whisky Blended Escocia
 - Formato/Añada Comercializada actualmente por el productor
 
 [🛒 Visítala!!!]({{< param buyurl >}})

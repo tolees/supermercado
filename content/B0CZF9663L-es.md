@@ -28,14 +28,14 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Secado rápido para tus axilas
-- La siguiente información se aplica a cada unidad del paquete
-- Protección antitranspirante por hasta 48 horas
-- Tecnología motionsense que se activa con el movimiento
-- 0% alcohol
-- Tecnología antimanchas
-- Desodorante Antitranspirante Duplo Rexona Men Invisible Ice 200ml 2x
 - El ambalaje exterior puede variar
+- Desodorante Antitranspirante Duplo Rexona Men Invisible Ice 200ml 2x
+- Protección antitranspirante por hasta 48 horas
+- Tecnología antimanchas
+- La siguiente información se aplica a cada unidad del paquete
+- 0% alcohol
+- Tecnología motionsense que se activa con el movimiento
+- Secado rápido para tus axilas
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CZF9663L{{</world>}}

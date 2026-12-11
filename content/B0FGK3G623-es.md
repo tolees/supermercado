@@ -30,9 +30,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - Envasado en atmósfera protectora
 - La siguiente información se aplica a cada unidad del paquete
+- Apto para compartir
 - Ideal para llevar de picnic
 - Snack de patatas
-- Apto para compartir
 - Crujiente y salado
 
 [🛒 Aquí!!!]({{< param buyurl >}})

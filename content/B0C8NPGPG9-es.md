@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Purina Gourmet Nature s Creations Comida Húmeda para Gato con Atún y Gambas 24 latas de 70g'
-date: 2026-12-09 23:20:48
+date: 2026-12-11 06:47:15
 image: 'https://m.media-amazon.com/images/I/51p3MQXstZL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0C8NPGPG9/?tag=tolees-21'
 descuento: '32.44'
-average: '25.566666666666666'
+average: '24.6475'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

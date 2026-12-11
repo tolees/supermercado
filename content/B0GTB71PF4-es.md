@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Packs de Pollo
-- Alimento completo y equilibrado para cachorros de tamaño mini (1-10 kg).
-- Energía y crecimiento para cachorros de razas Mini.
 - En prácticas latas de 200g
 - Digestión fácil: con inulina prebiótica que puede favorecer la digestión
+- Alimento completo y equilibrado para cachorros de tamaño mini (1-10 kg).
+- Packs de Pollo
+- Energía y crecimiento para cachorros de razas Mini.
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0GTB71PF4{{</world>}}

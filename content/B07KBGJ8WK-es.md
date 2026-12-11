@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Surtido de caramelos con fresas
-- Conservar en un lugar fresco y seco
-- Ideales como postre
 - Tienen un sabor dulce
+- Ideales como postre
+- Conservar en un lugar fresco y seco
 - De color blanco y rojo
 
 [🛒 Aquí!!!]({{< param buyurl >}})

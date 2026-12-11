@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Calma, protege y cuida la piel
 - La siguiente información se aplica a cada unidad del paquete
 - Con un práctico packaging que se puede llevar a cualquier parte
-- Calma, protege y cuida la piel
-- Proporciona protección contra la transpiración
 - Con olor de rosa
+- Proporciona protección contra la transpiración
 - Desodorante roll on para mujeres
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

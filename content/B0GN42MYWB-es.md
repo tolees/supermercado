@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'L OR Espresso Café Ristretto Decaffeinato | 50 Cápsulas | Intensidad 9 Descafeinado Compatible con máquinas Nespresso'
-date: 2026-12-09 09:09:16
+date: 2026-12-11 06:47:06
 image: 'https://m.media-amazon.com/images/I/41Ao58uUyzL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

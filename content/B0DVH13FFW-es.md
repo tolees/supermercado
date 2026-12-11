@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- mientras proporciona un efecto de piel fresca de larga duración.
 - y ayuda a mantenerte seco con ultra protección,
+- mientras proporciona un efecto de piel fresca de larga duración.
 - La fórmula vegana es suave con la piel
 - combatiendo los olores causados por el sudor
 - Con un potente frescor, el desodorante adidas Sport Fresh se seca rápidamente y proporciona protección contra el sudor durante 72 horas.

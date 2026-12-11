@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Textura suave y cremosa
-- Fabricados con madera certificada FSC
-- Larga duración, hasta 12 horas
 - Fórmula vegana, clean y fabricado con ingredientes reciclados y reciclables
+- Larga duración, hasta 12 horas
 - Color pigmentado de optimo impacto
+- Fabricados con madera certificada FSC
+- Textura suave y cremosa
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0BVRNZM1D{{</world>}}

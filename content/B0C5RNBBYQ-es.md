@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Mahou Clásica Cerveza Lager Dorada Pack 24 Botellas x 25cl'
-date: 2026-12-09 10:56:41
+date: 2026-12-10 14:53:52
 image: 'https://m.media-amazon.com/images/I/41d4ywEahaL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0C5RNBBYQ/?tag=tolees-21'
 descuento: '22.67'
-average: '9.6405769230769476'
+average: '9.6511320754717218'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

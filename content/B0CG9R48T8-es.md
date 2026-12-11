@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Apto para dietas vegetarianas y veganas
+- Este envase contiene aproximadamente 6 porciones
 - Textura "al dente" y cremosa
+- Apto para dietas vegetarianas y veganas
 - Arroz arborio para risotto
 - Ideal para recetas de risotto
-- Este envase contiene aproximadamente 6 porciones
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CG9R48T8{{</world>}}

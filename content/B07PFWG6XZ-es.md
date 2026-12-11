@@ -29,10 +29,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Cerveza de estilo Barley Wine. Alc. 10,4% vol.
-- Cuádruple malta, balanceada
 - Notas a caramelo, café y manzana
-- Caja de 12 botellas de 33cl
 - Primera cerveza española diseñada para acompañar cualquier plato, especialmente los postres
+- Caja de 12 botellas de 33cl
+- Cuádruple malta, balanceada
 - Color y aroma a chocolate
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Proteger del calor.
-- Azúcar, Manteca De Cacao, Leche Desnatada En Polvo
 - 125 g
 - La siguiente información se aplica a cada unidad del paquete
+- Azúcar, Manteca De Cacao, Leche Desnatada En Polvo
+- Proteger del calor.
 - Conservar en lugar seco
 
 [🛒 Comprar!!!]({{< param buyurl >}})

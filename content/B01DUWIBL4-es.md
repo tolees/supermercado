@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Sin azúcar
 - Conservar en lugar fresco y seco
 - Sabor de hierbabuena
 - Chicles de mentol
 - Ofrece un alineto fresco
+- Sin azúcar
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B01DUWIBL4{{</world>}}

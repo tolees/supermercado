@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'PORTENTUM Arena de Tofu para Gatos sin Perfume – 5 4 kg de Arena aglomerante para Gatos con Control de olores y fácil Limpieza – Pellets Vegetales Desechables Que Mantienen el arenero Limpio'
-date: 2026-12-08 22:50:30
+date: 2026-12-11 08:20:59
 image: 'https://m.media-amazon.com/images/I/41NlZWcucqL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

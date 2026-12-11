@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Marca: Batiste
 - El embalaje puede variar
-- Género: Mujer
 - Tipo de producto: Champú
+- Marca: Batiste
+- Género: Mujer
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B007PQYHJW{{</world>}}

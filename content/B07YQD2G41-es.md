@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Los sobres vienen individualmente
-- Elaborado con ingredientes naturales
+- Libre de cafeína
 - Infusión de jengibre y limón
 - Aromática y ligeramente picante
-- Libre de cafeína
+- Elaborado con ingredientes naturales
+- Los sobres vienen individualmente
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B07YQD2G41{{</world>}}

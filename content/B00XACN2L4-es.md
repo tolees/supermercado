@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Café soluble con magnesio
 - Ideal para el desayuno o una pausa durante el día
-- Conservar en lugar fresco y seco
 - Viene en un contenedor 100% reciclable
+- Café soluble con magnesio
+- Conservar en lugar fresco y seco
 - Es descafeinado
 
 [🛒 Comprar!!!]({{< param buyurl >}})

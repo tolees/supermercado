@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- La siguiente información se aplica a cada unidad del paquete
 - Inspirada en la fuerza y el frescor del océano, así como en el placer de descubrir nuevos territorios
 - Sus notas superiores son hojas de menta así como el geranio es su nota del corazón y las notas bases son de almizcle
-- Para hombres modernos que viven con la apasionante emoción de embarcarse en aventuras
 - Fragancia aromática y amaderada; sus notas superiores son hojas de menta así como el geranio es su nota del corazón y las notas bases son de almizcle
+- Para hombres modernos que viven con la apasionante emoción de embarcarse en aventuras
 - Adidas Ice Dive: Eau de Toilette 100 ml
+- La siguiente información se aplica a cada unidad del paquete
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DP4WNP8S{{</world>}}

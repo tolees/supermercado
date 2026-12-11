@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- La siguiente información se aplica a cada unidad del paquete
 - Sin gluten
+- La siguiente información se aplica a cada unidad del paquete
 - Apta para vegetarianos
 
 [🛒 Aquí!!!]({{< param buyurl >}})

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'by Amazon Jabón de manos de oliva 4 x 500 ml'
-date: 2026-11-19 14:10:53
+date: 2026-12-11 12:21:30
 image: 'https://m.media-amazon.com/images/I/41Cr2JgwJHL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B0CS6F2GVN-es by Amazon Jabón de manos de oliva 4 x 500 ml'
 sku: 'B0CS6F2GVN-es'
 tags: [ 'jabón','🇪🇸', ]
-actualPrice: 6.72 EUR
+actualPrice: 5.76 EUR
 currency: EUR
-price: 6.72
-comparePrice: 10.02 EUR
+price: 5.76
+comparePrice: 7.9 EUR
 prodname: 'by Amazon Jabón de manos de oliva 4 x 500 ml'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CS6F2GVN/?tag=tolees-21'
-descuento: '32.93'
-average: '7.2799999999999994'
+descuento: '27.09'
+average: '6.8999999999999995'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

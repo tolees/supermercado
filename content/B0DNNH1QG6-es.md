@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Ofrece una comodidad óptima
 - Detalles distintivos de la marca
+- Ofrece una comodidad óptima
 - Bolsillos de parche con solapa en el pecho
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

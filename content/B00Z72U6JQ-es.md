@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Aporta hasta 12 horas de hidratación intensa gracias al ácido hialurónico, y acción antioxidante gracias al Mediterranean Alga Extract y a la vitamina E.
-- Con Water Drop Tech, incrementa la fluidez durante la aplicación para una absorción inmediata y una protección fresca y uniforme.
 - No provoca irritación en los ojos gracias a su tecnología Safe Eye Tech.
+- Con Water Drop Tech, incrementa la fluidez durante la aplicación para una absorción inmediata y una protección fresca y uniforme.
+- Aporta hasta 12 horas de hidratación intensa gracias al ácido hialurónico, y acción antioxidante gracias al Mediterranean Alga Extract y a la vitamina E.
 - Alta protección SPF 50 Full Spectrum frente a la radiación UVB,/UVA, luz azul, IR-A y la polución.
 - Es ideal para la piel grasa: matifica la piel, no deja residuo graso y es mineral oil free.
 

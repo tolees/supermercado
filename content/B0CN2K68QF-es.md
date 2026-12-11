@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Las Notas de Corazón son fresia, magnolia, nuez moscada, cardamomo y pimienta negra
 - Su aroma, amaderado y especiado, es inconfundible, masculino y tradicional
 - Eau de Toilette para mujer 50 ml
 - Fragancia de la familia olfativa Oriental Floral
-- Las Notas de Corazón son fresia, magnolia, nuez moscada, cardamomo y pimienta negra
 - La siguiente información se aplica a cada unidad del paquete
 - Las Notas de Salida son naranja, hojas de violeta, toronja (pomelo) rosada, rosa y tamarindo
 

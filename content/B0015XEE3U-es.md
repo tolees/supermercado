@@ -29,10 +29,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Contiene Piroctona Olamina, ideal para cabello graso con caspa.
-- Libre de alcalinos y parabenos, con pH5 para proteger cabello.
-- Fórmula suave: reduce picor e irritación del cuero cabelludo.
-- Sebamed 200ml: champú anticaspa para control efectivo de caspa grasa.
 - Refuerza el manto ácido del cuero cabelludo, protegiendo la estructura capilar.
+- Sebamed 200ml: champú anticaspa para control efectivo de caspa grasa.
+- Fórmula suave: reduce picor e irritación del cuero cabelludo.
+- Libre de alcalinos y parabenos, con pH5 para proteger cabello.
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0015XEE3U{{</world>}}

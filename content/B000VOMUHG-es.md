@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Las notas de fondo son haba tonka, pachulí, opopónaco, vainilla, vetiver y almizcle blanco
-- Es una fragancia de la familia olfativa chipre floral para mujeres
 - Las notas de corazón son mimosa, jazmín, rosa turca y ylang-ylang
+- Es una fragancia de la familia olfativa chipre floral para mujeres
 - Las notas de salida son naranja, mandarina, flor de azahar del naranjo y bergamota
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

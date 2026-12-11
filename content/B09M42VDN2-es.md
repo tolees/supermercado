@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - INGREDIENTES: extracto de levadura nutricional en polvo 100%, extraído de Saccharomyces cerevisiae.
+- EXCELENTE PERFIL NUTRICIONAL: Rica de proteína, vitaminas B, Zinc, calcio, magnesio, hierro, cobre y baja en grasas.
 - ALTO % PROTEÍNA: Contiene 82% de proteína vegetal (uno de los alimentos más proteicos).
 - PROTEÍNA VEGANA SIN SABOR: Apta para ganancia y mantenimiento de la masa muscular.
-- EXCELENTE PERFIL NUTRICIONAL: Rica de proteína, vitaminas B, Zinc, calcio, magnesio, hierro, cobre y baja en grasas.
 - USOS: Puedes usarla en batidos de proteína, en postres, espolvoreados sobre yogur, ensaladas, para preparar quesos veganos...
 
 [🛒 Visítala!!!]({{< param buyurl >}})

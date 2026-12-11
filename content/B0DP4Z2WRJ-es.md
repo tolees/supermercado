@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Con una textura crujiente
-- No contienen gluten
-- Tortillas redondas hechas de harina de maíz
 - Ideales para compartir con amigos
+- Con una textura crujiente
+- Tortillas redondas hechas de harina de maíz
+- No contienen gluten
 - La siguiente información se aplica a cada unidad del paquete
 - Sin conservantes
 

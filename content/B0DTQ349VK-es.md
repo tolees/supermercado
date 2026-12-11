@@ -30,9 +30,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - Boca: fresa dulce fresca con enebro subyacente
 - Mezclador optimó: Indian Tonic Water, Mediterranean Tonic Water
-- Nariz: fresas frescas
-- Contenido de alcohol 37.5 %
 - Botella de 70 cl
+- Contenido de alcohol 37.5 %
+- Nariz: fresas frescas
 - La siguiente información se aplica a cada unidad del paquete
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Proporciona un color mate y de larga duración
-- Adecuado para el maquillaje de día y de noche
 - Color intenso en una sola pasada
+- Adecuado para el maquillaje de día y de noche
 - Hidrata y cuida los labios
 
 [🛒 Comprar!!!]({{< param buyurl >}})

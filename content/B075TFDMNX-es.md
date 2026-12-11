@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Joanna blackcurrant revitalizing conditioner 500g
-- Acondicionador peluquería mujer
 - Acondicionador joanna professional
+- Acondicionador peluquería mujer
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B075TFDMNX{{</world>}}

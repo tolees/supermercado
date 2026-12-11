@@ -1,19 +1,19 @@
 ---
 layout: post
-title: 'Mousline - Puré de Patatas Maggi Patatas en Copos Sin Gluten - 230 g'
-date: 2026-10-30 10:52:11
+title: 'Mousline - Puré de Patatas Maggi Patatas en Copos Sin Gluten - 230 g | Instantáneo. Sin aditivos artificiales. Apto para guarniciones croquetas rellenos y bases de recetas'
+date: 2026-12-11 12:16:41
 image: 'https://m.media-amazon.com/images/I/41-PO0Yu8WL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
 author: 'tole.es'
 slug: 'B0DCP87QNS-es Mousline - Puré de Patatas Maggi Patatas en Copos Sin...'
 sku: 'B0DCP87QNS-es'
-tags: [ 'gluten','maggi','sin','🇪🇸', ]
+tags: [ 'croquetas','gluten','maggi','sin','🇪🇸', ]
 actualPrice: 2.2 EUR
 currency: EUR
 price: 2.2
 comparePrice: 2.2 EUR
-prodname: 'Mousline - Puré de Patatas Maggi Patatas en Copos Sin Gluten - 230 g'
+prodname: 'Mousline - Puré de Patatas Maggi Patatas en Copos Sin Gluten - 230 g | Instantáneo. Sin aditivos artificiales. Apto para guarniciones croquetas rellenos y bases de recetas'
 country: 'es'
 flag: '🇪🇸'
 brand: ''

@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Maridaje: Versátil de maridar con carnes, pescador, quesos o ibéricos
 - Capacidad: 6 botella de 750 ml
 - Temperatura de servicio: 16 - 18ºC.
+- Maridaje: Versátil de maridar con carnes, pescador, quesos o ibéricos
 - Variedad: Tempranillo con graduación de 13.5º
 - Nota de cata: Presenta en copa un color cereza brillante limpio, con borde granate. En nariz mantiene la frescura de la fruta, apreciándose la vainilla y los aromas más emblemáticos del roble tostado. En boca es sedoso y persistente presentado sabores especiados bien ensamblados. Redondo, frutal y equilibrado.
 

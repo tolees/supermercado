@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tipo: fresco y con encanto
-- Notas de corazón: azahar, jazmín, haba tonka y cacao
 - Familia olfativa: floral afrutado
-- Notas de salida: pomelo, manzana roja, grosella negra y pimienta rosa
 - Para: ella
+- Notas de corazón: azahar, jazmín, haba tonka y cacao
+- Notas de salida: pomelo, manzana roja, grosella negra y pimienta rosa
+- Tipo: fresco y con encanto
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B095PVKFP5{{</world>}}

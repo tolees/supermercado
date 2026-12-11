@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Tarro de 40 ml
 - Nueva fórmula 10% urea
-- Crema reparadora Extra Hidratante
-- Fórmula no grasa de rápida absorción
 - Piel seca o áspera
+- Fórmula no grasa de rápida absorción
+- Tarro de 40 ml
+- Crema reparadora Extra Hidratante
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B01FUP0ED2{{</world>}}

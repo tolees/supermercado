@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'MILKYBAR Untable de Chocolate Blanco 1 2Kg'
-date: 2026-11-21 01:40:14
+date: 2026-12-10 15:51:43
 image: 'https://m.media-amazon.com/images/I/41srXZ1wK8L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Nutrición y suavidad gracias al aceite de oliva.
-- Hidratación prolongada y sensación de confort inmediato.
 - Textura ligera, de rápida absorción y sin efecto graso.
 - Mejora la elasticidad y el aspecto saludable de la piel.
+- Nutrición y suavidad gracias al aceite de oliva.
+- Hidratación prolongada y sensación de confort inmediato.
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0FXB4QBCR{{</world>}}

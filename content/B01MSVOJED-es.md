@@ -28,12 +28,12 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Color intenso
+- Recomendado para cejas delgadas o poco pobladas
+- Waterproof
 - Cepillo en espiral para difuminar el color y definir tus cejas
 - Hasta 24 horas
 - Punta angular para colorear y esculpir cejas
-- Waterproof
-- Recomendado para cejas delgadas o poco pobladas
-- Color intenso
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B01MSVOJED{{</world>}}

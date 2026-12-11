@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Protección muy alta (SPF50+) UVA y UVB, color bronce, sin perfume
 - Hidratante, contiene vitamina E de acción antioxidante, con esponja apta para pieles sensibles
+- Protección muy alta (SPF50+) UVA y UVB, color bronce, sin perfume
 - Unifica el tono de la piel y aporta un acabado natural que disimula las imperfecciones
 - Hipoalergénico, formulado para minimizar los posibles riesgos de alergia, probado dermatológicamente y oftalmológicamente
 - Adecuado para piel grasa o mixta, libre de aceite, no comedogenico, resistente al agua

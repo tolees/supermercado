@@ -28,12 +28,12 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Fuente de ácidos grasos Omega-6
 - Sin colorantes, tan irresistible
-- Vitaminas D & E
-- Sin aromas artificiales añadidos y conservantes artificiales añadidos
-- Este paquete de cartón está hecho con min. 80% de fibra reciclada.
 - 100% completo y equilibrado
+- Fuente de ácidos grasos Omega-6
+- Este paquete de cartón está hecho con min. 80% de fibra reciclada.
+- Sin aromas artificiales añadidos y conservantes artificiales añadidos
+- Vitaminas D & E
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B09HCN9BM6{{</world>}}

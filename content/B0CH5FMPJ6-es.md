@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Reaviva el pelo seco y dañado
 - Cabello sedoso y sano.
+- Reaviva el pelo seco y dañado
 - Enriquecido con Ácido Oleico y Bayas de Goji
 - Limpia y proporciona al instante una nutrición profunda
 

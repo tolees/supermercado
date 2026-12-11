@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tejido de punto diagonal de 350 g/m²
-- Impresión de pantalla a base de agua
-- Sudadera de corte regular
 - Hecho de 100% algodón orgánico
 - Costilla con textura en mangas, cuello y dobladillo
+- Tejido de punto diagonal de 350 g/m²
+- Sudadera de corte regular
+- Impresión de pantalla a base de agua
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DP14QKK5{{</world>}}

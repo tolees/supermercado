@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Con ingredientes de origen natural; sin gluten; sin lactosa. 0% azúcares añadidos
-- Mantiene y refuerza las defensas
-- La equinácea ayuda a las defensas
 - El zinc y la vitamina C contribuyen al funcionamiento normal de sistema inmunitario
-- Ingredientes: Jalea Real 200 mg, vitamina C, zinc, equinácea, reishi y shitake para una máxima eficacia
+- Mantiene y refuerza las defensas
 - Tomar 1 cápsula al día. Indicada en adultos y niños mayores de 12 años
+- Con ingredientes de origen natural; sin gluten; sin lactosa. 0% azúcares añadidos
+- La equinácea ayuda a las defensas
+- Ingredientes: Jalea Real 200 mg, vitamina C, zinc, equinácea, reishi y shitake para una máxima eficacia
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07KXC7RBD{{</world>}}

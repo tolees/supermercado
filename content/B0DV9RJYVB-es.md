@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Referencia: S05119119
+- ¡Si lo que quieres es calidad al mejor precio no sigas buscando!
 - Color: Multicolor
 - Medidas: 11,8 x 31 x 35,5 centímetros
-- ¡Si lo que quieres es calidad al mejor precio no sigas buscando!
+- Referencia: S05119119
 - Neceser de la marca Isdin
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Sabor casero con un toque gourmet
 - Receta exclusiva de la Edición Limitada Luis Calvo
 - Sardinillas tiernas con salsa y cebolla caramelizada
 - Pescado azul rico en Omega 3
-- Sabor casero con un toque gourmet
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0FQPKC22T{{</world>}}

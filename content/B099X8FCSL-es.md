@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- 【ECO FRIENDLY】Fórmula vegana sin jabón, pH neutro, sin sulfatos, siliconas ni microplásticos – alternativa sostenible.
 - 【3EN1 PRÁCTICO】Gel de ducha & champú sólido para cuerpo, rostro y cabello – ideal para una rutina masculina eficiente.
-- 【FRESCOR DURADERO】Fragancia masculina con notas intensas que proporciona sensación de frescor y cuidado prolongado.
 - 【CARBÓN ACTIVADO】Absorbe impurezas y exceso de grasa para una limpieza profunda y una piel purificada.
+- 【FRESCOR DURADERO】Fragancia masculina con notas intensas que proporciona sensación de frescor y cuidado prolongado.
+- 【ECO FRIENDLY】Fórmula vegana sin jabón, pH neutro, sin sulfatos, siliconas ni microplásticos – alternativa sostenible.
 - 【USO FÁCIL】Frota sobre piel y cabello húmedos, masajea suavemente, aclara y cuélgalo para secar de forma higiénica.
 
 [🛒 Aquí!!!]({{< param buyurl >}})

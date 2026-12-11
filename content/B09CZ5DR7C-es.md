@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Se disuelve en agua o leche
-- Conservar en lugar fresco y seco
-- Ideal para el desayuno o una pausa durante el día
-- Es descafeinado
 - Fácil y rápido de preparar
+- Es descafeinado
+- Se disuelve en agua o leche
+- Ideal para el desayuno o una pausa durante el día
+- Conservar en lugar fresco y seco
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B09CZ5DR7C{{</world>}}

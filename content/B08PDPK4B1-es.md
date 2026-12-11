@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Delineador deslizante para un look de duración
-- Para definir y exaltar los ojos
-- Crea una película elástica
 - Resistente al agua
+- Crea una película elástica
+- Para definir y exaltar los ojos
+- Delineador deslizante para un look de duración
 - Proporciona un alto impacto de color
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

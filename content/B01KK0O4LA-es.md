@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Género: mujer
 - Modelo 80-29011
-- Marca: Burberry
 - Tipo de producto: agua de perfume
+- Marca: Burberry
+- Género: mujer
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B01KK0O4LA{{</world>}}

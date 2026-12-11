@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Indicado para todo tipo de pieles
-- Dermatológicamente probado
-- Stick que camufla las ojeras, granitos e imperfecciones
-- Alta cobertura, fácil de desmaquillar
 - Corrector de ojeras e imperfecciones en barra
+- Alta cobertura, fácil de desmaquillar
+- Indicado para todo tipo de pieles
+- Stick que camufla las ojeras, granitos e imperfecciones
+- Dermatológicamente probado
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B001V9LBFM{{</world>}}

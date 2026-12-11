@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Sin Conservante, Colorantes, ni Aromas artificiales
-- Perfecto con carnes, bocadillos, hamburguesas, perritos calientes.
 - Contiene gluten (cebada)
+- Perfecto con carnes, bocadillos, hamburguesas, perritos calientes.
 - Mostaza estilo Americana
 
 [🛒 Comprar!!!]({{< param buyurl >}})

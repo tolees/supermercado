@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Alto contenido en fibra
 - Elaboradas en España por Galletas Gullón
-- Elaboradas con copos de avena y fibras vegetales
-- Con deliciosas pepitas de chocolate
 - Sin azúcares añadidos
+- Elaboradas con copos de avena y fibras vegetales
+- Alto contenido en fibra
+- Con deliciosas pepitas de chocolate
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0GZPRHYH6{{</world>}}

@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Una colorida mezcla de jugosos snacks
 - Elaborado con ingredientes de calidad
-- Ayuda a tu gato a vivir saludable y feliz
-- Alimento complementario
+- Una colorida mezcla de jugosos snacks
 - Sabor a pollo, hígado y pavo
+- Alimento complementario
+- Ayuda a tu gato a vivir saludable y feliz
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B01MPWDTXG{{</world>}}

@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Contiene 0% sulfatos*, 0% jabón y 0% colorantes.
 - Con Tecnología Triple Acción Hidratante
 - Gel de ducha para piel sensible
 - Gel de ducha para piel sensible
-- Contiene 0% sulfatos*, 0% jabón y 0% colorantes.
 - Con ingredientes esenciales
 
 [🛒 Comprar!!!]({{< param buyurl >}})

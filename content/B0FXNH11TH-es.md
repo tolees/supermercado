@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Granolas crujientes vegetarianas
-- La siguiente información se aplica a cada unidad del paquete
 - Con avena integrale y chocolate negro
 - Conservar en un lugar fresco y seco
 - Listos para consmuir
+- Granolas crujientes vegetarianas
+- La siguiente información se aplica a cada unidad del paquete
 - Ideales con leche
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

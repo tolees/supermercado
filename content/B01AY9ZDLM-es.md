@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Mermelada de temporada de mango
 - Fruta seleccionada en la última campaña
-- Sin colorantes ni conservantes
 - Sin gluten
+- Mermelada de temporada de mango
+- Sin colorantes ni conservantes
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B01AY9ZDLM{{</world>}}

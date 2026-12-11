@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Apto para todo tipo de pieles.
 - Aplicar sobre el rostro en cantidad suficiente antes de tomar el sol. Omita el área alrededor de sus ojos.
+- Apto para todo tipo de pieles.
 - Probado y aprobado dermatológicamente y clínicamente.
 - Los estudios clínicos confirman la alta eficacia y la excelente tolerancia cutánea de las pieles sensibles.
 - Reduce visiblemente las arrugas del rostro y escote.

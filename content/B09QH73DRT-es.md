@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - RECOMENDACIONES Para complementar tu rutina de cuidado con Green Tea Honey Drops, se recomienda usar el perfume, una experiencia sensorial completa con la frescura revitalizante del té verde
-- Cítrico, Afrutado, Floral: Este perfume, fresco como el rocío, con lima bañada por el sol, bergamota luminosa y deliciosas notas de lichi, aporta un giro inesperado a una fragancia clásica
-- LA CREMA HIDRATANTE Elizabeth Arden Green Tea Lychee Lime Honey Drops desprende un aroma a lima bañada por el sol, bergamota luminosa y deliciosas notas de lichi
 - EN LA ANTIGUA CULTURA CHINA el lichi es un símbolo mitológico de romanticismo, belleza y felicidad, según los principios del Feng Shui, simboliza la buena suerte y la prosperidad
+- LA CREMA HIDRATANTE Elizabeth Arden Green Tea Lychee Lime Honey Drops desprende un aroma a lima bañada por el sol, bergamota luminosa y deliciosas notas de lichi
+- Cítrico, Afrutado, Floral: Este perfume, fresco como el rocío, con lima bañada por el sol, bergamota luminosa y deliciosas notas de lichi, aporta un giro inesperado a una fragancia clásica
 - CONSEJOS DE USO Aplica la crema generosamente sobre la piel limpia y seca, masajeando suavemente hasta que se absorba completamente, úsala diariamente, preferiblemente después del baño o la ducha
 
 [🛒 Aquí!!!]({{< param buyurl >}})

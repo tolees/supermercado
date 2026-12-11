@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Mantiene la vitalidad del perro con el contenido de omega 3 y 6
 - Elaborado sin azúcares añadidos, conservantes ni colorantes
 - Contiene proteínas y vitaminas para sostener la actividad
+- Mantiene la vitalidad del perro con el contenido de omega 3 y 6
 - Mantiene la buena digestión y tiene efecto prebiótico
 - Viene en pequeñas croquetas para adaptarse al tamaño de los perros pequeños
 

@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Café molido de STARBUCKS con intensas notas a caramelo
+- Café de molido fino adecuado para cafetera italiana o máquinas de café espresso
 - Disfruta de STARBUCKS en casa Tu café favorito sin salir de casa
 - Comprometidos con el abastecimiento ético de café al 100% en colaboración con Conservation International
-- Café de molido fino adecuado para cafetera italiana o máquinas de café espresso
+- Café molido de STARBUCKS con intensas notas a caramelo
 - Los cafés de tostado intenso de STARBUCKS tienen intensidad y carácter
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - De la marca Jean Paul Gaultier.
-- Las notas olfativas principales de este producto son amaderado, especiado y fresco naturaleza.
 - Contiene 75 ml.
+- Las notas olfativas principales de este producto son amaderado, especiado y fresco naturaleza.
 - Este producto está indicado para hSombras.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

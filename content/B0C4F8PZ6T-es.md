@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Te permite disfrutar de una gin tonic clásico y de calidad, como si hubiese sido preparada por un bar tender experto
-- Se destila con 4 botánicos de: enebro, cilantro, angélica y regaliz
 - Lista para servir con hielo, una rodaja de lima y a disfrutar
+- Se destila con 4 botánicos de: enebro, cilantro, angélica y regaliz
+- Te permite disfrutar de una gin tonic clásico y de calidad, como si hubiese sido preparada por un bar tender experto
 - Sólo 190 calorías por lata
 - Bebida preparada elaborada con ginebra Tanqueray London Dry y tónica lista para disfrutar
 

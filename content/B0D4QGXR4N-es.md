@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - Elaborado con granos de café 100% Arábica
 - Cápsulas de café compatibles con máquinas NESPRESSO, cápsulas no compatibles para las máquinas Nespresso Vertuo
-- Disfruta de las vibrantes notas de STARBUCKS BLONDE Espresso Roast Decaf by NESPRESSO
 - Prepáralo en casa como a ti te gusta
+- Disfruta de las vibrantes notas de STARBUCKS BLONDE Espresso Roast Decaf by NESPRESSO
 - El Tueste SUAVE STARBUCKS con una intensidad ligera de 6
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Un snack para niños y adultos también
+- Conservar en lugar fresco y seco
+- Ideales para compartir
 - Regaliz rojo en forma de disco desenrrollable
 - Irresistible sabor a fresa
-- Conservar en lugar fresco y seco
-- Un snack para niños y adultos también
-- Ideales para compartir
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B00XAP1IR6{{</world>}}

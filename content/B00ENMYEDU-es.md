@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Notas de hierbabuena, mentol sobre fondo de camomila
-- Tiene un color amarillo intenso con reflejos verdosos
+- Con aroma y sabor dulce
 - Adecuado como regalo
 - Rlaborado con con hierbas naturales
-- Con aroma y sabor dulce
+- Notas de hierbabuena, mentol sobre fondo de camomila
+- Tiene un color amarillo intenso con reflejos verdosos
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B00ENMYEDU{{</world>}}

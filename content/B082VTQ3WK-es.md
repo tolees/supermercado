@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Contiene Pescado y/o productos a base de pescados
+- no tiene café
 - Alto contenido ácidos Grasos Omega3
 - Pack 3 x 80 g
-- no tiene café
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B082VTQ3WK{{</world>}}

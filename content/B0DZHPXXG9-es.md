@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Fácil de aplicar
-- La siguiente información se aplica a cada unidad del paquete
 - Deslizamiento fácil
 - Para un maquillaje óptimo
+- Fácil de aplicar
 - Le informazioni seguenti si applicano a ciascuna unità della confezione
+- La siguiente información se aplica a cada unidad del paquete
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DZHPXXG9{{</world>}}

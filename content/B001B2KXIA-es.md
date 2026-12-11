@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Utilizar con dedicación
 - Favorece la cobertura de las canas; proporciona un color brillante y lleno de vida
+- Utilizar con dedicación
 - Colorsilk Tinte #20-Negro Natural
 
 [🛒 Visítala!!!]({{< param buyurl >}})

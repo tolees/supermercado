@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Tiene un contenido de vitaminas
-- Sin colorantes, aromatizantes o conservante artificiales
 - Con sabor a bacon y queso
+- Sin colorantes, aromatizantes o conservante artificiales
 - Con Omega 3 y 6
 - Es bajo en grasas
 

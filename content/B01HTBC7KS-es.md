@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Producto de España
 - Una vez abierto se debe mantener refrigerado
+- Producto de España
 - Contiene vitamina D, K y B12
 - Ideal para cualquier edad
 - Leche semidesnatada con calcio

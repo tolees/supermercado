@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Digestión fácil: con inulina prebiótica que puede favorecer la digestión
 - Especial para perros adultos de razas pequeñas (Mini).
-- Alimento completo y equilibrado para perros mini adultos (1-10 kg)
 - Packs de Pollo
+- Alimento completo y equilibrado para perros mini adultos (1-10 kg)
+- Digestión fácil: con inulina prebiótica que puede favorecer la digestión
 - En prácticas latas de 200g
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

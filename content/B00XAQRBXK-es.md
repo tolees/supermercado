@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Caramelos de goma
 - Conservar en lugar fresco y seco
 - Deliciosas piezas redondeadas de color rosa y recubiertas de azúcar
 - Sabor a Fresa-nata
+- Caramelos de goma
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B00XAQRBXK{{</world>}}

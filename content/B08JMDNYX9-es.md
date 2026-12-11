@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- De colores y sabores diferentes
 - Conservar en un lugar fresco y seco
 - De textura gomosa
 - Ideal para compartir
 - De diferentes formas
-- De colores y sabores diferentes
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B08JMDNYX9{{</world>}}

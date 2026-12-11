@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- 4 capas
-- Papel blanco
-- 7 pañuelos por paquetito
-- Muy suave
 - 6 paquetitos por pack
+- 4 capas
+- Muy suave
+- 7 pañuelos por paquetito
+- Papel blanco
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0185ZL6TA{{</world>}}

@@ -30,9 +30,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - Formato: Bag in Box con 15 litros de capacidad (equivale a 20 botellas de 750ml)
 - Variedad de uva: Verdejo de Castilla y León
+- Maridaje: pescado, marisco fresco y ensaladas templadas.
 - Color amarillo pajizo con reflejos verdosos. En nariz es afrutado con aromas de hinojo.
 - Vino blanco de mesa.
-- Maridaje: pescado, marisco fresco y ensaladas templadas.
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B07S4TBV9B{{</world>}}

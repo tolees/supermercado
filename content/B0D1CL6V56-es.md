@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Barrita individual de 30g.
 - Perfecta para un snack o un postre en cualquier momento del día
-- Para compartir o disfrutar en solitario: Ya sea en una reunión con amigos o simplemente para consentirte a ti mismo, nuestras galletas son el complemento perfecto para cualquier ocasión.
 - 100% Cacao de cultivo sostenible seleccionado a través de NESTLE Cocoa Plan. Certificado Rainforest Alliance.
+- Para compartir o disfrutar en solitario: Ya sea en una reunión con amigos o simplemente para consentirte a ti mismo, nuestras galletas son el complemento perfecto para cualquier ocasión.
+- Barrita individual de 30g.
 - Deliciosa galleta con relleno cremoso: Disfruta de una exquisita galleta cubierta con un suave y cremoso relleno, perfecta para satisfacer tus antojos dulces.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

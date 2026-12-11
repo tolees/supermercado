@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'NESTLE Turrón de Chocolate LA ROJA relleno de avellana y trocitos de cereal 207gr'
-date: 2026-12-03 09:22:50
+date: 2026-12-10 18:36:06
 image: 'https://m.media-amazon.com/images/I/419trl4EyJL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

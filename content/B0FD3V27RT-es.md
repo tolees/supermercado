@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Contiene minerales naturales
-- Agua mineral natural con gas
-- Embotellada en origen en Brakel, Bélgica
-- Conservar en lugar fresco y seco
 - Burbujas finas y refrescantes
+- Contiene minerales naturales
+- Embotellada en origen en Brakel, Bélgica
+- Agua mineral natural con gas
+- Conservar en lugar fresco y seco
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0FD3V27RT{{</world>}}

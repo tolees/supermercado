@@ -1,25 +1,25 @@
 ---
 layout: post
 title: 'by Amazon Cápsula de café Paquete Variado compatibles con Nespresso 100 Unidad 5 Paquetes de 20 Certificado por Rainforest Alliance'
-date: 2026-09-23 11:03:57
-image: 'https://m.media-amazon.com/images/I/41hm7DFqeFL._SL500_._SL400_.jpg'
+date: 2026-12-10 23:32:29
+image: 'https://m.media-amazon.com/images/I/41OOC4PAPSL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
 author: 'tole.es'
 slug: 'B0BH5JYRXR-es by Amazon Cápsula de café Paquete Variado compatibles con...'
 sku: 'B0BH5JYRXR-es'
 tags: [ 'café','🇪🇸', ]
-actualPrice: 12.1 EUR
+actualPrice: 15.3 EUR
 currency: EUR
-price: 12.1
-comparePrice: 15.68 EUR
+price: 15.3
+comparePrice: 16.27 EUR
 prodname: 'by Amazon Cápsula de café Paquete Variado compatibles con Nespresso 100 Unidad 5 Paquetes de 20 Certificado por Rainforest Alliance'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0BH5JYRXR/?tag=tolees-21'
-descuento: '22.83'
-average: '14.7685'
+descuento: '5.96'
+average: '14.816818181818181'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

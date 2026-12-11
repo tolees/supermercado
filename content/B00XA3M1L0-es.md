@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Cuida tu ingesta de sal sin renunciar al óptimo sabor
-- Se debe conservar en un lugar fresco y seco
 - Atún claro al natural bajo en sal
 - Óptimo para toda la familia
+- Se debe conservar en un lugar fresco y seco
 - Una fuente de proteínas limpias de grasa
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

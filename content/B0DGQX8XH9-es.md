@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Con una variedad de acabados: mates, shimmer y metálicos
 - 15 tonos de sombras de ojos de gran pigmentación Incluyendo un eyeliner en pastilla
+- Con una variedad de acabados: mates, shimmer y metálicos
 - De gran pigmentación; brillante; reluciente; color intenso; escarchado; metalizado; mate
 - Para looks naturales y llamativos
 

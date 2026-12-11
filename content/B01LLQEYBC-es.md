@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- 30,5X21X1CM
 - Liso
 - 100% higiénico , Libre de bpa
 - Apto lavavajillas
-- 30,5X21X1CM
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B01LLQEYBC{{</world>}}

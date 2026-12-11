@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Variedad multicolor para grandes y pequeños.
 - ¡Disfruta con los clásicos de siempre!
 - HAPPY CHERRIES son los clásicos caramelos de goma con forma de cerezas , con un interior súper esponjoso y con intenso sabor a Cereza.
-- Conservar en lugar fresco y seco.
 - Formato cómodo y fácil.
+- Conservar en lugar fresco y seco.
+- Variedad multicolor para grandes y pequeños.
 - Disfruta con alegría y diversión en cualquier momento.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

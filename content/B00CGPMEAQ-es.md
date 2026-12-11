@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- para el cuidado del cabello
-- Champú para lavar el cabello
 - producto de cuidado de alta calidad
+- Champú para lavar el cabello
 - Cosméticos de marca de alta calidad de la farmacia (PZN: 08055845)
+- para el cuidado del cabello
 - Fabricante: oneteck, Italien
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

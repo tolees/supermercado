@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Papel Higiénico envuelto en papel en vez de plástico, dermatológicamente testado
-- Con certificado FSC (papel procedente de bosques gestionados de forma responsable y sostenible)
 - 4 capas, para mayor resistencia y confort
+- Con certificado FSC (papel procedente de bosques gestionados de forma responsable y sostenible)
+- Papel Higiénico envuelto en papel en vez de plástico, dermatológicamente testado
 - Paquete de 4 rollos
 
 [🛒 Comprar!!!]({{< param buyurl >}})

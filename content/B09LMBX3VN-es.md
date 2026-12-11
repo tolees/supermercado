@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- De la nueva serie de ilustraciones del ilustrador neco FALSLANDER
-- Viene con tres placas faciales, incluyendo una cara sin expresión, una cara con ojos cerrados y una cara deslumbrante
 - Su espada odachi, espada tanto, espada tanto enfundada y partes para mostrarla ligeramente equipada están incluidas
+- Viene con tres placas faciales, incluyendo una cara sin expresión, una cara con ojos cerrados y una cara deslumbrante
 - Una importación Max Factory
+- De la nueva serie de ilustraciones del ilustrador neco FALSLANDER
 - Se puede mostrar con su sombrero roningasa con el uso de una parte de cabeza intercambiable
 
 [🛒 Aquí!!!]({{< param buyurl >}})

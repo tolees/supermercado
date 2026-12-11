@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Suave y absorbente
-- Doble capa
 - 16 rollos por paquete
 - Muy suave
+- Suave y absorbente
+- Doble capa
 - Muy resistente
 
 [🛒 Comprar!!!]({{< param buyurl >}})

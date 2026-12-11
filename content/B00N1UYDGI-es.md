@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- 30 unidades
 - Servilletas negras
-- Ideales para fiestas, meriendas, aperitivos o cocktails
-- 22 x 22 cm (servilleta abierta)
 - Doble capa
+- 30 unidades
+- 22 x 22 cm (servilleta abierta)
+- Ideales para fiestas, meriendas, aperitivos o cocktails
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B00N1UYDGI{{</world>}}

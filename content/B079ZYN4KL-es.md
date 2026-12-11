@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- De acero inoxidable de alta calidad.
+- Apto para lavavajillas.
 - Capacidad: 1,2 L.
 - Contenido del envío: hervidor de agua Hario Buono.
 - Apta para todo tipo de fuegos: eléctrica, vitrocerámica, inducción y gas.
-- Apto para lavavajillas.
-- De acero inoxidable de alta calidad.
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B079ZYN4KL{{</world>}}

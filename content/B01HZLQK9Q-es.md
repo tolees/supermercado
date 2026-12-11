@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Fuente de proteína vegetal
-- Certificado sin gluten
 - Producción ecológica
+- Certificado sin gluten
+- Fuente de proteína vegetal
 - Procedente de comercio justo
 
 [🛒 Comprar!!!]({{< param buyurl >}})

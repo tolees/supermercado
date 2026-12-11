@@ -30,9 +30,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - Certificación Ecológica: elaborado con uvas procedentes de viñedos de producción ecológica
 - Variedad: Verdejo
+- Vino afrutado y persistente con aromas cítricos. Ideal para acompañar arroces, pescados y pastas.
 - Vino Ecológico D.O. Rueda
 - Vino Vegano
-- Vino afrutado y persistente con aromas cítricos. Ideal para acompañar arroces, pescados y pastas.
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07RZS357P{{</world>}}

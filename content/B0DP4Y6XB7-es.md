@@ -31,8 +31,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 - La siguiente información se aplica a cada unidad del paquete
 - 1 rollo XXL : 3 rollos estándar
 - Con extra absorción, para una mayor eficacia en cada uso
-- Rollo de Cocina Blancos
 - Doble Capa
+- Rollo de Cocina Blancos
 - 2 rollos
 
 [🛒 Visítala!!!]({{< param buyurl >}})

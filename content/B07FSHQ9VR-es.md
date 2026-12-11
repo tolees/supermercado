@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Pringles Sabor Jamón Aperitivo Salado 185g | Aperitivo salado crujiente de Pringles sabor jamón en tubo ideal para compartir en cualquier ocasión'
-date: 2026-12-09 13:04:04
+date: 2026-12-10 15:13:26
 image: 'https://m.media-amazon.com/images/I/41hKocx+OfL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07FSHQ9VR/?tag=tolees-21'
 descuento: '26.10'
-average: '2.3369696969696983'
+average: '2.3280000000000012'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

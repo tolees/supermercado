@@ -30,9 +30,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - Con práctico embalaje
 - Es adecuado para 12 tortitas
+- Conservar en un lugar fresco y seco
 - Ofrece una fácil preparación
 - Ideal para toda la familia
-- Conservar en un lugar fresco y seco
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B07BH8NCQ8{{</world>}}

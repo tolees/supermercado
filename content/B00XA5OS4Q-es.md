@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Está añejada en botas de roble americano
-- Con un color caramelo
 - Es suave, aterciopelado y persistente
+- Con un color caramelo
 - Con toques de frutos secos
 - Adecuado como regalo
 

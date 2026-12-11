@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Desodorante roll on para mujeres
-- Calma, protege y cuida la piel
 - Con olor de rosa
 - Proporciona protección contra la transpiración
+- Calma, protege y cuida la piel
+- Desodorante roll on para mujeres
 - Con un práctico packaging que se puede llevar a cualquier parte
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

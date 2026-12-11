@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Botella 100% reciclada
+- Dermatológicamente testado
 - Aroma fresco y aromático para después del entreno
 - Fórmula mejorada, ahora más clean y vegana
-- Dermatológicamente testado
+- Botella 100% reciclada
 - Gel de ducha con fórmula 3 en 1: para cuerpo, cabello y rostro
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

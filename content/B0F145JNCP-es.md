@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- La siguiente información se aplica a cada unidad del paquete
-- Llena tu bañera con una fragancia suave y relajante
 - Un gel de baño que te brinda una piel suave, tersa y limpia
+- Llena tu bañera con una fragancia suave y relajante
+- La siguiente información se aplica a cada unidad del paquete
 - La fórmula del gel de baño Dove con ¼ de crema hidratante ayuda a cuidar tu piel
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

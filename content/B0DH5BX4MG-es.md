@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'NIVEA Q10 Leche corporal reafirmante y extrahidratante 400 ml | Loción corporal reafirmante con Q10 y aceite de argán mejora la elasticidad de la piel 72 h de hidratación piel seca'
-date: 2026-12-09 16:12:21
+date: 2026-12-10 17:02:43
 image: 'https://m.media-amazon.com/images/I/312sHBvtEmL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0DH5BX4MG/?tag=tolees-21'
 descuento: '31.41'
-average: '6.4013636363636444'
+average: '6.2537500000000073'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

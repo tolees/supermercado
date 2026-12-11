@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Fórmulas únicas que combinan cuidado e higiene
 - Mantiene la piel sana respetando el medio ambiente
 - Testado dermatológicamente
-- Fórmulas únicas que combinan cuidado e higiene
 - Gel de ducha para pieles secas con hidratantes naturales
 - Contiene sólo los ingredientes necesarios
 

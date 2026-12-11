@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Producto que combina tradición e innovación
-- Tipo de producto - laca
-- Género - mujer
 - Marca - wella
+- Género - mujer
+- Tipo de producto - laca
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B076JK5GQV{{</world>}}

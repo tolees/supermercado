@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Con 0% aluminio
 - La tecnología Odor Adapt te ofrece una protección de 72h frente al mal olor
 - Fragancia energizante
-- Con 0% aluminio
 - Nuevos Desodorantes Para Todo El Cuerpo Rexona
 - Huelas dónde huelas, hay un desodorante Rexona para ayudarte
 

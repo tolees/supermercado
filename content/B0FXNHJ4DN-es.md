@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cereales fuente de vitaminas del grupo B y hierro
-- Cereales sin colorantes ni aromas artificiales
-- Cereales sin aceite de palma
-- Cereales ricos en vitamina D
 - La siguiente información se aplica a cada unidad del paquete
+- Cereales sin colorantes ni aromas artificiales
+- Cereales fuente de vitaminas del grupo B y hierro
+- Cereales ricos en vitamina D
+- Cereales sin aceite de palma
 - Deliciosos cereales de trigo con sabor a chocolate que harán tus desayunos más divertidos
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Tu nueva forma de consumir atún gracias al nuevo envase Vuelca Fácil
-- Atún claro en aceite de oliva virgen extra
 - Se debe conservar en un lugar fresco y seco
 - La combinación óptima, lo mejor del mar y lo mejor de la tierra
+- Atún claro en aceite de oliva virgen extra
 - La siguiente información se aplica a cada unidad del paquete
 - Adecuado para toda la familia
 

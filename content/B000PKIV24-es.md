@@ -28,13 +28,13 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Diseñador: Ettore Sottsass
-- Contenido del paquete: 1
 - Dimensiones: 8 x 3.4 x 4.5 cm
-- Cucharadita
 - Nuovo Milano
 - Acero inoxidable 18/10 brillante
+- Contenido del paquete: 1
+- Diseñador: Ettore Sottsass
 - Lavavajillas lavadora
+- Cucharadita
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B000PKIV24{{</world>}}

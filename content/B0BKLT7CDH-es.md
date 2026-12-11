@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Axe Gel de Ducha Dark Temptation 250ml
 - Productos para la higiene y cuidado personal del hombre
 - Neceser; prueba toda la gama de productos masculinos Axe
-- Axe Desodorante Bodyspray Dark Temptation 200ml
 - Este pack incluye los siguientes productos
+- Axe Gel de Ducha Dark Temptation 250ml
+- Axe Desodorante Bodyspray Dark Temptation 200ml
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0BKLT7CDH{{</world>}}

@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Caramelo duro con azúcar de menta fresca
 - Suave efecto balsámico
+- Caramelo duro con azúcar de menta fresca
 - Perfecto para inspirar y respirar
 
 [🛒 Visítala!!!]({{< param buyurl >}})

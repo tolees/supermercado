@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Con un final prolongado y agradable
-- Un intenso y rico whisky escocés de 13 años madurado selectivamente en barricas de jerez oloroso de primer llenado
 - PERNOD RICARD EMEA, 5 COURS PAUL RICARD, 75008 PARIS FRANCE
+- Un intenso y rico whisky escocés de 13 años madurado selectivamente en barricas de jerez oloroso de primer llenado
 - Rica y dulce con notas de peras maduras, caramelo de vainilla y canela
+- Con un final prolongado y agradable
 - Se puede usar para preparar cócteles
 - Tono oscuro con un cálido brillo ámbar
 

@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Cobertura completa y uniforme
+- Formula vegana
+- Corrector de ojeras e imperfecciones acabado natural
 - Larga duración
 - Corrector de imperfecciones líquido
-- Corrector de ojeras e imperfecciones acabado natural
-- Formula vegana
-- Cobertura completa y uniforme
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B07TP9DR55{{</world>}}

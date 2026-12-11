@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Boquilla fina para una aplicación precisa
 - Aplicación sin goteo
-- Verde, azul, morado, rosa, rojo, amarillo
+- Boquilla fina para una aplicación precisa
 - Pegamento decorativo brillante para manualidades, regalos, tarjetas, fotos
+- Verde, azul, morado, rosa, rojo, amarillo
 - Efecto de purpurina pastel de caramelo
 
 [🛒 Comprar!!!]({{< param buyurl >}})

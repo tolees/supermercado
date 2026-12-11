@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Nestlé Estrellitas Cereales 450g | Cereales con forma de estrella textura crujiente y sabor miel. Ideales para el desayuno o la merienda.'
-date: 2026-12-09 08:59:43
+date: 2026-12-11 13:22:02
 image: 'https://m.media-amazon.com/images/I/51JMYLzM-jL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B00XACHKSK/?tag=tolees-21'
 descuento: '29.65'
-average: '3.7922222222222222'
+average: '3.646363636363636'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

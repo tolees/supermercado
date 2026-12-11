@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Hecho de maíz
-- Conservar en un lugar fresco y seco
-- De textura crujiente
 - Con sabor Original
+- De textura crujiente
+- Conservar en un lugar fresco y seco
+- Hecho de maíz
 - Ideal para compartir
 
 [🛒 Visítala!!!]({{< param buyurl >}})

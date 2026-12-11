@@ -1,8 +1,8 @@
 ---
 layout: post
 title: 'Central Lechera Asturiana Leche Desnatada UHT Brik Pack 6x1L'
-date: 2026-12-07 10:41:00
-image: 'https://m.media-amazon.com/images/I/514iyDHn6AL._SL500_._SL400_.jpg'
+date: 2026-12-11 08:08:03
+image: 'https://m.media-amazon.com/images/I/51q1S++F6GL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
 author: 'tole.es'
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B01ITRICJG/?tag=tolees-21'
 descuento: '0.00'
-average: '5.3345945945945941'
+average: '5.3717948717948714'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

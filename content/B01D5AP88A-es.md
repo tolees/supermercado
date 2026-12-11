@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Producto de calidad óptima
 - Proporciona una agradable sensación
+- Producto de calidad óptima
 - Producto para el cabello
 
 [🛒 Aquí!!!]({{< param buyurl >}})

@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tiene una aplicación rápida
 - Garantiza una protección duradera
+- Tiene una aplicación rápida
 - Ofrece una sensación de frescor diario
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

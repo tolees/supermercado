@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Bebida de naranja a partir de concentrado
-- Mantener en lugar fresco, oscuro y seco
 - Agitar antes de servir
+- Mantener en lugar fresco, oscuro y seco
 - País de origen España
 - Contenido de fruta de mínimo 50%
+- Bebida de naranja a partir de concentrado
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B00XFMUK00{{</world>}}

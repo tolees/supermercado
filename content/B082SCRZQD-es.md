@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- CrueltyFree
-- La pureza del té matcha antioxidante de japón junto con el frescor de la pera, aportan minerales y vitaminas a tu piel.
-- Extractos naturales: pera y té matcha
 - Descubre una piel con sensación suave, hidratada y purificada en cada ducha.
+- La pureza del té matcha antioxidante de japón junto con el frescor de la pera, aportan minerales y vitaminas a tu piel.
+- CrueltyFree
+- Extractos naturales: pera y té matcha
 - Gel de ducha purificante detox té matcha & pera con extractos naturales de pera y té matcha.
 
 [🛒 Visítala!!!]({{< param buyurl >}})

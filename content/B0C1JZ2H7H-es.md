@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'NIVEA SUN Luminous 630 Protector solar facial SPF 50+ 40 ml | Protector solar facial con ácido hialurónico thiamidol y Luminous 630 crema facial antimanchas ligera todo tipo de pieles'
-date: 2026-12-09 16:19:10
+date: 2026-12-10 20:49:54
 image: 'https://m.media-amazon.com/images/I/41LKByUCjrL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0C1JZ2H7H/?tag=tolees-21'
 descuento: '33.36'
-average: '13.123714285714225'
+average: '12.954324324324269'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

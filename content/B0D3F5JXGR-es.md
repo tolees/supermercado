@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'CeraVe Oil Control Gel Crema hidratante Piel mixta a grasa 52 ml | Hidrata mientras ayuda a absorber el exceso de sebo y deja un acabado mate con rápida absorción.'
-date: 2026-12-02 16:58:03
+date: 2026-12-10 18:05:42
 image: 'https://m.media-amazon.com/images/I/31AIPfW4lGL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0D3F5JXGR/?tag=tolees-21'
 descuento: '21.68'
-average: '12.552173913043479'
+average: '12.632'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

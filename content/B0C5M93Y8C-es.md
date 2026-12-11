@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Fuente de fibra, magnesio, vitamina E y fósforo
-- Con un toque de aceite de oliva
 - Conservar en lugar fresco y seco
+- Con un toque de aceite de oliva
 - Sin conservantes ni colorantes artificiales
 - Pipas de girasol con sal marina
 

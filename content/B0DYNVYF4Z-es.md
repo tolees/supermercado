@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Taza de café grande con diseño de Minecraft cerámica con licencia oficial de 400 ml detalles en relieve tema de videojuegos para jugadores y coleccionistas té chocolate caliente'
-date: 2026-11-21 03:04:47
+date: 2026-12-10 12:42:07
 image: 'https://m.media-amazon.com/images/I/41TLWH9noKL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0DYNVYF4Z/?tag=tolees-21'
 descuento: '26.76'
-average: '11.083333333333334'
+average: '10.7825'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Alimento complementario para perros con un delicioso sabor
-- Rico en proteína y bajo en grasa
-- Utilizar como un regalo o recompensa en cualquier momento o bien como parte de una dieta equilibrada
 - Cantidad: 1 Kg
+- Rico en proteína y bajo en grasa
+- Alimento complementario para perros con un delicioso sabor
+- Utilizar como un regalo o recompensa en cualquier momento o bien como parte de una dieta equilibrada
 - Altos niveles de triptófano y vitaminas
 
 [🛒 Comprar!!!]({{< param buyurl >}})

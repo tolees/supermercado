@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Para: ella
-- Familia olfativa: cítrica, especiada y frutal
-- Notas de corazón: violeta, azahar, fresia, peonía
 - Notas de salida: bergamota, pimienta rosa, frambuesa
 - Tipo: sensual y cautivadora
+- Notas de corazón: violeta, azahar, fresia, peonía
+- Para: ella
+- Familia olfativa: cítrica, especiada y frutal
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0774TPWVP{{</world>}}

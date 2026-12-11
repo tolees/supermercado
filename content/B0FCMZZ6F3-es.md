@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Apto para dietas vegetarianas y veganas.
 - Alto contenido de fibra
 - Envasado en atmósfera protectora.
+- Apto para dietas vegetarianas y veganas.
 - Alto contenido de vitamina E
 
 [🛒 Aquí!!!]({{< param buyurl >}})

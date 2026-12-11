@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- sabroso y sano
 - Reducen la placa dental y el tártaro
+- sabroso y sano
 - Consistencia dura, para mejorar la higiene oral de los perros
 - Snacks que mejoran la limpieza dental de tu mascota
 

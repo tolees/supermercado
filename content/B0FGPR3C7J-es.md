@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Schesir Atún con Pescado Azul en Gelatina Comida Húmeda Completa para Gatos en Lata con Vitaminas Añadidas 100% Natural 6 x 85 g'
-date: 2026-12-09 10:11:59
+date: 2026-12-10 13:04:00
 image: 'https://m.media-amazon.com/images/I/41wbLjm0a4L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

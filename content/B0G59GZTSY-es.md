@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Turrón de chocolate con leche con relleno, galleta y almendras
+- 100% Cacao de cultivo sostenible seleccionado a través de Nestlé Cocoa Plan
 - Turrón con cobertura de chocolate Nestlé Extrafino
 - Fabricado en La Penilla, España
 - Ya llegan las navidades y con ellas los turrones Nestlé, prueba todas sus deliciosas variedades
-- 100% Cacao de cultivo sostenible seleccionado a través de Nestlé Cocoa Plan
 - La siguiente información se aplica a cada unidad del paquete
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Clínicamente probado
-- Contiene un sistema avanzado que elimina hasta el 100% de las manchas superficiales
 - Consigue un tono más blanco en una semana
+- La siguiente información se aplica a cada unidad del paquete
 - Contiene aceleradores de blanqueamiento
 - El pack contiene 2 unidades
-- La siguiente información se aplica a cada unidad del paquete
+- Contiene un sistema avanzado que elimina hasta el 100% de las manchas superficiales
+- Clínicamente probado
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CGLXGD49{{</world>}}

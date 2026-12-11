@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Para pieles maduras
 - Crema de día
-- Combate las arrugas
 - Efecto hidratante y nutritivo
+- Combate las arrugas
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B01H5VOAOI{{</world>}}

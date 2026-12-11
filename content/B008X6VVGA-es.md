@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Sencillo de aplicar
 - Material de calidad
-- Color: Avellana
+- Sencillo de aplicar
 - Lápiz de ojos de la marca Max factor
+- Color: Avellana
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B008X6VVGA{{</world>}}

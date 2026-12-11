@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Proporciona máxima duración y comodidad
-- Alta cobertura con acabado aterciopelado
-- 24 horas de resistencia, a prueba de toda
 - Protege la piel (contiene vitamina E y SPF 20)
+- Alta cobertura con acabado aterciopelado
+- Proporciona máxima duración y comodidad
+- 24 horas de resistencia, a prueba de toda
 - Hidratación todo el día gracias al ácido hialurónico de su fórmula
 
 [🛒 Aquí!!!]({{< param buyurl >}})

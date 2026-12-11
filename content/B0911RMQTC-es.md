@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- En boca es rico y equilibrado
-- Ideal para preparar cócteles
-- De color ámbar oscuro brillante
 - Tostado con notas de vainilla y tabaco
+- De color ámbar oscuro brillante
+- Ideal para preparar cócteles
+- En boca es rico y equilibrado
 - Envejecido con el método tradicional solera
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

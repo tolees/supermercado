@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- MATERIAL: Bolsitas 100% celulosa. El cofre puede convertirse en caja expositora.
-- FORMATO: 60 Bolsitas
 - 3 VARIEDADES: Infusión de Cacao, Tarta de Queso con Fresas y Tarta de Manzana con Caramelo
+- FORMATO: 60 Bolsitas
+- MATERIAL: Bolsitas 100% celulosa. El cofre puede convertirse en caja expositora.
 - LIBRE DE MICROPLÁSTICOS: Producto libre de microplásticos.
 - DISFRUTAR: Momentos únicos de aroma y bienstar.
 

@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Marida bien con carnes guisadas, paellas y quesos semicurados
-- Aroma a frutos rojos con una nota especiada
-- En boca es cálido, firme, con fina acidez
 - Producto originario de Catalunya
+- En boca es cálido, firme, con fina acidez
+- Aroma a frutos rojos con una nota especiada
 - Se recomienda servir a 17°C
 
 [🛒 Comprar!!!]({{< param buyurl >}})

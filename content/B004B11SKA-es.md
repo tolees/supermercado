@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Notas de mazapán y nueces
 - De color dorado
-- Aromas afrutados a naranja de naranja dulce y melocotón
 - Toques de rico y suave chocolate con naranja
+- Aromas afrutados a naranja de naranja dulce y melocotón
+- Notas de mazapán y nueces
 - Se puede usar para preparar cócteles
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

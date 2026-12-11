@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Fairy Ultra Poder Original Líquido Lavavajillas 4 x 1050ml | Fórmula Efectiva Que Deja Los Platos Relucientes Impresionante Poder Antigrasa'
-date: 2026-11-16 08:39:49
+date: 2026-12-11 12:01:52
 image: 'https://m.media-amazon.com/images/I/51s3wV3MMDL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0DTTXKCHK/?tag=tolees-21'
 descuento: '20.92'
-average: '16.589999999999918'
+average: '16.535454545454471'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

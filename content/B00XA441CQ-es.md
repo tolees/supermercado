@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- En formato profesional
+- Cantidad de 9 kg
 - Para 134 lavados profesionales
 - Es detergente liquido
 - Con agentes Vanish quitamanchas
-- En formato profesional
-- Cantidad de 9 kg
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B00XA441CQ{{</world>}}

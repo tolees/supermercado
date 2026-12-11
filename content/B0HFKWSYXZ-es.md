@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Pantene Pro-V Glowtox Capilar Champú 325ml +Mascarilla 300ml +Aceite 100ml | Maximiza el Brillo Rutina Completa que Protege Limpia Nutre y Repara el Cabello'
-date: 2026-12-09 03:17:26
+date: 2026-12-10 13:20:16
 image: 'https://m.media-amazon.com/images/I/416cIuGZBtL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

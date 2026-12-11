@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Sin aromas artificiales, colorantes, conservantes ni antioxidantes añadidos.
 - con vitamina E para ayudar a mantener una buena función inmunitaria
+- Sin aromas artificiales, colorantes, conservantes ni antioxidantes añadidos.
 - Desarrollada por nutricionistas de mascotas y aprobada por veterinarios.
 
 [🛒 Comprar!!!]({{< param buyurl >}})

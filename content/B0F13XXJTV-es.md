@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Dermatológicamente comprobado
-- Apto para piel normal e seca
-- La siguiente información se aplica a cada unidad del paquete
 - Gel de ducha delicado
 - Contiene 1/4 de crema hidratante
+- Dermatológicamente comprobado
 - Apto para el uso diario
+- Apto para piel normal e seca
+- La siguiente información se aplica a cada unidad del paquete
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0F13XXJTV{{</world>}}

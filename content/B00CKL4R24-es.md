@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- De color oro brillante
 - Se recomienda servir solo o con hielo en un vaso de cristal ancho
 - El roble americano le aporta toques de vainilla que le otorgan su particular sabor
 - Aroma es afrutado con un toque veraniego
 - Sabor con un equilibrio delicado y fuertes notas de piña
-- De color oro brillante
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B00CKL4R24{{</world>}}

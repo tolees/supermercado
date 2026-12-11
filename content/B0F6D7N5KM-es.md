@@ -30,9 +30,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Colecciona personajes de películas, videojuegos, bandas y series de televisión, reinventados como patos disfrazados.
 - Mide aproximadamente 9 cm de alto fuera del embalaje, un tamaño ideal para estanterías, escritorios o el salpicadero del coche.
-- Esta figura de pato de John Wick Book es imprescindible para los fans del merchandising John Wick Chapter 3 y los coleccionables de cultura pop.
 - Presentado en la icónica bañera apilable con el logotipo de John Wick , perfecta para exponer.
 - Destaca con estos divertidos patos coleccionables disfrazados, ideales para añadir un toque original al “jeep ducking”.
+- Esta figura de pato de John Wick Book es imprescindible para los fans del merchandising John Wick Chapter 3 y los coleccionables de cultura pop.
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0F6D7N5KM{{</world>}}

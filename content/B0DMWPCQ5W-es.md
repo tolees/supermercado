@@ -28,14 +28,14 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Para pieles mixtas a grasas
-- Fórmula suave sin perfume adecuada para todo tipo de pieles, incluso las sensibles
-- Desmaquilla, limpia y suaviza todo el rostro: cara, ojos, labios
-- Contiene SPF 25 para proteger la piel
 - Con micelas que actúan como imanes para capturar la suciedad
+- Para pieles mixtas a grasas
 - Formulado con ácido hialurónico, pigmentos minerales y aloe vera
-- Su fórmula permite que la piel respire mientras corrige las imperfecciones
+- Desmaquilla, limpia y suaviza todo el rostro: cara, ojos, labios
 - Sin aclarar
+- Su fórmula permite que la piel respire mientras corrige las imperfecciones
+- Fórmula suave sin perfume adecuada para todo tipo de pieles, incluso las sensibles
+- Contiene SPF 25 para proteger la piel
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DMWPCQ5W{{</world>}}

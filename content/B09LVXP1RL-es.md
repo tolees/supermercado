@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Es una bebida elaborada según una receta tradicional
-- Tiene un olor limpio y agradable a frutos secos y madera, seguido de suaves notas de vainilla
 - Adecuado como un regalo
 - Ideal para después de la cena
+- Es una bebida elaborada según una receta tradicional
+- Tiene un olor limpio y agradable a frutos secos y madera, seguido de suaves notas de vainilla
 - Ligeramente dulce al paladar con un final increíble
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

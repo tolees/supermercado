@@ -30,9 +30,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - Origen: DO Rioja, España;
 - Graduación: 14 %;
-- Maridaje: Ideal con carnes rojas a la brasa y guisos mediterráneos;
-- Variedades: Tempranillo;
 - Elaborado por: FAMILIA TORRES;
+- Variedades: Tempranillo;
+- Maridaje: Ideal con carnes rojas a la brasa y guisos mediterráneos;
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07QJLJQ27{{</world>}}

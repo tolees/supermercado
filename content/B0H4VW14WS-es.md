@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Herbal Essences Fiji Pack Champú Sin Sulfatos + Acondicionador + Sérum | Hidratación Ligera No Apelmaza Deja el Cabello Suave y Sedoso Aroma a coco Sin Parabenos Vegano y Cruelty-Free'
-date: 2026-11-30 11:32:33
+date: 2026-12-11 13:50:26
 image: 'https://m.media-amazon.com/images/I/51xhq5D3YeL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

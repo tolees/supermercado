@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Medidas: 7,5 x 20 x 18,5 centímetros
-- ¡Si lo que quieres es calidad al mejor precio no sigas buscando!
-- Referencia: S05128037
 - Color: Multicolor
 - Set de la marca Nivea
+- ¡Si lo que quieres es calidad al mejor precio no sigas buscando!
+- Referencia: S05128037
+- Medidas: 7,5 x 20 x 18,5 centímetros
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DV9XNWBF{{</world>}}

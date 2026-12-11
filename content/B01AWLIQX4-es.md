@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Ideal con platos de ostras al estilo del sudoeste
+- Aromas florales frescos
 - Con notas cítricas fuertes
 - Bebida de aspecto claro
-- Aromas florales frescos
-- Ideal con platos de ostras al estilo del sudoeste
 - Ideal para preparar cócteles
 
 [🛒 Comprar!!!]({{< param buyurl >}})

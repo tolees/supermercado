@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Producto sometido a estrictos controles de calidad
+- Sin conservantes
 - Sabor delicioso
 - Agitar antes de servir
-- Sin conservantes
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B086VJVGS7{{</world>}}

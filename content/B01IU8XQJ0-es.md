@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Isabel Atún Aceite Girasol - Paquete de 6 x 65 gr - Total: 390 gr'
-date: 2026-12-07 10:25:27
+date: 2026-12-11 12:30:20
 image: 'https://m.media-amazon.com/images/I/51Qc5WtfnbL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B01IU8XQJ0/?tag=tolees-21'
 descuento: '32.70'
-average: '4.18896551724138'
+average: '4.3051612903225811'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

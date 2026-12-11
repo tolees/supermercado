@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Acabado gel 3D que dura hasta 14 días
-- Dos simples pasos: color y cobertura
 - Fórmula con aceites vegetales
 - Esmalte de uñas
 - Resultados de manicura de salón sin salir de casa
+- Acabado gel 3D que dura hasta 14 días
+- Dos simples pasos: color y cobertura
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B08K4B29GW{{</world>}}

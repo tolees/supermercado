@@ -30,14 +30,14 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - Bayeta, cepillo y cesta porta productos.
 - Desengrasante.
+- Lubricante para cadena húmedo.
 - Líquido antipinchazos.
 - Limpiador de bicicleta.
-- Lubricante para cadena húmedo.
+- Limpiador de frenos de disco.
 - Limpiador de bicicleta en seco.
 - Kit de limpieza de bicicletas y mantenimiento completo..
-- Abrillantador.
 - Cera para cadena.
-- Limpiador de frenos de disco.
+- Abrillantador.
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CLY95PY7{{</world>}}

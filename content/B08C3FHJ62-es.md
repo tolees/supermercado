@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Contiene inulina suavizante.
-- Crea una rica espuma, aunque no contiene siliconas.
-- Apto para veganos.
 - Champú ideal para el cuidado diario del cabello. Llimpia, hidrata, suaviza el cabello. Además, aporta luminosidad y frescura.
+- Apto para veganos.
+- Crea una rica espuma, aunque no contiene siliconas.
 - Adecuado para estilismos.
 
 [🛒 Visítala!!!]({{< param buyurl >}})
