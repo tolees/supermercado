@@ -1,0 +1,33 @@
+---
+layout: post
+title: 'LA ESPAÑOLA Aceite de Oliva Virgen Extra Garrafa 3L | Aceite de Oliva Ideal para Cocinar Aliñar y Disfrutar en Crudo Envase PET de 3 Litros'
+date: 2026-12-14 10:53:29
+image: 'https://m.media-amazon.com/images/I/418Enta8ERL._SL500_._SL400_.jpg'
+comments: true
+category: ofertas
+author: 'tole.es'
+slug: 'B09GRZF6VP-es LA ESPAÑOLA Aceite de Oliva Virgen Extra Garrafa 3L |...'
+sku: 'B09GRZF6VP-es'
+tags: [ 'aceite','de','española','extra','la','oliva','virgen','🇪🇸', ]
+actualPrice: 17.15 EUR
+currency: EUR
+price: 17.15
+comparePrice: 24.95 EUR
+prodname: 'LA ESPAÑOLA Aceite de Oliva Virgen Extra Garrafa 3L | Aceite de Oliva Ideal para Cocinar Aliñar y Disfrutar en Crudo Envase PET de 3 Litros'
+country: 'es'
+flag: '🇪🇸'
+brand: ''
+buyurl: 'https://www.amazon.es/dp/B09GRZF6VP/?tag=tolees-21'
+descuento: '31.26'
+average: '14.006923076923076'
+---
+
+Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
+
+[![{{< param prodname >}}]({{< param image >}})]({{< param buyurl >}})
+
+ℹ️:
+
+
+[🛒 Ver la oferta!!]({{< param buyurl >}})
+{{<world>}}B09GRZF6VP{{</world>}}
