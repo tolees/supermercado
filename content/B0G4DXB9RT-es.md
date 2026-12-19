@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Dr. Scholl s Pedi Perfect Pro Pedicura Eléctrica Profesional para Pies – Elimina Callos y Durezas Lima Eléctrica para Talones Fresa Recargable e Impermeable 3 Cabezales Recogepolvo'
-date: 2026-12-15 11:03:13
+date: 2026-12-18 12:41:05
 image: 'https://m.media-amazon.com/images/I/41GCTTaenbL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0G4DXB9RT/?tag=tolees-21'
 descuento: '30.24'
-average: '32.245555555555555'
+average: '32.02'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

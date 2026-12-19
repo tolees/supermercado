@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Ingredientes naturales y ecológicos
-- Apto para veganos
+- Sin azúcares
 - Apto para celiacos
 - Rico en omega 3
-- Sin azúcares
+- Apto para veganos
+- Ingredientes naturales y ecológicos
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B01FHNEBSQ{{</world>}}

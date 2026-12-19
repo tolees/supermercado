@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Efecto hidratante y nutritivo
 - Aplicador de precisión para dar forma y delinear los labios con facilidad
 - Con ácido hialurónico
+- Efecto hidratante y nutritivo
 - Labios rellenos sin retoques
 
 [🛒 Comprar!!!]({{< param buyurl >}})

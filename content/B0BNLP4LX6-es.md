@@ -29,10 +29,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Su fórmula vegana fácil de difuminar se desliza sobre la piel proporcionando un acabado impecable y aerógrafo.
-- La fórmula, con propiedades antioxidantes, protege la piel de la luz azul.
-- Esta fórmula es resistente al clima, al agua, al calor, a la humedad y al sudor
 - Es un corrector líquido con una cobertura media a total que ofrece hasta 30 horas de cobertura increíble.
 - Acabado natural para una sensación de comodidad
+- Esta fórmula es resistente al clima, al agua, al calor, a la humedad y al sudor
+- La fórmula, con propiedades antioxidantes, protege la piel de la luz azul.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0BNLP4LX6{{</world>}}

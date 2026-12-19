@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Su fórmula de gel flexible hacen que el color del esmalte de uñas sea súper resistente
-- El pincel recoge la dosis exacta, para una aplicación perfecta en una pasada
 - Fórmula de acabado profesional
+- El pincel recoge la dosis exacta, para una aplicación perfecta en una pasada
 - Contiene hierro, calcio, silicio y Vitamina B5 que refuerza tus uñas frente a las agresiones externas
 - Emalte de uñas efecto gel de larga duración
 

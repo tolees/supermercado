@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- No contienen colorantes o conservantes artificiales
-- Ideal como snack
 - Barritas de de arroz tostado con cacao y leche
 - Se pueden servir solo o con leche
+- No contienen colorantes o conservantes artificiales
+- Ideal como snack
 - Es una fuente de calcio y de vitamina D
 
 [🛒 Aquí!!!]({{< param buyurl >}})

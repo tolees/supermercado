@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Varietales: Airén, Cabernet Sauvignon, Chardonnay, Macabeo, Merlot, Parellada, Xarel·lo
 - Nota de cata (boca): Buen balance entre sabor, acidez y burbuja
 - Esmuposo rosado bajo en alcohol
-- Varietales: Airén, Cabernet Sauvignon, Chardonnay, Macabeo, Merlot, Parellada, Xarel·lo
 - Nota de cata (vista): Color rosa clarito, aromas a nectarina, melocotón blanco y notas a bayas rojas
 - Nota de cata (nariz): En boca encontramos también notas a manzana verde y final cítrico
 

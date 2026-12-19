@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Loción Hidratante Urea - Instituto Español 500 ML'
-date: 2026-11-22 15:12:02
+date: 2026-12-18 13:11:15
 image: 'https://m.media-amazon.com/images/I/31+ZVpzgruS._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B00BN7XFE2/?tag=tolees-21'
 descuento: '25.23'
-average: '2.7424999999999997'
+average: '2.6739999999999995'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

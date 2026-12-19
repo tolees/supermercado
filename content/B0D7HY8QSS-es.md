@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- 1. receta 100% completa y equilibrada, con todas las proteínas, vitaminas y minerales que el gato necesita
 - 7. ingredientes de calidad mínimamente procesados, de alto valor nutricional
+- 2. con verdaderos pedazos de corazones, hígados y ventres ricos en nutrientes
 - 4. en sabrosa paté molida
 - 5. rico en líquidos, para proporcionar la hidratación necesaria al gato
-- 1. receta 100% completa y equilibrada, con todas las proteínas, vitaminas y minerales que el gato necesita
 - 3. rico en proteínas, de pollo real y órganos, más pato
-- 2. con verdaderos pedazos de corazones, hígados y ventres ricos en nutrientes
 - 6. Grain free
 
 [🛒 Aquí!!!]({{< param buyurl >}})

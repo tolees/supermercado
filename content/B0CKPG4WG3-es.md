@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'FUKUMARU Arena de Tofu para Gatos 10.8 kg Arena aglomerante rápida para Gatos con Material superabsorbente absorción instantánea sin Polvo bajo Rastro Control de olores'
-date: 2026-11-10 10:42:32
+date: 2026-12-18 09:53:19
 image: 'https://m.media-amazon.com/images/I/418EBNBbRiL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

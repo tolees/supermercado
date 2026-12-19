@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Fragancia de larga duración para todo tipo de pieles
 - Para uso diario
 - Fragancia de mujer
+- Fragancia de larga duración para todo tipo de pieles
 - Marca del producto: adidas
 
 [🛒 Comprar!!!]({{< param buyurl >}})

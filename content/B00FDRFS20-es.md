@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Ideal para cocinar deliciosas tortillas de patatas, frittatas y mucho más
 - Para uso en microondas
+- Ideal para cocinar deliciosas tortillas de patatas, frittatas y mucho más
 - SpanishOmelette es un molde para realizar de una forma fácil y cómoda, elaboraciones redondas que necesiten de una cocción a doble cara
 - Capacidad: 800 ml
 

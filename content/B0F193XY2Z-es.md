@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Ligeresa Salsa Bocabajo Original 430 ml'
-date: 2026-11-29 23:50:48
+date: 2026-12-18 15:14:45
 image: 'https://m.media-amazon.com/images/I/41OAXjn7SDL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B0F193XY2Z-es Ligeresa Salsa Bocabajo Original 430 ml'
 sku: 'B0F193XY2Z-es'
 tags: [ 'ligeresa','🇪🇸', ]
-actualPrice: 1.3 EUR
+actualPrice: 2.65 EUR
 currency: EUR
-price: 1.3
+price: 2.65
 comparePrice: 2.65 EUR
 prodname: 'Ligeresa Salsa Bocabajo Original 430 ml'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0F193XY2Z/?tag=tolees-21'
-descuento: '50.94'
-average: '1.6623809523809465'
+descuento: '0.00'
+average: '1.7072727272727217'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

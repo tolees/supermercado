@@ -29,10 +29,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Top Coat brillante
-- Fórmula vegana
-- Manicura de larga duración
-- Acabado brillante en una sola pasada
 - Protege y realza el color de tu esmalte de uñas favorito de Rimmel
+- Fórmula vegana
+- Acabado brillante en una sola pasada
+- Manicura de larga duración
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CPFV652C{{</world>}}

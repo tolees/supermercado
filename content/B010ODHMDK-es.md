@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Género: Mujer
 - Tipo de producto: Desodorante
+- Género: Mujer
 - Marca: Dr. Hauschka
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

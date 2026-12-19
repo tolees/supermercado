@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Libre de fragancia y aceites
 - Esta base de maquillaje líquida se usa hasta por 24 horas
-- Proporciona cobertura media a completa
 - Mantiene la piel libre de brillo, no se agrieta, no corre, no obstruye los poros
+- Proporciona cobertura media a completa
 - Está fortificado con SPF 15
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- De color rojo
 - Expresivo en nariz
 - Aromas de canela y clavo
-- De color rojo
 - Fórmula de hierbas de vermut rojo
 - En paladar es cremosa y fresca
 

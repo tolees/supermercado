@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Aromas dulces sobre una base de jugo de uva roja
 - Refrescante y sabroso, con un postgusto a limón
+- Aromas dulces sobre una base de jugo de uva roja
 - Realizada con endulcorantes
 - Bebida de vino y zumo de uva
 - Color granate claro y brillante en apariencia

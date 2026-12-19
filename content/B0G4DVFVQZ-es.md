@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Loción Corporal Intensiva 250ml
-- Antitranspirante Roll-On Original 50ml
-- Este pack neceser de regalo incluye diferentes productos de la gama Dove Hidratación Avanzada
 - Gel de Ducha Hidratación Profunda 55ml
 - Gel de Ducha Hidratación Profunda 225ml
+- Loción Corporal Intensiva 250ml
+- Este pack neceser de regalo incluye diferentes productos de la gama Dove Hidratación Avanzada
+- Antitranspirante Roll-On Original 50ml
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0G4DVFVQZ{{</world>}}

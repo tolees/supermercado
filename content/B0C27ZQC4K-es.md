@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Sin silicona para una sensación natural del cabello
 - Limpieza instantánea
 - Fórmula vegana (sin ingredientes de origen animal ni derivados)
-- Sin silicona para una sensación natural del cabello
 - Hidrata hasta 72 horas. Prueba instrumental
 
 [🛒 Comprar!!!]({{< param buyurl >}})

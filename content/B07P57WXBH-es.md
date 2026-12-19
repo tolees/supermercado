@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Ideal como desayuno o merienda
 - Copos gruesos de avena
-- Se pueden consumir directamente o mezclada con leche
+- Ideal como desayuno o merienda
 - Producto sin gluten
+- Se pueden consumir directamente o mezclada con leche
 - De agricultura ecológica
 
 [🛒 Visítala!!!]({{< param buyurl >}})

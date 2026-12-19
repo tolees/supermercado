@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- La siguiente información se aplica a cada unidad del paquete
 - Labial de larga duración
-- Color de impacto con tan sólo una pasada
 - Formulado con una mezcla de polvos matificantes y microesferas para una apariencia mate suave y favorecedora
+- Color de impacto con tan sólo una pasada
+- La siguiente información se aplica a cada unidad del paquete
 - Con un acabado mate suave
 - Con vitamina E, aceite de coco y aloe vera; para una aplicación y llevado confortable
 

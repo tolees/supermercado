@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Champú para cabellos
-- Agradable sensación en el pelo
 - Fórmula nutritiva para cabellos dañados
+- Agradable sensación en el pelo
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0D3M3L4ZJ{{</world>}}

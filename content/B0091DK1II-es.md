@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- 35 porcentaje en volumen de alcohol
-- En nariz tiene una intensidad aromática muy equilibrada
 - Color ambarino dorado, con viva transparencia, brillante, luminoso
+- 35 porcentaje en volumen de alcohol
 - En boca es redondo, equilibrado, de toques tostados de dulcedumbre
+- En nariz tiene una intensidad aromática muy equilibrada
 - Sabor profundo, persistente y equilibrado
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

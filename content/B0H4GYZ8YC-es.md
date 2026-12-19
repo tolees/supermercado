@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Nenuco Classic Jabón De Manos Con Fragancia Original Nenuco
-- Dermatológicamente Testado
 - Estimula Tus Sentidos Gracias A Su Suave Textura Y Olor
-- Contiene Extracto De Aloe Vera
 - Envase Práctico: Formato Pump Para Lavarse Las Manos
+- Nenuco Classic Jabón De Manos Con Fragancia Original Nenuco
+- Contiene Extracto De Aloe Vera
+- Dermatológicamente Testado
 - La siguiente información se aplica a cada unidad del paquete
 
 [🛒 Aquí!!!]({{< param buyurl >}})

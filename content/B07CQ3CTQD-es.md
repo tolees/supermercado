@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Estrella Galicia - La Estrella Cerveza Lager 24 Botellines x 33 cl | Lager Premium Sabor Dulce y Amargo Equilibrado Maltas y Lúpulo Color Dorado 4 7% Volumen de Alcohol'
-date: 2026-12-11 23:12:38
+date: 2026-12-18 08:29:23
 image: 'https://m.media-amazon.com/images/I/51g40xFJmeL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07CQ3CTQD/?tag=tolees-21'
 descuento: '32.13'
-average: '18.965397727272844'
+average: '18.931966292134945'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

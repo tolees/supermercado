@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Su fórmula enriquecida con aceite de argán se adhiere perfectamente a los párpados
-- La textura cremosa y supercómoda se aplica y difumina con la máxima facilidad
-- Brinda una larga duración, hasta 24 horas y no-transfer
 - Oftalmológicamente testado
+- La textura cremosa y supercómoda se aplica y difumina con la máxima facilidad
 - Perfecta para realzar la mirada creando un look de ojos duradero con unos sencillos gestos
+- Su fórmula enriquecida con aceite de argán se adhiere perfectamente a los párpados
+- Brinda una larga duración, hasta 24 horas y no-transfer
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0BZT13RTN{{</world>}}

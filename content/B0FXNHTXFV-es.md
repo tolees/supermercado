@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Rico en vitaminas B6 y B12
-- Hecho con cacao real y avellana
-- Conservar en lugar fresco y seco
 - La siguiente información se aplica a cada unidad del paquete
 - Genial para el desayuno o en cualquier momento
+- Rico en vitaminas B6 y B12
+- Conservar en lugar fresco y seco
+- Hecho con cacao real y avellana
 - Merienda dulce, sana y rápida
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

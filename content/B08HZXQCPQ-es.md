@@ -30,8 +30,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - Revitaliza el cabello quebradizo, mantiene la densidad del cabello e hidrata el cuero cabelludo y el cabello
 - Fortifica la estructura del cabello
-- Brand: Revlon Professional ProYou Care
 - Volumen 72 ml
+- Brand: Revlon Professional ProYou Care
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B08HZXQCPQ{{</world>}}

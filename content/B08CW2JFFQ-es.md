@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Elaboración tradicional desde 1945
 - Sin gluten, sin lactosa, sin colorantes ni conservantes adicionales
-- Elaboración artesanal, en todas las fases del proceso
 - Ingredientes: Carne de cerdo, pimentón agridulce, sal, ajo y tripa natural.
+- Elaboración tradicional desde 1945
+- Elaboración artesanal, en todas las fases del proceso
 - Mantener en un lugar fresco y seco
 
 [🛒 Visítala!!!]({{< param buyurl >}})

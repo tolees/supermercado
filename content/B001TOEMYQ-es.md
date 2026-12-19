@@ -29,9 +29,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Conservar en un lugar fresco y seco
+- En la boca es ligero, agradable, dulce
 - Se puede servir solo o como base para cócteles
 - Apto como regalo para una ocasión especial
-- En la boca es ligero, agradable, dulce
 - El color es ámbar claro
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

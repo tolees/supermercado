@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Con la garantia total de ichuches
-- Diferentes tamaños ( 16mm ) y (25 mm)
 - En paquetes de 1 kg y 2 kg
+- Diferentes tamaños ( 16mm ) y (25 mm)
 - Producto sin gluten
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

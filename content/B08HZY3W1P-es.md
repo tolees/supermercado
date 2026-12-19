@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Adecuado para todo tipo de pieles
-- Polvos ligeros para un brillo saludable y radiante
-- Textura sedosa y ligera
 - Tono universal, apto para todo tipo de pieles
+- Polvos ligeros para un brillo saludable y radiante
+- Adecuado para todo tipo de pieles
+- Textura sedosa y ligera
 - Iluminación libre de imperfecciones
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- 🌀 EFICACIA: Incluso en lavados cortos o a baja temperatura
+- 👚 ROPA BLANCA: protege los blancos de tus sábanas, toallas, y prendas, aportando luminosidad y un olor fresco
 - 🌀 COLADA IMPECABLE: Limpieza total, antimanchas y antiolores
 - ✋🏻 APTO PARA LAVAR A MANO: prendas delicadas como medias, ropa interior, prendas de baño, etc
-- 👚 ROPA BLANCA: protege los blancos de tus sábanas, toallas, y prendas, aportando luminosidad y un olor fresco
-- 🌀 EFICACIA: Incluso en lavados cortos o a baja temperatura
 - 🌀 AROMA FRESCO Y DURADERO, MUY VALORADO
 - Envase fabricado con mas del 80% producto reciclado
 

@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Paquete de 24 rollos decorados
 - Rollos de cocina con diseños coloridos y variados
 - 40 servicios por rollo
-- Paquete de 24 rollos decorados
 - Decoraciones aleatorias, ¡descúbrelas!
 - Papel blanco decorado y absorbente
 

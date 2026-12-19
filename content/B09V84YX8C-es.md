@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- 🌡️ Temperatura de servicio: 16 - 18ºC.
 - 🍽 Maridaje: Buen acompañante de caza, carnes rojas y ternenera.
 - 🍇 Variedad: Tempranillo con graduación de 13.5º
-- 🌡️ Temperatura de servicio: 16 - 18ºC.
 - ⚜️ Capacidad: 3 botella de 750 ml
 - 🗨 Nota de cata: Color cereza intenso con borde granate. En nariz, aroma potente , complejo, fruta madura y cacao fino. En boca carnoso, potente, aterciopelado, con taninos maduros y una buena acidez.
 

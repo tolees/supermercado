@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Óptima para disfrutar en tus postres, meriendas y fiestas de cumpleaños
-- Deliciosa tarta de queso muy fácil y rápida de preparar
-- Una vez preparado, conservar refrigerado
 - Conservar en lugar fresco y seco
+- Deliciosa tarta de queso muy fácil y rápida de preparar
+- Óptima para disfrutar en tus postres, meriendas y fiestas de cumpleaños
+- Una vez preparado, conservar refrigerado
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B00A6TJ09W{{</world>}}

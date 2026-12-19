@@ -28,13 +28,13 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Sin parabenos y alérgenos
-- Adecuado para recién nacidos
-- Testado pediátrico y dermatológico
-- Loción corporal hidratante para pieles sensibles
-- La siguiente información se aplica a cada unidad del paquete
 - Con activos naturales
+- Sin parabenos y alérgenos
+- La siguiente información se aplica a cada unidad del paquete
+- Loción corporal hidratante para pieles sensibles
 - Le informazioni seguenti si applicano a ciascuna unità della confezione
+- Testado pediátrico y dermatológico
+- Adecuado para recién nacidos
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0F137QDY4{{</world>}}

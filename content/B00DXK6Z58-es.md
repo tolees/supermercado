@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Sabroso y saludable
 - Snack para perros
+- Sabroso y saludable
 - Rico en proteínas
 
 [🛒 Aquí!!!]({{< param buyurl >}})

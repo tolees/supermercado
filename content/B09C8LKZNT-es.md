@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Rendimiento fiable
 - Funcionalidad versátil
+- Rendimiento fiable
 - Diseño elegante
 
 [🛒 Aquí!!!]({{< param buyurl >}})

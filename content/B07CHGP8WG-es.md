@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Axe Gel de Ducha para hombre Black 400ml - Pack de 3 | Para una frescura duradera y un aroma después de la ducha dermatológicamente probado'
-date: 2026-12-04 16:25:15
+date: 2026-12-18 09:09:14
 image: 'https://m.media-amazon.com/images/I/415D+QQ8WHS._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07CHGP8WG/?tag=tolees-21'
 descuento: '16.39'
-average: '7.863913043478262'
+average: '7.8348'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

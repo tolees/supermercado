@@ -30,9 +30,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Café en grano de tueste natural
 - Se puede servir solo o con leche
-- Una vez abierto conservar en un recipiente hermético
-- Ideal para el desayuno o una pausa durante el día
 - Fácil y rápido de preparar
+- Ideal para el desayuno o una pausa durante el día
+- Una vez abierto conservar en un recipiente hermético
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0BGY4F6YP{{</world>}}

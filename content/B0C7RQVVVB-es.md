@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Felix Party Mix Original Snack Gato con Pollo Higado y Pavo 5x200 g'
-date: 2026-12-16 15:38:08
+date: 2026-12-18 07:21:39
 image: 'https://m.media-amazon.com/images/I/51VkE6V40eL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0C7RQVVVB/?tag=tolees-21'
 descuento: '25.10'
-average: '17.659285714285701'
+average: '17.48812499999999'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

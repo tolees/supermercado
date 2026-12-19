@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- La fórmula nutritiva hidrata.
 - Aplicar sobre el cabello seco o mojado. No aclarar.
+- La leche Dream Length No Spliss combate las puntas abiertas.
 - Cuida el cabello largo y sedoso.
 - Ideal como protección contra el calor antes del secador o alisado.
-- La leche Dream Length No Spliss combate las puntas abiertas.
-- La fórmula nutritiva hidrata.
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B082VNXZTY{{</world>}}

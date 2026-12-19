@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Lactovit - Gel de Ducha Reparador Lactourea Urea ProLactic10 - 550 ml | Repara desde el interior y fortalece la barrera cutánea de la piel seca y extra seca avalado por dermatólogos'
-date: 2026-12-16 22:39:28
+date: 2026-12-18 21:49:38
 image: 'https://m.media-amazon.com/images/I/31UMrKGA2uL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0BYDVX24B/?tag=tolees-21'
 descuento: '14.72'
-average: '2.3093023255814087'
+average: '2.3200000000000127'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

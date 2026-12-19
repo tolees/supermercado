@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Bolas de distintos colores en una misma bolsa
-- Caramelos grageados
 - Mix de sabores frutales
+- Caramelos grageados
 - Conservar en lugar fresco y seco
 
 [🛒 Aquí!!!]({{< param buyurl >}})

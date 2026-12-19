@@ -29,10 +29,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Cápsulas de café de STARBUCKS de NESPRESSO, intenso y con notas a tofe
-- Comprometidos con el abastecimiento ético de café al 100% en colaboración con Conservation International
-- Disfruta de STARBUCKS en casa Tu café favorito sin salir de casa
-- Cápsulas de café compatibles con máquinas NESPRESSO, cápsulas no compatibles para las máquinas Nespresso Vertuo
 - Una mezcla de optimos granos de Latinoamérica tostados hasta presentar un color castaño oscuro
+- Comprometidos con el abastecimiento ético de café al 100% en colaboración con Conservation International
+- Cápsulas de café compatibles con máquinas NESPRESSO, cápsulas no compatibles para las máquinas Nespresso Vertuo
+- Disfruta de STARBUCKS en casa Tu café favorito sin salir de casa
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0D31WDSNK{{</world>}}

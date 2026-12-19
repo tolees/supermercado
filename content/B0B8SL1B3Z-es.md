@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Surtido de 5 variedades de bombones de chocolate negro y chocolate con leche con sabor a menta.
-- 100% Cacao de cultivo sostenible seleccionado a través de NESTLE Cocoa Plan. Certificado Rainforest Alliance.
-- Ideal para regalar o compartir
 - Todos los productos After Eight están libres de colorantes, sabores y conservantes artificiales.
+- Ideal para regalar o compartir
+- 100% Cacao de cultivo sostenible seleccionado a través de NESTLE Cocoa Plan. Certificado Rainforest Alliance.
 - After Eight ahora en formato de bombones
 
 [🛒 Aquí!!!]({{< param buyurl >}})

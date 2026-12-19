@@ -28,16 +28,16 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Recomendado por la Asociación contra el Cancer de Piel
-- Loción solar protectora con lazos hidratantes adaptada a la sensibilidad de la cara
-- 12 horas de hidratación y protección intensa
-- Con la garantía de calidad de Hawaiian Tropic
-- Protección eficaz UVA / UVB con SPF 30
-- Fórmula no grasa, no obstruye los poros
-- Envase inspirado en productos cosméticos: 50 ml
-- Diseñada para actuar debajo del maquillaje
 - Muy resistente al agua
 - Fragancia tropical y sensación ligera
+- Envase inspirado en productos cosméticos: 50 ml
+- Loción solar protectora con lazos hidratantes adaptada a la sensibilidad de la cara
+- 12 horas de hidratación y protección intensa
+- Recomendado por la Asociación contra el Cancer de Piel
+- Diseñada para actuar debajo del maquillaje
+- Protección eficaz UVA / UVB con SPF 30
+- Fórmula no grasa, no obstruye los poros
+- Con la garantía de calidad de Hawaiian Tropic
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B071VGZWPB{{</world>}}

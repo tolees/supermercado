@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Fórmula potencia el color hasta el interior
+- Con aceite florales
 - 100% cobertura de cañas
 - No contiene amoniaco
-- Con aceite florales
 - Fácil de aplicar
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Cajita multisabor con 12 bolsitas de 85 g
+- Comida completa y equilibrada para gatos adultos esterilizados
 - Sin cereales: con carbohidratos alternativos (boniato, garbanzos y guisantes)
-- Elaborado con ingredientes naturales
 - Embalaje reciclable
 - Sin colorantes, conservantes ni aromas artificiales; ingredientes con trazabilidad garantizada desde el origen
-- Comida completa y equilibrada para gatos adultos esterilizados
-- Cajita multisabor con 12 bolsitas de 85 g
+- Elaborado con ingredientes naturales
 - Proteína de calidad
 - Pelaje brillate y piel sana: Omega 3 y 6 y zinc que contribuyen a un pelaje brillante y una piel cuidada
 - Alimento húmedo completo para gatos adultos

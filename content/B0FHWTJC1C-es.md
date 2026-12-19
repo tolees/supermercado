@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Para llevar de picnic
-- Sabpr a queso y cebolla
-- Snack de patatas
 - Con patatas de cultivos sostenibles
+- Snack de patatas
+- Para llevar de picnic
 - Apto para compartir
+- Sabpr a queso y cebolla
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FHWTJC1C{{</world>}}

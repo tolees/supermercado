@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'SMINT Flat Dispenser Berry Mix Caramelos Comprimidos Sin Azúcar 12 uds'
-date: 2026-12-11 23:57:36
+date: 2026-12-18 09:00:08
 image: 'https://m.media-amazon.com/images/I/41iLQp7NyqL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

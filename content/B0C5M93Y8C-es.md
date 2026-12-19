@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Conservar en lugar fresco y seco
-- Pipas de girasol con sal marina
-- Sin conservantes ni colorantes artificiales
 - Fuente de fibra, magnesio, vitamina E y fósforo
+- Sin conservantes ni colorantes artificiales
+- Pipas de girasol con sal marina
+- Conservar en lugar fresco y seco
 - Con un toque de aceite de oliva
 
 [🛒 Aquí!!!]({{< param buyurl >}})

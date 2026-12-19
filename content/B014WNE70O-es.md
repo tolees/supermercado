@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Conservar en un lugar fresco y seco
 - El maíz utilizado es variedades cultivadas por agricultores en Argentina
 - Con vitaminas añadidas
-- Conservar en un lugar fresco y seco
 - Cruzantes, dorados y sabrosos copos de maíz
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

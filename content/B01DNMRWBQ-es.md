@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Alisa las arrugas en 1 semana
 - Mantiene la piel hidratada y la hace más suave
+- Alisa las arrugas en 1 semana
 - Contiene ácido hialurónico micro puro
 - Suave para la piel y eficaz para todo tipo de piel, incluida la piel sensible
 - Rellena la piel

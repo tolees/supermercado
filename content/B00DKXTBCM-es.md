@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Aporta energía
 - Con notas de chocolate
 - Producto de café
+- Aporta energía
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B00DKXTBCM{{</world>}}

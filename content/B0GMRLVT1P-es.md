@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- AYUDA A reducir los poros visibles y el sebo
-- Enriquecido con 1/2 vial de suero
-- Cuidado INTENSIVO
 - Enriquecido con ácido azílico
 - RESULTADO en solo 15 minutos
+- Enriquecido con 1/2 vial de suero
+- Cuidado INTENSIVO
+- AYUDA A reducir los poros visibles y el sebo
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0GMRLVT1P{{</world>}}

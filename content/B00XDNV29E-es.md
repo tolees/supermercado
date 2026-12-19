@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Sistema de cuidado que protege el pelo
-- Para todo tipo de cabellos
-- Cantidad por paquete: 1 pieza
 - Producto de la colección Revlon Flex
+- Para todo tipo de cabellos
+- Sistema de cuidado que protege el pelo
 - Producto para el cuidado personal
+- Cantidad por paquete: 1 pieza
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B00XDNV29E{{</world>}}

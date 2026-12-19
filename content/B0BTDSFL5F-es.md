@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Sanex Dermo+ Sensitive Desodorante Antitranspirante Spray 72h 6x200ml | Spray antitranspirante 72h Fórmula hipoalergénica 0% Alcohol Anti-irritación Testado dermatológicamente'
-date: 2026-12-03 10:40:06
+date: 2026-12-18 08:05:25
 image: 'https://m.media-amazon.com/images/I/41fNx4IUVGL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0BTDSFL5F/?tag=tolees-21'
 descuento: '20.06'
-average: '15.689444444444334'
+average: '15.746499999999902'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

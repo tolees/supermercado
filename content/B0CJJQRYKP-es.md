@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Gran manejabilidad; sensación irresistiblemente cuidada del cabello, sin siliconas
-- 75 % menos de residuos en comparación con el peso de dos botellas de champú de cuidado sensible lavera Basis para la humedad y el cuidado
-- Certificado según el estricto estándar independiente COSMOS para cosméticos naturales y orgánicos; compatibilidad dermatológicamente probada; vegano y certificado según los criterios PETA
 - Fórmula biodegradable
+- 75 % menos de residuos en comparación con el peso de dos botellas de champú de cuidado sensible lavera Basis para la humedad y el cuidado
+- Gran manejabilidad; sensación irresistiblemente cuidada del cabello, sin siliconas
+- Certificado según el estricto estándar independiente COSMOS para cosméticos naturales y orgánicos; compatibilidad dermatológicamente probada; vegano y certificado según los criterios PETA
 - Hidratación intensa y cuidado suave
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

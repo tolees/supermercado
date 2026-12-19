@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- 100% Natural y Fresco
-- La siguiente información se aplica a cada unidad del paquete
+- Utilizar como un regalo o recompensa en cualquier momento o bien como parte de una dieta equilibrada
 - Alimento complementario para perros con un delicioso sabor
 - Rico en proteína y bajo en grasa
-- Utilizar como un regalo o recompensa en cualquier momento o bien como parte de una dieta equilibrada
+- 100% Natural y Fresco
+- La siguiente información se aplica a cada unidad del paquete
 - Cantidad: 100 gramos
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

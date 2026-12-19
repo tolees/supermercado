@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- 💧 Resistente al agua, sudor y roce – Protección duradera en condiciones diarias exigentes.
-- 💄 Perfecto como base de maquillaje – Funciona como primer facial para una piel suave y unificada.
-- 🌞 Protección solar facial SPF50+ muy alta – Protege contra rayos UVA, UVB, luz visible e infrarrojos.
 - 🧴 Acabado matificante y alisador – Textura mousse que difumina poros e imperfecciones.
+- 💄 Perfecto como base de maquillaje – Funciona como primer facial para una piel suave y unificada.
+- 💧 Resistente al agua, sudor y roce – Protección duradera en condiciones diarias exigentes.
+- 🌞 Protección solar facial SPF50+ muy alta – Protege contra rayos UVA, UVB, luz visible e infrarrojos.
 - 🌿 Fórmula sin perfume – Ideal para pieles sensibles o reactivas.
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

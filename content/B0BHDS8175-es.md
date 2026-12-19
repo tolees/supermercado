@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Nike - Viral Blue 100 ml Perfume Hombre Colonia Nike Viral Blue Perfumada y en Formato Spray Eau de Toilette Masculina Fresca e Inolvidable Cítrica y de Larga Duración Man'
-date: 2026-12-17 08:30:01
+date: 2026-12-18 21:55:40
 image: 'https://m.media-amazon.com/images/I/41gRTUS-AwL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

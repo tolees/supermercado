@@ -29,9 +29,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Pulverizador mejorado
-- Nos oponemos a los experimentos con animales; cosnova aparece internacionalmente con essence y CATRICE tanto en PETA Alemania como en PETA
-- Resultado de larga duración
 - Envase fabricado con material reciclado
+- Resultado de larga duración
+- Nos oponemos a los experimentos con animales; cosnova aparece internacionalmente con essence y CATRICE tanto en PETA Alemania como en PETA
 - Matificante; fijación; expresión del resultado; mate
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

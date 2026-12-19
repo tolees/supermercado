@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Turrón Extrafino, se elabora en La penilla (España)
-- Estas navidades vuelve la diversión con Turrón Jungly Blanco.
-- La siguiente información se aplica a cada unidad del paquete
-- 100% Cacao de cultivo sostenible seleccionado a través de NESTLE Cocoa Plan. Certificado Rainforest Alliance
-- Irresistible turrón de chocolate blanco, relleno cremoso con galleta Filipinos.
 - Característico sabor a crujiente galleta Filipinos.
+- La siguiente información se aplica a cada unidad del paquete
+- Irresistible turrón de chocolate blanco, relleno cremoso con galleta Filipinos.
+- Estas navidades vuelve la diversión con Turrón Jungly Blanco.
+- 100% Cacao de cultivo sostenible seleccionado a través de NESTLE Cocoa Plan. Certificado Rainforest Alliance
+- Turrón Extrafino, se elabora en La penilla (España)
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0G59KLYKJ{{</world>}}

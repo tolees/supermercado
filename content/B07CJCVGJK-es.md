@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Agua mineral natural de mineralización débil
 - Pack con 24 botellas x 0.5 l
+- Agua mineral natural de mineralización débil
 - De pureza de las cumbres de Sierra Nevada, desde hace 200 años
 
 [🛒 Visítala!!!]({{< param buyurl >}})

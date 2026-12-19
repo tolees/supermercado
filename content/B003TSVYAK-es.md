@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Evitar el contacto directo con suelo
-- Conservar en lugar limpio, fresco seco
 - Proteger de la luz solar y olores agresivos
 - No congelar
+- Evitar el contacto directo con suelo
+- Conservar en lugar limpio, fresco seco
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B003TSVYAK{{</world>}}

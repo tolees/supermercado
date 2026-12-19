@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Acabado suave y luminoso, efecto segunda piel
-- 8 h de duración, hidratación inmediata
 - Fórmula avanzada enriquecida con ácido hialurónico, niacinamida y agua de rosas
+- 8 h de duración, hidratación inmediata
 - La sensorialidad de un sérum combinada con el rendimiento alisador de una base de maquillaje para lucir una piel sublime. Ayuda a mejorar la firmeza y la elasticidad de la piel
 - Dermatológicamente testado No comedogénico
 

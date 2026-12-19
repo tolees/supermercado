@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Extra Suaves
+- Color Blanco
+- 50 Servilletas Premium de 3 capas
 - Tamaño medio (33x33cm servilleta abierta)
 - Certificado FSC
-- 50 Servilletas Premium de 3 capas
-- Color Blanco
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B08BJLT9Z9{{</world>}}

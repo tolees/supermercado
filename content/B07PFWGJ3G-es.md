@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Elaborada con 7 maltas de cebada
-- De color rojo cobrizo
-- Cerveza de estilo Red Ale; Malt Beers
 - Cuerpo denso. Notas caramelizadas
+- De color rojo cobrizo
+- Elaborada con 7 maltas de cebada
+- Cerveza de estilo Red Ale; Malt Beers
 - Gusto y aroma a frutas
 
 [🛒 Aquí!!!]({{< param buyurl >}})

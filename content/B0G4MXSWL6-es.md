@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Apto para lavado a máquina y a mano
-- Cuidado más natural para tu ropa
 - Rinde hasta 40 lavados
+- Cuidado más natural para tu ropa
 - Detergente con jabón natural
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

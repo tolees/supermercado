@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Disfruta con alegría y diversión en cualquier momento
-- Formato cómodo y fácil
-- Variedad multicolor para grandes y pequeños
 - Conservar en lugar fresco y seco
+- Variedad multicolor para grandes y pequeños
+- Formato cómodo y fácil
 - COCKTAIL HARIBO, un surtido de caramelos de goma de mini piezas, con distintos colores y sabores. ¡Que empiece la fiesta Haribo! ¡TU MIX DE PICOTEO!
 
 [🛒 Aquí!!!]({{< param buyurl >}})

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Wella Professionals FUSION Champú de Reparación Intensa 250ml | Brillo y anti rotura - Para Cabello Seco y Dañado'
-date: 2026-12-17 14:28:10
+date: 2026-12-18 16:04:11
 image: 'https://m.media-amazon.com/images/I/31F8znDcQEL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CB6T1ZP6/?tag=tolees-21'
 descuento: '25.64'
-average: '7.5992307692307692'
+average: '7.51'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Elaborado sin azúcares añadidos por menos calorías
-- Conservar en lugar fresco y seco
 - Es adecuado para una dieta equilibrada y diversificada
+- Conservar en lugar fresco y seco
 - Tiene un alto contenido en fibras y está elaborado con aceite de girasol alto oleico
+- Elaborado sin azúcares añadidos por menos calorías
 - Merienda rápida apta para cualquier momento del día
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

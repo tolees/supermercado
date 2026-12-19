@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Para cabellos rubios
-- Protege el cuero cabelludo
 - Sin Parabenos, ni PEGs
+- Protege el cuero cabelludo
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07CJCMZTV{{</world>}}

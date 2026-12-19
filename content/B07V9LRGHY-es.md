@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Mahou 5 Estrellas Cerveza Lager Dorada Pack 24 Botellas x 25cl'
-date: 2026-12-14 07:06:47
+date: 2026-12-18 11:02:29
 image: 'https://m.media-amazon.com/images/I/41PXakT7k8L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07V9LRGHY/?tag=tolees-21'
 descuento: '15.52'
-average: '11.370348837209582'
+average: '11.35693181818209'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

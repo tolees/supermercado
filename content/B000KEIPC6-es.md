@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - El producto es una crema para fijación media
-- Repele la humedad para mantener el peinado intacto.
 - Viene en una cantidad de 85 g
+- Repele la humedad para mantener el peinado intacto.
 - La marca del producto es American Crew
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

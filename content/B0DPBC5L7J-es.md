@@ -29,12 +29,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Aptas para vegetarianos
-- 10g de proteína por barrita
-- Sin colorantes ni conservantes ni aromas artificiales
-- Sin Gluten
-- Ingredientes deliciosos, cuidadosamente seleccionados
 - Hechas en España
 - Cada pack contiene 12 barritas individuales de 40g
+- 10g de proteína por barrita
+- Ingredientes deliciosos, cuidadosamente seleccionados
+- Sin Gluten
+- Sin colorantes ni conservantes ni aromas artificiales
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DPBC5L7J{{</world>}}

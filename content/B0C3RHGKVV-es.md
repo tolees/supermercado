@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Sin alcohol etílico
-- Hidrata intensamente la piel
-- Se absorbe rápidamente
 - La crema tiene una textura no grasa y no pegajosa
 - Protege contra los rayos UVA/UVB
+- Hidrata intensamente la piel
+- Sin alcohol etílico
+- Se absorbe rápidamente
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0C3RHGKVV{{</world>}}

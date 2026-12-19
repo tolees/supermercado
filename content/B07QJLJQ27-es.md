@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Graduación: 14 %;
-- Origen: DO Rioja, España;
 - Variedades: Tempranillo;
 - Elaborado por: FAMILIA TORRES;
+- Graduación: 14 %;
 - Maridaje: Ideal con carnes rojas a la brasa y guisos mediterráneos;
+- Origen: DO Rioja, España;
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07QJLJQ27{{</world>}}

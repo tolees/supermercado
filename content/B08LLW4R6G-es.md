@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Milka Oreo Tableta de Chocolate Leche y Oreo Pack 3 Tabletas x 100g | Tableta Milka de chocolate con leche y trozos de galleta Oreo para disfrutar en cualquier momento del día'
-date: 2026-12-02 21:03:12
+date: 2026-12-18 20:40:22
 image: 'https://m.media-amazon.com/images/I/41e0l4LXIKL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B08LLW4R6G/?tag=tolees-21'
 descuento: '30.56'
-average: '3.4560869565217418'
+average: '3.4468000000000023'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

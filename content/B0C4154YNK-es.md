@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Medidas: 3,5 x 6,6 x 15,5 centímetros
-- ¡Si buscas calidad al mejor precio no sigas buscando!
 - Color: multicolor
+- ¡Si buscas calidad al mejor precio no sigas buscando!
 - Referencia: S05110953
 - Producto de belleza de la marca Dolce & Gabbana
 

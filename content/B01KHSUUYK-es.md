@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Acabado brillante
 - Punta de precisión para una aplicación precisa en los labios
 - Cantidad por paquete: 1 pieza
 - Tiene tecnología HD con fórmula base gel ultra hidratante
-- Acabado brillante
 - Sensación sedosa y ligera
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

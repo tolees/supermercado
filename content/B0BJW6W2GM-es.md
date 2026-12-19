@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Ideal para toda la familia
 - Se debe conservar en un lugar fresco y seco
-- Nuestro atún más sabroso con el toque justo de agua
-- Atún claro al natural
 - Una fuente perfecta de proteínas limpias de grasa
+- Ideal para toda la familia
+- Atún claro al natural
+- Nuestro atún más sabroso con el toque justo de agua
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0BJW6W2GM{{</world>}}

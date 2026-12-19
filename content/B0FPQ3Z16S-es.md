@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'medicube Jelly Cream with Hyaluronic Acid | Crema Hidratante de Uso Diario Hidratación de Larga Duración Ácido Hialurónico y Péptidos para una Piel Equilibrada 50ml'
-date: 2026-12-16 16:21:04
+date: 2026-12-18 06:17:59
 image: 'https://m.media-amazon.com/images/I/41P-wzDZUUL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0FPQ3Z16S/?tag=tolees-21'
 descuento: '32.65'
-average: '9.4199999999999982'
+average: '9.4569230769230757'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

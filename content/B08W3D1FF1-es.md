@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- 🌿 Vino blanco ecológico y sostenible
 - Maridaje: pescados, mariscos, quesos suaves, carnes blancas y pasta
-- Vino fresco y afrutado, con aromas a fruta de hueso y un fondo cítrico
 - 100% Verdejo ecológico de la D.O. Rueda
+- 🌿 Vino blanco ecológico y sostenible
+- Vino fresco y afrutado, con aromas a fruta de hueso y un fondo cítrico
 - Servir frío, a una temperatura de 6-8ºC
 - Crianza sobre lías, que aportan mayor complejidad y estructura al vino
 

@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- La más esmerada elaboración y una paciente y cuidada maduración
+- Elaborados artesanalmente
 - Adecuado para toda la familia
 - Se debe conservar en un lugar fresco y seco
-- Elaborados artesanalmente
+- La más esmerada elaboración y una paciente y cuidada maduración
 - Filetes de atún claro en aceite de oliva
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

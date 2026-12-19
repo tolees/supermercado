@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Sin cereales añadidos y sin gluten
 - Como recién cocinado con alto contenido en carne - con mucho salmón fresco para los amantes del pescado
+- Sin cereales añadidos y sin gluten
 - En prácticos sobres de porciones de 100 g, aptos para reciclaje
 - 100% fabricado en Alemania
 - Comida húmeda para gatos adultos, cocinada al vapor

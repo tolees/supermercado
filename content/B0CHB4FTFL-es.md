@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Café balanceado y de cuerpo redondo con notas florales y a frutos secos; disfruta del café Starbucks en casa; tu café favorito sin salir de casa
-- Café con cuerpo y suaves toques de cacao y frutos secos tostados que equilibran la suave sensación en boca
 - STARBUCKS Pike Place Roast Café en Grano, suave y con un toque de chocolate
 - STARBUCKS Single-Origin Colombia Café en Grano, balanceado con notas a frutos secos
+- Café con cuerpo y suaves toques de cacao y frutos secos tostados que equilibran la suave sensación en boca
 - Comprometidos con el abastecimiento ético de café al 100% en colaboración con Conservation International
 
 [🛒 Comprar!!!]({{< param buyurl >}})

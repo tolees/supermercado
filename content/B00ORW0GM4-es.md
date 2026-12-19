@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Aroma limpio y de buena intensidad
+- Ideal en una variedad de cócteles
 - Adecuado como regalo
 - Color caoba
 - Elaborado a partir de holandas, aguardientes de vinos
-- Aroma limpio y de buena intensidad
-- Ideal en una variedad de cócteles
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B00ORW0GM4{{</world>}}

@@ -30,9 +30,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Producido en la UE en instalaciones que cumplen con las Normas de Correcta Fabricación (NCF)
 - Sabores increíbles sin azúcar y con cero calorías
+- 150mg de cafeína por ración
 - 37,5 mg de vitamina C
 - 1,6g de beta-alanina CarnoSyn
-- 150mg de cafeína por ración
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CGF6Z2Z6{{</world>}}

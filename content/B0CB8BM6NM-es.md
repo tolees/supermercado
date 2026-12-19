@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Fabricado en La Penilla, España
-- 15 bombones Nestlé Extrafino Dinosaurus envueltos individualmente
 - Para que los más jovenes también disfruten de los bombones
+- Fabricado en La Penilla, España
 - 100% Cacao de cultivo sostenible seleccionado a través de Nestlé Cocoa Plan; certificado Rainforest Alliance
+- 15 bombones Nestlé Extrafino Dinosaurus envueltos individualmente
 - Un relleno cremoso con trocitos de galleta Dinosaurus cubierto de chocolate con leche Nestlé Extrafino
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

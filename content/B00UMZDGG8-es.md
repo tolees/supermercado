@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Sin azúcares añadidos, gluten, lactosa, proteína láctea
+- Ingredientes: 100% café instantáneo liofilizado (100% vegetal)
 - Ingredientes procedentes de la agricultura ecológica
 - Marca: NaturGreen
-- Ingredientes: 100% café instantáneo liofilizado (100% vegetal)
-- Sin azúcares añadidos, gluten, lactosa, proteína láctea
 - Agricultura non UE
 
 [🛒 Aquí!!!]({{< param buyurl >}})

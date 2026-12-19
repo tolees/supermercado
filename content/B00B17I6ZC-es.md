@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Dimensiones del producto: 10 x 10 x 21.5 cm
-- Se eliminan las huellas, se renueva la película protectora y el piso adquiere un acabado semi brillante
 - Formando una capa protectora contra el agua y la suciedad diaria
+- Dimensiones del producto: 10 x 10 x 21.5 cm
 - Producto de limpieza listo para usar
+- Se eliminan las huellas, se renueva la película protectora y el piso adquiere un acabado semi brillante
 - Cuidado y protección para suelos de piedra natural y artificial, linóleo y PVC
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

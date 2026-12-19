@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Se funde en los labios
 - Siente tu labios hidratados y brillo deslumbrante
+- Se funde en los labios
 - Color y brillo deslumbrante para los labios
 - Fórmula hidratante, contiene aloe vera, esferas de relleno hialurónico
 

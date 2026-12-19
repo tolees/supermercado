@@ -28,13 +28,13 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Pack 20 unidades
+- 100% Cacao de cultivo sostenible seleccionado a través de NESTLE Cocoa Plan; certificado Rainforest Alliance
+- Apto para una dieta SIN GLUTEN; chocolate con aromas naturales
+- Deliciosa tableta de chocolate negro para fundir.
+- NESTLÉ POSTRES NEGRO es una tableta de chocolate especialmente pensada para darle un toque delicisoso a tus postres y recetas de chocolate
 - Apto para una dieta SIN GLUTEN; chocolate con aromas naturales
 - Deliciosa tableta de chocolate negro para fundir
-- 100% Cacao de cultivo sostenible seleccionado a través de NESTLE Cocoa Plan; certificado Rainforest Alliance
-- Deliciosa tableta de chocolate negro para fundir.
-- Apto para una dieta SIN GLUTEN; chocolate con aromas naturales
-- NESTLÉ POSTRES NEGRO es una tableta de chocolate especialmente pensada para darle un toque delicisoso a tus postres y recetas de chocolate
+- Pack 20 unidades
 - NESTLÉ POSTRES NEGRO es una tableta de chocolate especialmente pensada para darle un toque delicisoso a tus postres y recetas de chocolate
 
 [🛒 Aquí!!!]({{< param buyurl >}})

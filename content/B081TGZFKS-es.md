@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Vienen envueltos individualmente
 - Con pepitas de chocolate
-- Ideal para compartir
 - Conservar en un lugar fresco y seco
+- Vienen envueltos individualmente
 - Producto de textura fina
+- Ideal para compartir
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B081TGZFKS{{</world>}}

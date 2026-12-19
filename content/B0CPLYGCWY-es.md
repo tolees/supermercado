@@ -29,11 +29,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Resultado de expresión, color único, duradero, intenso, brillante, metálico, mate, brillante
-- Sombra de ojos mate, brillante, metálica y especial altamente pigmentada
-- Decimos no a los ensayos con animales. cosnova está enumerado internacionalmente con essence y Catrice tanto en PETA Deutschland como en PETA.
+- Embalaje llamativo con un aspecto especial y emocional
 - Vegano, sin micropartículas de plástico, sin nanopartículas, sin perfume, sin alcohol, sin parabenos, sin acetona
 - Paleta de sombras de ojos profesional con 14 colores en tonos bayas
-- Embalaje llamativo con un aspecto especial y emocional
+- Decimos no a los ensayos con animales. cosnova está enumerado internacionalmente con essence y Catrice tanto en PETA Deutschland como en PETA.
+- Sombra de ojos mate, brillante, metálica y especial altamente pigmentada
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CPLYGCWY{{</world>}}

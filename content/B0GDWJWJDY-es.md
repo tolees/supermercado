@@ -31,9 +31,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 - Ideal para tus ensaladas.
 - Todo el sabor -75% de grasa en Ligeresa Mayonesa Bocabajo.
 - Apta para vegetarianos.
+- La siguiente información se aplica a cada unidad del paquete
 - Con ingredientes de alta calidad.
 - Sin gluten, sin lactosa y sin conservantes.
-- La siguiente información se aplica a cada unidad del paquete
 - Mismo sabor, extra cremosidad.
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

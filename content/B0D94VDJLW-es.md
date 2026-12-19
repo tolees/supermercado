@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'NESTLÉ Extrafino Turrón de chocolate blanco con relleno Galleta Filipinos 232g'
-date: 2026-12-16 12:40:57
+date: 2026-12-18 13:22:39
 image: 'https://m.media-amazon.com/images/I/41qDMl01IkL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0D94VDJLW/?tag=tolees-21'
 descuento: '32.58'
-average: '2.859'
+average: '2.8436363636363637'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

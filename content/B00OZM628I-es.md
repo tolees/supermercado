@@ -29,10 +29,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Formato americano (más alto)
-- 1 rollo
 - 2 capas (1 colorida y 1 blanca)
-- Rollo de cocina azul
 - Tamaño extra XXL
+- Rollo de cocina azul
+- 1 rollo
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B00OZM628I{{</world>}}

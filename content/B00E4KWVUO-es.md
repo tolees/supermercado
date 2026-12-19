@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cartón reciclable
 - Ayuda a restaurar la blancura natural de los dientes, eliminando suavemente las manchas superficiales
-- La salud dental comienza con la salud de las encías
 - La pasta de dientes Parodontax El blanqueamiento ayuda a detener y prevenir el sangrado gingival
+- La salud dental comienza con la salud de las encías
+- Cartón reciclable
 - Formulado específicamente para eliminar físicamente la causa del sangrado gingival, combatiendo la formación de placa bacteriana en los dientes y a lo largo de la línea de las encías
 - El embalaje puede variar
 

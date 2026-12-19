@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Copos de maíz tostados
-- Envasado en Alemania
-- Este envase contiene aproximadamente 16 porciones
 - Apto para dietas vegetarianas
+- Copos de maíz tostados
+- Este envase contiene aproximadamente 16 porciones
+- Envasado en Alemania
 - Tostados y crujientes
 
 [🛒 Aquí!!!]({{< param buyurl >}})

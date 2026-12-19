@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Ideal para el desayuno
+- La siguiente información se aplica a cada unidad del paquete
 - Se pueden llevar a cualquier parte
 - Conservar en lugar fresco y seco
-- La siguiente información se aplica a cada unidad del paquete
 - Un producto especial para niños
-- Ideal para el desayuno
 - Cereales variados en raciones individuales
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -30,8 +30,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - Bebida láctea elaborada con leche parcialmente desnatada
 - Con ﬁbra de planta de achicoria
-- Baja en grasa
 - Contine en un vaso el 50% de la fibra diaria que necesitas
+- Baja en grasa
 - Favorece el tránsito intestinal
 
 [🛒 Visítala!!!]({{< param buyurl >}})

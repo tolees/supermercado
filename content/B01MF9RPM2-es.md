@@ -29,10 +29,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Varietales: Tempranillo 100%
-- Maridaje: Armoniza perfectamente con platos suaves como arroces, quesos, patés, guisos, verduras, pescados…
 - Ecológico, D.O.Ca. Rioja
-- Nota de cata (boca): Desarrolla todo su potencial como fresco y expresivo, mostrando un vino equilibrado y agradable.
+- Maridaje: Armoniza perfectamente con platos suaves como arroces, quesos, patés, guisos, verduras, pescados…
 - Nota de cata (vista): Intensidad alta de color rojo rubí, limpio y brillante, con reflejos granate en el borde de la copa.
+- Nota de cata (boca): Desarrolla todo su potencial como fresco y expresivo, mostrando un vino equilibrado y agradable.
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B01MF9RPM2{{</world>}}

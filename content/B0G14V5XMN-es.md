@@ -1,8 +1,8 @@
 ---
 layout: post
 title: 'Severin Cortadora universal para pan embutidos o queso cortafiambres con grosor de corte ajustable de forma continua cortadora de embutidos con protector para los dedos color negro AS 9595'
-date: 2026-12-11 07:00:53
-image: 'https://m.media-amazon.com/images/I/310qrn8757L._SL500_._SL400_.jpg'
+date: 2026-12-18 22:02:46
+image: 'https://m.media-amazon.com/images/I/41wKfnN5k2L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
 author: 'tole.es'
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0G14V5XMN/?tag=tolees-21'
 descuento: '30.76'
-average: '30.456666666666667'
+average: '29.765'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

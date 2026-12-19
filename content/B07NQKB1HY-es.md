@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Alta calidad
 - Colección harry potter
+- Alta calidad
+- Caja ilustrada con ventana
 - Réplica exacta
 - Licencia oficial
-- Caja ilustrada con ventana
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B07NQKB1HY{{</world>}}

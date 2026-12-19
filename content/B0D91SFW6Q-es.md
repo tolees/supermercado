@@ -29,10 +29,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Acabado con un cuello acanalado a rayas de contraste para un toque sofisticado
-- Una versión elegante y diseñada por expertos de un clásico de ropa masculina
-- Cuenta con un corte recto regular y tejido elástico para libertad de movimiento
 - Incluye un cocodrilo bordado tonal en el pecho para una marca sutil
 - Hecha de una versión más fina del icónico tejido de punto piqué para un resultado elegante
+- Cuenta con un corte recto regular y tejido elástico para libertad de movimiento
+- Una versión elegante y diseñada por expertos de un clásico de ropa masculina
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0D91SFW6Q{{</world>}}

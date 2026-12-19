@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Adecuado como regalo
 - Está añejada en botas de roble americano
-- Con toques de frutos secos
-- Con un color caramelo
 - Es suave, aterciopelado y persistente
+- Con toques de frutos secos
+- Adecuado como regalo
+- Con un color caramelo
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B00XA5OS4Q{{</world>}}

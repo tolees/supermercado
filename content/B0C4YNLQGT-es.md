@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- También para compartir en familia
 - ¡No renuncies al sabor!
 - Las Campurrianas de siempre, ahora en tamaño Mini con chocolate y 0% azúcares
-- También para compartir en familia
 - Un placer en pequeñas dosis
 - Delicosas en leche
 

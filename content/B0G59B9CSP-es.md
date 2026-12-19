@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Ayuda a conseguir un resplandor instantáneo
 - Base de maquillaje hidratante con ácido hialurónico y colágeno
-- El ácido hialurónico y el colágeno le aportan a tu piel hidratación hasta 12 horas
 - Producto de 30 ml
+- El ácido hialurónico y el colágeno le aportan a tu piel hidratación hasta 12 horas
+- Ayuda a conseguir un resplandor instantáneo
 - La siguiente información se aplica a cada unidad del paquete
 
 [🛒 Comprar!!!]({{< param buyurl >}})

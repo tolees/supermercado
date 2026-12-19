@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Rimmel London Multitasker, el corrector que corrige, esculpe e inlumina
 - Resistente al agua y no transfiere
+- Suave aplicador
 - Larga duración
 - Fórmula de alta cobertua muy modulable
-- Suave aplicador
-- Rimmel London Multitasker, el corrector que corrige, esculpe e inlumina
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B08VG8C51L{{</world>}}

@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Eau de toilette para hombre, ideal para diferentes ocasiones, oficina, salidas nocturnas o momentos en casa
-- Nuevo aspecto, mismo olor
-- Eau de toilette negro de MEXX es el regalo ideal para ti o para tus seres queridos
-- Fórmula vegana
 - Paquete pequeño con certificado FSC
+- Fórmula vegana
+- Nuevo aspecto, mismo olor
+- Eau de toilette para hombre, ideal para diferentes ocasiones, oficina, salidas nocturnas o momentos en casa
+- Eau de toilette negro de MEXX es el regalo ideal para ti o para tus seres queridos
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0D5YN8QC9{{</world>}}

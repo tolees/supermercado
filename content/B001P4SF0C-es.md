@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Color oro intenso
-- Sabor aterciopelado, floral, chocolate negro, toques de humo dulce y suave
 - En nariz es rico, notas de fruta seca, caramelo, chocolate negro
-- Acabado de larga duración, afrutado
+- Sabor aterciopelado, floral, chocolate negro, toques de humo dulce y suave
 - Chivas Regal 18 tiene una imagen audaz y renovada. Más elegante y con más presencia, nuestra nueva botella presenta detalles tallados que simulan una joya
+- Acabado de larga duración, afrutado
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B001P4SF0C{{</world>}}

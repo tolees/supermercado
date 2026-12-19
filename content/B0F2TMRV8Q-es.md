@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Envasado en Alemania
 - Este envase contiene 6 barritas de cereales
 - Contiene leche, trigo, cebada y avena
-- Envasado en Alemania
 - Barrita de cereales con copos de avena, chips de chocolate con leche y pasas, recubierta con chocolate con leche
 - Conservar en un lugar fresco y seco
 

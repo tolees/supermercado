@@ -29,10 +29,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Fragancia fresca y floral
-- Eau de Toilette 50 ml
-- Para chicas dispuestas a revelar su belleza interior y a conseguir un equilibrio vital
 - Para hacerte sentir especial y con ganas de vivir la vida y divertirte
 - Aroma con toques de magnolia y almizcle.
+- Para chicas dispuestas a revelar su belleza interior y a conseguir un equilibrio vital
+- Eau de Toilette 50 ml
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B002XITX8C{{</world>}}

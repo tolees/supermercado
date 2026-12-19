@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Espumas dulces
-- Irresistible mix de sabores
-- Un aperitivo divertido para personas de todas las edades
-- La siguiente información se aplica a cada unidad del paquete
-- Deliciosas y esponjosas nubes
 - Sin gluten
+- Irresistible mix de sabores
+- Deliciosas y esponjosas nubes
+- La siguiente información se aplica a cada unidad del paquete
+- Espumas dulces
+- Un aperitivo divertido para personas de todas las edades
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DP4YYKMZ{{</world>}}

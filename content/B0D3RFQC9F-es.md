@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Patatas fritas crujientes con pimentón salado, ahumado y ligeramente picante
-- Este envase contiene aproximadamente 5 porciones
 - Conservar en un lugar fresco y seco
 - Apto para dietas vegetarianas
 - Envasado en Alemania
+- Patatas fritas crujientes con pimentón salado, ahumado y ligeramente picante
+- Este envase contiene aproximadamente 5 porciones
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0D3RFQC9F{{</world>}}

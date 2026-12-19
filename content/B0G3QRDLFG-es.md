@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Oral-B Pro CrossAction Cabezales de Recambio Originales Negros Pack de 8 | Recambios para Cepillo Eléctrico Oral B Pro con Indicador de Uso y Filamentos en Forma de X para Una Limpieza Profunda'
-date: 2026-12-15 00:16:22
+date: 2026-12-18 07:38:19
 image: 'https://m.media-amazon.com/images/I/41krClp3V-L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0G3QRDLFG/?tag=tolees-21'
 descuento: '28.06'
-average: '27.200000000000003'
+average: '26.668750000000003'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

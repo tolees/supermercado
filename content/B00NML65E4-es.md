@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Producto fabricado en Alemania por EUBOS, una empresa familiar fundada en 1930
 - Para ducharse y lavarse
 - Protege la flora cutánea natural con un pH neutro para la piel
-- Limpia delicadamente sin jabón
 - Cuida la piel durante el lavado
-- Producto fabricado en Alemania por EUBOS, una empresa familiar fundada en 1930
+- Limpia delicadamente sin jabón
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B00NML65E4{{</world>}}

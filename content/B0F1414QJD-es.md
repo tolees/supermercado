@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- La siguiente información se aplica a cada unidad del paquete
-- Llena tu bañera con una fragancia suave y relajante
-- Disfruta de la sensación renovada de una piel suave y tersa
-- Una gel de baño que te brinda una piel suave, tersa y limpia
 - Ofrece una nube rica e indulgente de burbujas suaves
+- Disfruta de la sensación renovada de una piel suave y tersa
 - La fórmula del gel de baño Dove con 1/4 de crema hidratante ayuda a cuidar tu piel
+- Llena tu bañera con una fragancia suave y relajante
+- Una gel de baño que te brinda una piel suave, tersa y limpia
+- La siguiente información se aplica a cada unidad del paquete
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0F1414QJD{{</world>}}

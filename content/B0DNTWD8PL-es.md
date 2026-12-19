@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Viene en formato stick para que te lo puedas llevar a todas partes
-- Fórmula ultra cremosa y muy fácil de difuminar
 - Con vitamina C y E para conseguir una piel más suave e hidratada
 - Úsalo solo o añádelo a tu rutina de maquillaje
+- Fórmula ultra cremosa y muy fácil de difuminar
 - Bronzer y controur stick para conseguir un efecto esculpido y bronceado glow
 
 [🛒 Aquí!!!]({{< param buyurl >}})

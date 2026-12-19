@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Malibu Licor de Ron Blanco y Coco - 1 L'
-date: 2026-12-10 18:50:39
+date: 2026-12-19 03:50:42
 image: 'https://m.media-amazon.com/images/I/31kcV4HLOpL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B075RPLRT5/?tag=tolees-21'
 descuento: '31.98'
-average: '13.812000000000001'
+average: '13.913333333333334'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- El color es amarillo con reflejos dorados
 - En boca es dulce y suave
-- Ideañ solo con hielo o como ingrediente para cócteles
+- El color es amarillo con reflejos dorados
 - En nariz predominan las notas de vainilla y cítricos
+- Ideañ solo con hielo o como ingrediente para cócteles
 - Adecuado como regalo
 
 [🛒 Comprar!!!]({{< param buyurl >}})

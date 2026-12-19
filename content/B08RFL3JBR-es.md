@@ -28,14 +28,14 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Embalaje ecológico de 500 ml para reducir los residuos plásticos
-- Aromas 100% naturales
-- No contiene colorantes artificiales ni ingredientes de origen animal
-- Incluye notas de bergamota, limón y lima
-- Limpia suavemente la piel sin secarla
-- Tiene un efecto estimulante y vitalizante
 - Embalaje 100 % plástico reciclado
 - Fragancia ligera y refrescante
+- Aromas 100% naturales
+- No contiene colorantes artificiales ni ingredientes de origen animal
+- Tiene un efecto estimulante y vitalizante
+- Limpia suavemente la piel sin secarla
+- Incluye notas de bergamota, limón y lima
+- Embalaje ecológico de 500 ml para reducir los residuos plásticos
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B08RFL3JBR{{</world>}}

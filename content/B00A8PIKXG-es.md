@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Con aroma de mandarina y iris blanco
 - Elimina los residuos de aceite
+- Con aroma de mandarina y iris blanco
 - Elimina virus y bacterias
 - No contiene lejía
 - Adecuado para el uso diario

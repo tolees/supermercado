@@ -28,13 +28,13 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Volumen: 0.75 liters
-- Un predominio de fresas y frambuesas y un final dulce
-- Volumen paquete: 750.0 mililitros
-- Color granate cereza
 - Óptimo con arroz, carnes rojas y pastas con carne
+- Un predominio de fresas y frambuesas y un final dulce
+- Volumen: 0.75 liters
 - En boca es sabroso, equilibrado, muy afrutado
+- Volumen paquete: 750.0 mililitros
 - Aromas a frutas rojas, bayas silvestres y un toque vegetal
+- Color granate cereza
 - Contenido de alcohol (alc/vol.): 13.5 porcentaje por volumen
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
