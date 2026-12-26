@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Para todas los tipos de pieles
+- Potenciado con Vitamona C y ácido salicílico
+- Sencillo de aplicar
 - Crema hidratante para la cuidado del piel
 - Reduce los poros e ilumina la piel
-- Potenciado con Vitamona C y ácido salicílico
-- Para todas los tipos de pieles
-- Sencillo de aplicar
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0D2P3WSFF{{</world>}}

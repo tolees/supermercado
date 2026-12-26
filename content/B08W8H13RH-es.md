@@ -29,10 +29,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Calma el picor
-- Regenera las defensas naturales
-- Alivia la irritación
 - Nombre de la fragancia: Almond
 - Anti-sequedad
+- Regenera las defensas naturales
+- Alivia la irritación
 - Protección e Hidratación para Pieles Atópicas
 
 [🛒 Aquí!!!]({{< param buyurl >}})

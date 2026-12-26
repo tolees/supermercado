@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- DISEÑO CLÁSICO: ideal para comidas diarias u ocasiones especiales
 - CRISTAL RESISTENTE: cristal liso, resistente y transparente para mayor durabilidad
+- DISEÑO CLÁSICO: ideal para comidas diarias u ocasiones especiales
 - 6 COPAS DE VINO: juego de copas sin tallo de 398ml para vino blanco
 - APTO PARA LAVAVAJILLAS: diseño que facilita la limpieza y el mantenimiento
 

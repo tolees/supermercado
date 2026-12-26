@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Vidal Golosinas. Cerezas Gigantes. Golosinas en forma de cereza tamaño XL con sabor auténtico a cereza textura brillante y blandita. Sin gluten ni grasa. Bolsa 1 kg'
-date: 2026-12-24 01:18:38
+date: 2026-12-25 19:18:28
 image: 'https://m.media-amazon.com/images/I/51bLfFvfgbL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07PPC97HQ/?tag=tolees-21'
 descuento: '26.85'
-average: '5.94'
+average: '5.8583333333333334'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

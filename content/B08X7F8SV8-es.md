@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Marca: CLINIQUE
 - Fácil de aplicar
+- Marca: CLINIQUE
 - Apto para todo tipo de piel
 - Ofrece una cobertura óptima
 

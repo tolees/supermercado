@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Es un producto vegano
+- Tostado y molido artesabalmente
+- Ideal para los amantes del café
 - Tiene una aroma intenso
 - Café de especialidad 100% arábica procedente de cultivos ecológicos
-- Tostado y molido artesabalmente
-- Es un producto vegano
-- Ideal para los amantes del café
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B004GANQ4W{{</world>}}

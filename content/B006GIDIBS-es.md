@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Producto de Reino Unido
 - Contiene 6 vitaminas del grupo B y hierro
 - Con vitamina D
-- Cereales infantiles
+- Producto de Reino Unido
 - Contiene gluten
+- Cereales infantiles
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B006GIDIBS{{</world>}}

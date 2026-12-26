@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Limpia la piel delicada.
-- Hidratante
-- El empaque puede variar.
 - Dermatológicamente Comprobado.
+- El empaque puede variar.
+- Hidratante
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B000GHVCM2{{</world>}}

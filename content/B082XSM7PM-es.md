@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Aplicación de tacto de seda creando una película fina y cómoda
-- Espejo incorporado para retoques durante todo el día
-- Nueva fórmula Best in class: formulación altamente avanzada
-- Color intenso
 - Respeta la luminosidad del color
+- Aplicación de tacto de seda creando una película fina y cómoda
+- Nueva fórmula Best in class: formulación altamente avanzada
+- Espejo incorporado para retoques durante todo el día
+- Color intenso
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B082XSM7PM{{</world>}}

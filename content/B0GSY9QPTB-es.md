@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Gel de baño y ducha revitalizante, proporcionará una sensación única y estimulante gracias al efecto Ginseng.
-- No testado en animales. Vegano. Fabricación íntegra en España.
-- Género; Masculino/Unisex. Adulto.
 - Libre de parabenos y colorantes. Dermatológicamente testado.
 - La siguiente información se aplica a cada unidad del paquete
+- Gel de baño y ducha revitalizante, proporcionará una sensación única y estimulante gracias al efecto Ginseng.
+- Género; Masculino/Unisex. Adulto.
+- No testado en animales. Vegano. Fabricación íntegra en España.
 - Gel muy perfumado y fresco. Fragancia exclusiva y Original.
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Caramelos balsámicos sin azúcar
-- Suave efecto balsámico
 - Conservar en un lugar fresco y seco
+- Suave efecto balsámico
 - Caramelo duro sin azúcar de limón y melisa
 - Perfecto para inspirar y respirar
 

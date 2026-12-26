@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- De color dorado
-- Toques de rico y suave chocolate con naranja
-- Se puede usar para preparar cócteles
 - Notas de mazapán y nueces
 - Aromas afrutados a naranja de naranja dulce y melocotón
+- Se puede usar para preparar cócteles
+- Toques de rico y suave chocolate con naranja
+- De color dorado
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B004B11SKA{{</world>}}

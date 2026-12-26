@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Marca: Litoral
 - Con ingredientes de cultivo local
 - Un plato apto para dietas vegetarianas, elaborado con ingredientes 100% naturales
-- Marca: Litoral
 - Una deliciosa receta 100% vegetal con aceite de oliva, casera
 
 [🛒 Comprar!!!]({{< param buyurl >}})

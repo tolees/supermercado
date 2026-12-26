@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Se puede utilizar solo o sobre el lápiz labial para un acabado brillante que realza cualquier look.
 - Contiene una rica mezcla de aceite de aguacate, cáñamo y macadamia para una hidratación profunda.
 - El extracto de jengibre y las vitaminas proporcionan hidratación intensa y suavidad a los labios.
+- Se puede utilizar solo o sobre el lápiz labial para un acabado brillante que realza cualquier look.
 - La siguiente información se aplica a cada unidad del paquete
 - Enriquecido con veneno de abeja para mejorar la microcirculación y la plenitud natural.
 - Logra unos labios visiblemente más llenos en solo 5 minutos con nuestra avanzada tecnología VOLUME MAXIMIZE.

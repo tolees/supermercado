@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Modelo 5008318221
 - Fácil de usar, calidad óptima
 - Un producto original de Kelloggs
-- Modelo 5008318221
 - Multicolor#1
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

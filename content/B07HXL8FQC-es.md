@@ -28,14 +28,14 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Advertencia de seguridad: No necesita refigeración
 - Sin huevo
 - Ingredientes naturales y ecológicos
-- Advertencia de seguridad: No necesita refigeración
 - Instrucciones para su uso adecuado: Es apto para todas los grupos poblacionales, a excepción de aquellos con alergia o intolerancias que vienen registradas en la tabla de alérgenos; no existen pasos requeridos para su consumo
-- Sin gluten
 - Ingredientes: Ingredientes: Agua, verduras, pesto verde, almidón de tapioca, almidón de maíz, sal marina y especias
-- Sin azúcares añadidos
 - Sin proteína láctea
+- Sin azúcares añadidos
+- Sin gluten
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B07HXL8FQC{{</world>}}

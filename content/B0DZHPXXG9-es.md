@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - La siguiente información se aplica a cada unidad del paquete
-- Le informazioni seguenti si applicano a ciascuna unità della confezione
+- Para un maquillaje óptimo
 - Deslizamiento fácil
 - Fácil de aplicar
-- Para un maquillaje óptimo
+- Le informazioni seguenti si applicano a ciascuna unità della confezione
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DZHPXXG9{{</world>}}

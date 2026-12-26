@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - El aútentico chocolate RAM a la taza de siempre con un toque de sabor a galleta caramelizada
 - Producto lácteo UHT con Chocolate
-- Producto listo para tomar
 - Formato 1L adecuado tanto para servir en raciones individuales como para su uso en reposteria
+- Producto listo para tomar
 - Ideal para desayunos y meriendas así como, para la preparación de postres
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

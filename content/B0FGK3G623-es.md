@@ -29,10 +29,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Crujiente y salado
-- Snack de patatas
-- La siguiente información se aplica a cada unidad del paquete
-- Envasado en atmósfera protectora
 - Ideal para llevar de picnic
+- La siguiente información se aplica a cada unidad del paquete
+- Snack de patatas
+- Envasado en atmósfera protectora
 - Apto para compartir
 
 [🛒 Aquí!!!]({{< param buyurl >}})

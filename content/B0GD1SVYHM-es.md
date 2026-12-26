@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Herbal Essences Aloe Champú Sin Sulfatos Fortificante 650ml | Hidratación y Limpieza Profunda De Origen Natural Aroma a Jazmín Sin Parabenos Ni Siliconas Vegano y Cruelty-Free'
-date: 2026-12-23 01:23:32
+date: 2026-12-25 06:14:10
 image: 'https://m.media-amazon.com/images/I/318Z1YqzPeL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

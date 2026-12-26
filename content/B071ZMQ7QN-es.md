@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Plato de inspiración asiática
-- Conservar en lugar fresco y seco, protegido de la luz
-- Puede contener trazas de pescado, huevos, crustáceos, apio, moluscos, mostaza, sésamo
 - Sencillo y sabroso
+- Conservar en lugar fresco y seco, protegido de la luz
+- Plato de inspiración asiática
+- Puede contener trazas de pescado, huevos, crustáceos, apio, moluscos, mostaza, sésamo
 - Listo en 3 minutos
 
 [🛒 Visítala!!!]({{< param buyurl >}})

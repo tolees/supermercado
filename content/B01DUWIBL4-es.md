@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Conservar en lugar fresco y seco
+- Sin azúcar
 - Chicles de mentol
 - Ofrece un alineto fresco
-- Sin azúcar
+- Conservar en lugar fresco y seco
 - Sabor de hierbabuena
 
 [🛒 Comprar!!!]({{< param buyurl >}})

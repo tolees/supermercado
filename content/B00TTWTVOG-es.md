@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Sin amoníaco o parafinas
 - Formulado con ingredientes vegetales activos
-- Gel de coloración permanente color 5M Castaño Claro Caoba
 - Fácil de aplicar
 - 100% cobertura de canas
+- Sin amoníaco o parafinas
+- Gel de coloración permanente color 5M Castaño Claro Caoba
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B00TTWTVOG{{</world>}}

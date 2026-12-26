@@ -29,9 +29,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Limpia, suaviza y desenreda el vello facial e hidrata la piel debajo de este
+- Todos nuestros productos están certificados por Cruelty Free International y son ideales para vegetarianos y veganos
 - Fórmula Original con Aloe Vera, aceite de Camelia y Té Verde
 - Champú y Acondicionador para Barba 2 en 1
-- Todos nuestros productos están certificados por Cruelty Free International y son ideales para vegetarianos y veganos
 - Especialmente formulado para limpiar tu barba dejándola suave, fresca, nutrida y acondicionada
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

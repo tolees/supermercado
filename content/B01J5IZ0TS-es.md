@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Alergenos: pescado
 - País de origen: España
+- Alergenos: pescado
 - Ensalada rusa con atún
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

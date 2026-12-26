@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Maridaje: Excelente con pescados, paellas y pavo;
-- Graduación: 13 %;
 - Elaborado por: FAMILIA TORRES;
 - Origen: DO Penedès, España;
+- Graduación: 13 %;
 - Variedades: Chardonnay;
+- Maridaje: Excelente con pescados, paellas y pavo;
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B003WILCSG{{</world>}}

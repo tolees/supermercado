@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Óptimo para toda la familia
+- Se debe conservar en un lugar fresco y seco
+- Una fuente de proteínas limpias de grasa
 - Cuida tu ingesta de sal sin renunciar al óptimo sabor
 - Atún claro al natural bajo en sal
-- Óptimo para toda la familia
-- Una fuente de proteínas limpias de grasa
-- Se debe conservar en un lugar fresco y seco
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B00XA3M1L0{{</world>}}

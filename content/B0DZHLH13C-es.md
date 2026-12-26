@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Se debe conservar en un lugar fresco y seco
 - Ideal para toda la familia
+- Una forma diferente de disfrutar el atún y su característico sabor
+- Se debe conservar en un lugar fresco y seco
 - Atún en aceite de oliva
 - Es la opción perfecta para elaborar comidas o cenas sencillas
-- Una forma diferente de disfrutar el atún y su característico sabor
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DZHLH13C{{</world>}}

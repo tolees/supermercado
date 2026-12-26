@@ -28,12 +28,12 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Lista para servir
 - Contiene fibra y vitaminas
+- Una vez abierto, consevar en el frigorifico
+- Está hecho con ingredientes frescos y naturales
 - El producto tiene una nueva receta
 - Ideal para cualquier momento del día
-- Lista para servir
-- Está hecho con ingredientes frescos y naturales
-- Una vez abierto, consevar en el frigorifico
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B095KNRPH6{{</world>}}

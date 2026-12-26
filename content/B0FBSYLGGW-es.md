@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Contiene minerales naturales
-- Sabor perfectamente equilibrado
-- Embotellada en origen en Brakel, Bélgica
 - Conservar en lugar fresco y seco
 - Agua mineral natural
+- Contiene minerales naturales
+- Embotellada en origen en Brakel, Bélgica
+- Sabor perfectamente equilibrado
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FBSYLGGW{{</world>}}

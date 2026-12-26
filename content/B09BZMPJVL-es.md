@@ -1,25 +1,25 @@
 ---
 layout: post
-title: 'NESTLÉ DARK bombones chocolate negro estuche 143g'
-date: 2026-10-11 01:19:12
-image: 'https://m.media-amazon.com/images/I/41fD15IwuML._SL500_._SL400_.jpg'
+title: 'Nestlé Dark Bombones Chocolate Negro 143g | Nestlé Dark Bombones Chocolate Negro 143g'
+date: 2026-12-24 21:18:06
+image: 'https://m.media-amazon.com/images/I/31oMgyZ47oL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
 author: 'tole.es'
-slug: 'B09BZMPJVL-es NESTLÉ DARK bombones chocolate negro estuche 143g'
+slug: 'B09BZMPJVL-es Nestlé Dark Bombones Chocolate Negro 143g | Nestlé Dark...'
 sku: 'B09BZMPJVL-es'
 tags: [ 'bombones','chocolate','nestlé','🇪🇸', ]
 actualPrice: 7.99 EUR
 currency: EUR
 price: 7.99
 comparePrice: 7.99 EUR
-prodname: 'NESTLÉ DARK bombones chocolate negro estuche 143g'
+prodname: 'Nestlé Dark Bombones Chocolate Negro 143g | Nestlé Dark Bombones Chocolate Negro 143g'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B09BZMPJVL/?tag=tolees-21'
 descuento: '0.00'
-average: '7.19'
+average: '7.456666666666667'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

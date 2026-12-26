@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Crema para aplicar en la piel
-- para la piel sensible
 - Dermocosméticos de la Farmacia (PZN: 02398107)
 - cuidado médico de la piel de alta calidad
+- Crema para aplicar en la piel
 - Fabricante: Beiersdorf AG Eucerin, Deutschland
+- para la piel sensible
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B00CXRNG40{{</world>}}

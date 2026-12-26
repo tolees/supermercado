@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Modo de uso: aplicar sobre el cabello húmedo, masajear hasta obtener una espuma abundante, aclarar y continuar con el sérum y la mascarilla sin aclarado
 - Champú reparador molecular sin sulfatos: limpia, desenreda y fortalece todo tipo de cabello dañado con un alto nivel de cuidado
-- Espuma rica y lujosa: su textura se transforma durante el masaje para limpiar suavemente sin renunciar a la sensorialidad
 - Suavidad probada: aporta un 86% más de suavidad según test instrumental y deja el cabello con un acabado cuidado
+- Espuma rica y lujosa: su textura se transforma durante el masaje para limpiar suavemente sin renunciar a la sensorialidad
 - Tecnología patentada: formulado con Reparador de Enlaces y 5 aminoácidos para reparar la estructura macromolecular del cabello
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

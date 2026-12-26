@@ -29,11 +29,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Cuida, protege y nutre el cabello.
-- Excellence Creme Triple Cuidado asegura un 100% de cobertura de canas cuidando tu cabello en cada etapa de la coloracion.
 - El paquete puede variar
+- Color rico y radiante.
+- Excellence Creme Triple Cuidado asegura un 100% de cobertura de canas cuidando tu cabello en cada etapa de la coloracion.
 - 100% cobertura de canas.
 - En solo 3 pasos consigue un color rico y duradero.
-- Color rico y radiante.
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B07BYSGT9T{{</world>}}

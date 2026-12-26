@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Con aroma y sabor dulce
 - Notas de hierbabuena, mentol sobre fondo de camomila
-- Rlaborado con con hierbas naturales
 - Adecuado como regalo
+- Rlaborado con con hierbas naturales
 - Tiene un color amarillo intenso con reflejos verdosos
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

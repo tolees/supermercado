@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Envasado en Italia
+- Este envase contiene aproximadamente 6 porciones
+- Pasta sin gluten a base de harina de maiz y harina de arroz
 - Conservar en un lugar fresco y seco
 - Apto para dietas vegetarianas
-- Pasta sin gluten a base de harina de maiz y harina de arroz
-- Este envase contiene aproximadamente 6 porciones
-- Envasado en Italia
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CTH72J7V{{</world>}}

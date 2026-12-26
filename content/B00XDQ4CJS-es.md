@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Heinz Salsa Curry y Mango 225g'
-date: 2026-12-22 14:52:23
+date: 2026-12-25 10:50:59
 image: 'https://m.media-amazon.com/images/I/41Y9nFZHN2L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B00XDQ4CJS/?tag=tolees-21'
 descuento: '2.81'
-average: '2.1489999999999974'
+average: '2.1941666666666642'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

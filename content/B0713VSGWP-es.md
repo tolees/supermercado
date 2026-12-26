@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Stevia Gotas de chocolate blanco, galleta de mantequilla, pastel de manzana y canela, Sabor a galletas de chocolate y mantequilla de maní, tarta de queso
-- Edulcorante liquido
 - Edulcorante natural
+- Stevia Gotas de chocolate blanco, galleta de mantequilla, pastel de manzana y canela, Sabor a galletas de chocolate y mantequilla de maní, tarta de queso
 - sabor agradable
+- Edulcorante liquido
 - sustituto del azúcar con sabor
 
 [🛒 Aquí!!!]({{< param buyurl >}})

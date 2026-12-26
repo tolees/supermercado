@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Ingredientes 100% naturales, sin gluten, sin colorantes ni conservantes
 - Comida española fácil de preparar: al baño maria, en cazo o al microondas
+- Ingredientes 100% naturales, sin gluten, sin colorantes ni conservantes
 - Fabada Asturiana con 30% menos de grasa y sal
 - Disfruta de un plato típico de la cocina casera española, con la calidad de LITORAL
 - Selecto embutido elaborado en Asturias, embutido 100% local

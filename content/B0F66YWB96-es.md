@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Pantene Pro-V Suave y Liso Mascarilla Pelo Encrespado con Keratina 500ml | Para el Cabello Seco Brillo Hasta 72 Horas Resultados Visibles Tras una Aplicación Tecnología Active Nutri-Plex'
-date: 2026-12-23 03:51:34
+date: 2026-12-25 08:21:04
 image: 'https://m.media-amazon.com/images/I/418dwm8jFsL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0F66YWB96/?tag=tolees-21'
 descuento: '16.10'
-average: '5.5466666666666669'
+average: '5.45'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

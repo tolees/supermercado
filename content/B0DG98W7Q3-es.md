@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Con habas de cacao caribeño envejecidas en barricas de ron y habas de cacao ahumado de una apreciada región del Pacífico.
 - Fabricado en Italia según la norma "Buono Buonissimo" ingredientes naturales, menos azúcar, sin componentes artificiales
 - Sin gluten; sin colorantes ni conservantes; sin aceite de palma
+- Con habas de cacao caribeño envejecidas en barricas de ron y habas de cacao ahumado de una apreciada región del Pacífico.
 - Un perfil de sabor intenso y refinado, compuesto por una mezcla de habas de cacao extra fondant seleccionadas al 80 %.
 - Tableta en envase que conserva su frescura
 

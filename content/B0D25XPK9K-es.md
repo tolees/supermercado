@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Nākd. Fruta & Fibra Fresa y Frambuesa | Barritas Raw | 16 x 44g 704g | Vegano | Sin Gluten | Rico en Fibra | 100% Ingredientes Naturales | Sin Azúcar Añadido'
-date: 2026-12-24 08:35:12
+date: 2026-12-25 22:17:35
 image: 'https://m.media-amazon.com/images/I/5168rDc8GqL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0D25XPK9K/?tag=tolees-21'
 descuento: '25.61'
-average: '14.196666666666667'
+average: '14.027142857142858'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

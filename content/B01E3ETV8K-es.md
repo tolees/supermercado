@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Reactivador del ambientador
-- Tecnología Cryo-Caps
 - Desodorante roll-on antitranspirante
+- Tecnología Cryo-Caps
+- Reactivador del ambientador
 - Fragancia con un aroma de madera y menta
 
 [🛒 Aquí!!!]({{< param buyurl >}})

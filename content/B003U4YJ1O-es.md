@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Fórmula rica y aterciopelada que ayuda a nutrir tu piel
 - Fragancia exuberante y deliciosa
+- Fórmula rica y aterciopelada que ayuda a nutrir tu piel
 - Protege la piel de la sequedad excesiva
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

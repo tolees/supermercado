@@ -29,9 +29,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Muy armonioso en aroma
+- Adecuado como regalo
 - Es suave al paladar
 - Ideal con hielo
-- Adecuado como regalo
 - De color rojo vivo
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

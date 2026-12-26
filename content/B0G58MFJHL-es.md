@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Color durante todo el día
 - Velvet Contour Lip Liner de Bourjois delinea y define los labios con la precisión y claridad que se merecen; su fórmula fundente es fácil de aplicar e incluye los beneficios naturales
-- Formulado con ingredientes naturales, manteca de karité y el aceite de pepitas de uva
 - Encuentra el tono adecuado para combinar perfectamente con tu Velvet The Lipstick favorito para crear un acabado ideal de labios Bourjois
+- Color durante todo el día
+- Formulado con ingredientes naturales, manteca de karité y el aceite de pepitas de uva
 - La siguiente información se aplica a cada unidad del paquete
 - Su textura mate y cremosa se desliza fácilmente sin correrse
 

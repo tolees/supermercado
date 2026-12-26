@@ -31,8 +31,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 - Crema hidratante anti fatiga formulada para hombres
 - Utilízala diariamente sobre la piel limpia del rostro por la mañana y noche; aplicado tras el afeitado, alivia la sensación de ardor y las rojeces
 - Su textura gel-crema refrescante es de fácil aplicación y absorción rápida
-- Combate 5 acciones de la fatiga en un solo gesto; rasgos cansados, ojeras, rugosidad, pérdida de tonicidad y tez apagada
 - La siguiente información se aplica a cada unidad del paquete
+- Combate 5 acciones de la fatiga en un solo gesto; rasgos cansados, ojeras, rugosidad, pérdida de tonicidad y tez apagada
 - Enriquecida con extracto de guaraná y vitamina C para un darle un extra de energía a la piel
 
 [🛒 Aquí!!!]({{< param buyurl >}})

@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Gel de ducha con fórmula 3 en 1: para cuerpo, cabello y rostro
 - Aroma fresco y aromático para después del entreno
-- Fórmula mejorada, ahora más clean y vegana
 - Botella 100% reciclada
 - Dermatológicamente testado
+- Gel de ducha con fórmula 3 en 1: para cuerpo, cabello y rostro
+- Fórmula mejorada, ahora más clean y vegana
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0BN8FVY1Y{{</world>}}

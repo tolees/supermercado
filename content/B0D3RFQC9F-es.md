@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Envasado en Alemania
-- Apto para dietas vegetarianas
 - Este envase contiene aproximadamente 5 porciones
+- Apto para dietas vegetarianas
+- Envasado en Alemania
 - Patatas fritas crujientes con pimentón salado, ahumado y ligeramente picante
 - Conservar en un lugar fresco y seco
 

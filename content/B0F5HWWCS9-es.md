@@ -28,13 +28,13 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Con notas cítricas fuertes
 - Die folgenden Informationen gelten für jede Einheit pro Packung
-- Ideal para preparar cócteles
-- Bebida de aspecto claro
-- Aromas florales frescos
-- La siguiente información se aplica a cada unidad del paquete
 - Ideal con platos de ostras al estilo del sudoeste
+- Bebida de aspecto claro
+- Ideal para preparar cócteles
+- Con notas cítricas fuertes
+- La siguiente información se aplica a cada unidad del paquete
+- Aromas florales frescos
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0F5HWWCS9{{</world>}}

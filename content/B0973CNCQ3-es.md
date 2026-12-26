@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'HARIBO FAVORITOS RED & WHITE 1 Kg'
-date: 2026-12-23 20:29:18
+date: 2026-12-25 12:32:44
 image: 'https://m.media-amazon.com/images/I/51iDnpzOPHL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0973CNCQ3/?tag=tolees-21'
 descuento: '30.62'
-average: '7.2351063829787261'
+average: '7.245918367346941'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

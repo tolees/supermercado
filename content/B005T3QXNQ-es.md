@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Mix de sabores frutales
 - Bolas de distintos colores en una misma bolsa
 - Caramelos grageados
-- Mix de sabores frutales
 - Conservar en lugar fresco y seco
 
 [🛒 Aquí!!!]({{< param buyurl >}})

@@ -29,11 +29,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Incluido en el paquete: 1 cepillo de dientes eléctrico, 2 pilas AA
-- Mejora la salud de las encías
-- Las cerdas indicadoras se desvanecen como una señal para reemplazar el cabezal del cepillo de dientes para una mejor limpieza (aproximadamente cada 3 meses)
-- Compatible con toda la línea de cepillos de dientes eléctricos Oral-B, excepto los cepillos de dientes sónicos Oral-B
-- Cepillo de dientes a batería
 - Mango ergonómico de goma suave
+- Compatible con toda la línea de cepillos de dientes eléctricos Oral-B, excepto los cepillos de dientes sónicos Oral-B
+- Las cerdas indicadoras se desvanecen como una señal para reemplazar el cabezal del cepillo de dientes para una mejor limpieza (aproximadamente cada 3 meses)
+- Cepillo de dientes a batería
+- Mejora la salud de las encías
 - Elimina más placa que un cepillo de dientes manual
 
 [🛒 Comprar!!!]({{< param buyurl >}})

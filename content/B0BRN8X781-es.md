@@ -1,25 +1,25 @@
 ---
 layout: post
-title: 'Sanex Mineral Protect Desodorante Spray Piel Sensible Pack 6x200ml'
-date: 2026-09-22 20:17:44
-image: 'https://m.media-amazon.com/images/I/41JoFdX1C+L._SL500_._SL400_.jpg'
+title: 'Sanex Mineral Protect Desodorante Spray Piel Sensible Pack 6x200ml | Spray antitranspirante 48h con piedra de alumbre natural Sin alérgenos ni alcohol ni colorantes'
+date: 2026-12-25 01:30:27
+image: 'https://m.media-amazon.com/images/I/41AoOGaHMZL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
 author: 'tole.es'
 slug: 'B0BRN8X781-es Sanex Mineral Protect Desodorante Spray Piel Sensible Pack...'
 sku: 'B0BRN8X781-es'
 tags: [ 'desodorante','🇪🇸', ]
-actualPrice: 15.54 EUR
+actualPrice: 17.1 EUR
 currency: EUR
-price: 15.54
+price: 17.1
 comparePrice: 20.34 EUR
-prodname: 'Sanex Mineral Protect Desodorante Spray Piel Sensible Pack 6x200ml'
+prodname: 'Sanex Mineral Protect Desodorante Spray Piel Sensible Pack 6x200ml | Spray antitranspirante 48h con piedra de alumbre natural Sin alérgenos ni alcohol ni colorantes'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0BRN8X781/?tag=tolees-21'
-descuento: '23.60'
-average: '17.74625'
+descuento: '15.93'
+average: '17.616999999999997'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -1,25 +1,25 @@
 ---
 layout: post
-title: 'King C. Gillette Kit de Recortadora de Barba Inalámbrica para Hombre con Hojas Siempre Afiladas Y 3 Peines Intercambiables Máquinilla de Afeitar'
-date: 2026-05-16 19:52:55
-image: 'https://m.media-amazon.com/images/I/51BG2G4Ud7L._SL500_._SL400_.jpg'
+title: 'King C. Gillette Recortadora de Barba Hombre con 3 Accesorios | Cortapelos Inalámbrico con Láminas Siempre Afiladas Y 3 Peines Intercambiables Recargable 50 Min de Autonomía Lavable'
+date: 2026-12-25 22:44:40
+image: 'https://m.media-amazon.com/images/I/41Hwe+FMSiL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
 author: 'tole.es'
-slug: 'B08B959QTP-es King C. Gillette Kit de Recortadora de Barba Inalámbrica...'
+slug: 'B08B959QTP-es King C. Gillette Recortadora de Barba Hombre con 3...'
 sku: 'B08B959QTP-es'
 tags: [ 'gillette','🇪🇸', ]
-actualPrice: 28.77 EUR
+actualPrice: 26.59 EUR
 currency: EUR
-price: 28.77
+price: 26.59
 comparePrice: 39.99 EUR
-prodname: 'King C. Gillette Kit de Recortadora de Barba Inalámbrica para Hombre con Hojas Siempre Afiladas Y 3 Peines Intercambiables Máquinilla de Afeitar'
+prodname: 'King C. Gillette Recortadora de Barba Hombre con 3 Accesorios | Cortapelos Inalámbrico con Láminas Siempre Afiladas Y 3 Peines Intercambiables Recargable 50 Min de Autonomía Lavable'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B08B959QTP/?tag=tolees-21'
-descuento: '28.06'
-average: '25.31'
+descuento: '33.51'
+average: '25.331333333333333'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
@@ -28,11 +28,6 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Con láminas afiladas que duran toda la vida
-- Recortadora de barba King C. Gillette con 3 peines intercambiables para todo tipo de barbas
-- Fácil de limpiar bajo el agua
-- 50 minutos de autonomía con una carga completa
-- 3 peines para una versatilidad total: barba de 3 días, corta o larga
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B08B959QTP{{</world>}}

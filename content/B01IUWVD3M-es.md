@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Con recubrimiento ácido
 - Apto para vegetarianos
 - Geles dulces
-- Con recubrimiento ácido
 - Piezas largas en forma de espaguetis rojos sabor fresa
 
 [🛒 Aquí!!!]({{< param buyurl >}})

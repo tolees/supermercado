@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Procedente de comercio justo
-- Producción ecológica
 - Certificado sin gluten
+- Procedente de comercio justo
 - Fuente de proteína vegetal
+- Producción ecológica
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B01HZLQK9Q{{</world>}}

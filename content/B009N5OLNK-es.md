@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- tipo de cabello: todo tipo de cabello
-- género: unisex adulto
 - 300 ml
+- género: unisex adulto
+- tipo de cabello: todo tipo de cabello
 - marca: revlon
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

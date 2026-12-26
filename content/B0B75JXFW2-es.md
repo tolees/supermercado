@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- INGREDIENTES SUJETOS A CAMBIO: el empaque y los ingredientes pueden variar
-- Certificado por el programa Informed Sport y, por lo tanto, apto para su uso por parte de atletas y personal militar sometidos a controles antidopaje
 - Una barrita de triple capa de turrón proteico, recubierto de caramelo, bañado en chocolate con leche y pepitas de chocolate
-- Este delicioso bocado bajo en azúcar es perfecto para disfrutar en cualquier momento del día como un rico tentempié o un capricho para después de entrenar.
 - Bajo en azúcar, con solo 1,5 g por barrita
+- INGREDIENTES SUJETOS A CAMBIO: el empaque y los ingredientes pueden variar
+- Este delicioso bocado bajo en azúcar es perfecto para disfrutar en cualquier momento del día como un rico tentempié o un capricho para después de entrenar.
+- Certificado por el programa Informed Sport y, por lo tanto, apto para su uso por parte de atletas y personal militar sometidos a controles antidopaje
 - Repleto de proteínas, con más de 21 g por barrita
 
 [🛒 Visítala!!!]({{< param buyurl >}})

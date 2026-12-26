@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - El Ketchup numero 1 en el Mundo
-- Perfecto con una hamburguesa y papas fritas o como un glaseado para alitas de pollo
 - Alergenos: Apio
 - Absolutamente sin colorantes, aromas, conservantes o espesantes artificiales
+- Perfecto con una hamburguesa y papas fritas o como un glaseado para alitas de pollo
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B01E6YJQQ4{{</world>}}

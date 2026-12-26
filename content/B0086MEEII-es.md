@@ -30,9 +30,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Colores intensos y duraderos gracias a los pigmentos puros
 - Tonos versátiles que sientan bien a rubias, morenas, castañas
-- Pintalabios Color Riche con textura cremosa
 - Más de 20 tonos disponibles; Elige el tuyo
 - Su formula incluye rosa mosqueta, cera de abeja y aceites preciosos
+- Pintalabios Color Riche con textura cremosa
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0086MEEII{{</world>}}

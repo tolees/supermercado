@@ -30,8 +30,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - Alérgenos: Puede contener trazas de cacahuetes, otros frutos de cáscara, soja, leche y derivados.
 - Información de alérgenos: almonds; especialidad: Apto para celiacos; advertencia de seguridad: No se recomienda para menores de 3 años; instrucciones para su uso adecuado: Uso: consumo directo
-- Conservar en lugar limpio, fresco y seco. Mantener alejado de la acción de la luz solar.
 - País de Origen: España
+- Conservar en lugar limpio, fresco y seco. Mantener alejado de la acción de la luz solar.
 - Ingredientes: ALMENDRA comuna repelada
 
 [🛒 Visítala!!!]({{< param buyurl >}})

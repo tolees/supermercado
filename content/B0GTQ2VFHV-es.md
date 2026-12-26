@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Finish Quantum All in 1 Pastillas para lavavajillas - 80 cápsulas | Pastillas eficaces contra la grasa incrustada ofrecen disolución rápida. Detergente para lavavajillas Finish'
-date: 2026-12-24 09:08:27
+date: 2026-12-25 11:48:51
 image: 'https://m.media-amazon.com/images/I/51etirqt1gL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0GTQ2VFHV/?tag=tolees-21'
 descuento: '16.70'
-average: '14.71857142857143'
+average: '14.588666666666668'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

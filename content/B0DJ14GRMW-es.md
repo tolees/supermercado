@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'L Oréal Paris Men Expert HYDRA HYALURONIC gel de ducha 400 ml'
-date: 2026-12-23 18:16:59
+date: 2026-12-24 21:20:42
 image: 'https://m.media-amazon.com/images/I/41x9A74x4OL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

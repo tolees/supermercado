@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Enriquecidas con 6 vitaminas, hierro, calcio y cereales
 - Galletas con dibujos de los personajes favoritos de los niños
+- Enriquecidas con 6 vitaminas, hierro, calcio y cereales
 - Nutritivas y deliciosas, con fibra añadida
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Suavidad
-- 22 x 22 cm
-- 90 unidades
-- Servilletas blancas
 - Doble capa
+- Suavidad
+- Servilletas blancas
+- 90 unidades
+- 22 x 22 cm
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B08FY5KX8G{{</world>}}

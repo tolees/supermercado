@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Edición limitada exclusiva de Luis Calvo
-- Escabeche ligero con vinagre natural y especias
 - Ventresca de atún de textura suave y sabor delicado
+- Escabeche ligero con vinagre natural y especias
+- Edición limitada exclusiva de Luis Calvo
 - Ideal para ensaladas, tapas o degustaciones
 
 [🛒 Comprar!!!]({{< param buyurl >}})

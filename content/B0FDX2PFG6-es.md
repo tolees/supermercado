@@ -31,8 +31,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 - Texturas aterciopeladas, acabados radiantes y brillo holográfico para looks versátiles de día a noche
 - Set de maquillaje de 11 piezas con primer, sombras de ojos, máscara, iluminador, rubor, pestañas postizas & bálsamo labial
 - El set perfecto como regalo para quienes aman el brillo atemporal & el estilo moderno
-- Ideal para estilos frescos diurnos & looks glamurosos de noche — desde el esculturado hasta definir ojos y labios
 - Incluye The Hydrator Plump & Fresh Primer, 5 In A Box Eyeshadow Palette 010, Space Glam Holo Highlighter 010, Drunk’n Diamonds Lip Balm 050 & más
+- Ideal para estilos frescos diurnos & looks glamurosos de noche — desde el esculturado hasta definir ojos y labios
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FDX2PFG6{{</world>}}

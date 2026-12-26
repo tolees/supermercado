@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Alto en Fibra y Fuente de Proteína
+- Envase Resellable
 - Información sobre Reciclaje (ver Reverso del Envase)
+- Envasado en atmósfera protectora para mantener su frescura.
 - Perfecto para picar
 - Apto para dietas vegetarianas y veganas.
-- Envase Resellable
-- Alto en Fibra y Fuente de Proteína
-- Envasado en atmósfera protectora para mantener su frescura.
 - Cacahuetes, Almendras, Avellanas, Anacardos y Nueces Pecanas Tostados y Salados
 
 [🛒 Comprar!!!]({{< param buyurl >}})

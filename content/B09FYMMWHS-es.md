@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - TOTALMENTE AJUSTABLE CON AJUSTADORES DE CORREA
-- Nylon Cordura de 500 deniers
 - Cordura 100% nailon
+- Nylon Cordura de 500 deniers
 - Hebilla de apertura lateral
 
 [🛒 Comprar!!!]({{< param buyurl >}})

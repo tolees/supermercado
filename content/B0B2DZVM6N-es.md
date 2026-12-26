@@ -28,13 +28,13 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Combínalo con el acondicionador Dark Oil, la mascarilla Dark Oil y el aceite Dark Oil de Sebastian Professionals
 - Cabello con cuerpo y brillo sin apelmazar
-- Champú ligero
 - Todo tipo de cabello
-- Limpia suavemente el cabello
 - Pelo hasta 3 veces más suave
+- Champú ligero
+- Combínalo con el acondicionador Dark Oil, la mascarilla Dark Oil y el aceite Dark Oil de Sebastian Professionals
 - Contiene aceites de jojoba y argán
+- Limpia suavemente el cabello
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0B2DZVM6N{{</world>}}

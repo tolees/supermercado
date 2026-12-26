@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Contribuye a un pelo brillante y una piel cuidada
 - Caja caja contiene 12 Flowpacks de 4x85g
+- Contribuye a un pelo brillante y una piel cuidada
 - Contribuye al mantenimiento de la masa muscular
 - Apto para gatos de 1 a 12 años
 - Bocaditos en salsa para gatos adultos con Pavo

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Finish Ultimate Infinity Shine Pastillas para lavavajillas aroma Limón - 80 | Combaten las manchas resecas otorgan limpieza profunda y eficaz. Protegen tu cristalería Detergente para lavavajillas'
-date: 2026-12-22 11:47:37
+date: 2026-12-25 19:27:37
 image: 'https://m.media-amazon.com/images/I/51PCigplraL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B09HV4V2NM/?tag=tolees-21'
 descuento: '31.52'
-average: '16.818468468468375'
+average: '16.786106194690174'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

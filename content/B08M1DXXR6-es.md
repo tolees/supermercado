@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'HARIBO Tropifrutti 1 x 150 g'
-date: 2026-12-23 00:57:31
+date: 2026-12-25 11:16:40
 image: 'https://m.media-amazon.com/images/I/51bB+e5X-YL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B08M1DXXR6-es HARIBO Tropifrutti 1 x 150 g'
 sku: 'B08M1DXXR6-es'
 tags: [ 'haribo','🇪🇸', ]
-actualPrice: 1.31 EUR
+actualPrice: 1.2 EUR
 currency: EUR
-price: 1.31
+price: 1.2
 comparePrice: 1.99 EUR
 prodname: 'HARIBO Tropifrutti 1 x 150 g'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B08M1DXXR6/?tag=tolees-21'
-descuento: '34.17'
-average: '1.3064102564102527'
+descuento: '39.70'
+average: '1.3012195121951184'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

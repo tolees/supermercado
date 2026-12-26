@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Ultima Pienso para Perros Pequeños Senior con Pollo - 2 5kg'
-date: 2026-12-02 09:35:58
+date: 2026-12-24 20:49:17
 image: 'https://m.media-amazon.com/images/I/41m9717tQ-L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0DZD4TBF3/?tag=tolees-21'
 descuento: '28.29'
-average: '13.96857142857143'
+average: '13.566250000000002'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

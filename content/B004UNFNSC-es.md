@@ -30,9 +30,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - Yeso para pegar en la piel
 - en el caso de las ampollas
-- El dispositivo médico de la farmacia (PZN: 07610693)
 - Fabricante: HRA Pharma Deutschland GmbH, Deutschland
 - producto de atención médica de alta calidad
+- El dispositivo médico de la farmacia (PZN: 07610693)
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B004UNFNSC{{</world>}}

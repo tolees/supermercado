@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Antitranspirante en aerosol Rexona Men
-- Tiene un aroma bien equilibrado de los cítricos y la energía de salvia y la albahaca
 - Protege de la sudoración y el olor
+- Tiene un aroma bien equilibrado de los cítricos y la energía de salvia y la albahaca
 - Protección para 48 horas
 
 [🛒 Comprar!!!]({{< param buyurl >}})

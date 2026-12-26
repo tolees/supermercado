@@ -31,8 +31,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 - El color es brillante y dura hasta 16 horas
 - El juego incluye: 2 tintas de vinilo Maybelline New York SuperStay
 - Color de labios de larga duración con efecto vinilo
-- La fórmula innovadora no es una transferencia y no deja manchas
 - La aplicación del producto es fácil gracias al aplicador de precisión y el resultado funciona
+- La fórmula innovadora no es una transferencia y no deja manchas
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0BW9P4X9W{{</world>}}

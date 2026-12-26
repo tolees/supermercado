@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- No contiene sal ni azúcar añadido
 - Tiene un sabor casero
-- Producto sin conservantes ni gluten
 - La siguiente información se aplica a cada unidad del paquete
 - Elaborado con tomates cuidadosamente seleccionados y cosechados
+- No contiene sal ni azúcar añadido
+- Producto sin conservantes ni gluten
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DP4X7ZVP{{</world>}}

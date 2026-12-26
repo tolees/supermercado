@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Nestlé Caja Roja bombones de chocolate con leche lata 250g | bombones de chocolate con leche en lata ideal para compartir o regalar'
-date: 2026-12-18 23:09:51
+date: 2026-12-25 07:52:46
 image: 'https://m.media-amazon.com/images/I/41Z19MbqigL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B00XAOBAIY-es Nestlé Caja Roja bombones de chocolate con leche lata 250g...'
 sku: 'B00XAOBAIY-es'
 tags: [ 'bombones','chocolate','nestlé','🇪🇸', ]
-actualPrice: 6.63 EUR
+actualPrice: 12.95 EUR
 currency: EUR
-price: 6.63
+price: 12.95
 comparePrice: 13.95 EUR
 prodname: 'Nestlé Caja Roja bombones de chocolate con leche lata 250g | bombones de chocolate con leche en lata ideal para compartir o regalar'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B00XAOBAIY/?tag=tolees-21'
-descuento: '52.47'
-average: '9.065479999999992'
+descuento: '7.17'
+average: '9.0963095238095146'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Acordes de cuero
 - fruta Maninka
+- Acordes de cuero
 - Jengibre
 - Deseable, masculina, memorable
 

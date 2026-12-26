@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Espesa y alarga.
-- Deja las pestañas fuertes.
-- Ayuda al crecimiento de las pestañas.
 - Previene la rotura y la caída del cabello.
+- Ayuda al crecimiento de las pestañas.
+- Deja las pestañas fuertes.
+- Espesa y alarga.
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B00QVFZ5WG{{</world>}}

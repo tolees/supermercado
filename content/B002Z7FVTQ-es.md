@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Presentado en una sencilla botella de spray
-- Notas exóticas de sandía y kiwi
 - Parte de la gama Anthology
 - Fragancia para mujer de Dolce & Gabbana
+- Presentado en una sencilla botella de spray
 - El embalaje puede variar
+- Notas exóticas de sandía y kiwi
 - Un aroma vibrante y enérgico
 
 [🛒 Visítala!!!]({{< param buyurl >}})

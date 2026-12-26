@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Número de items: 1
-- Dulces de regaliz
 - Unidades: 1000.0
+- Unidad de medida: gramo
 - Irresistible sabor a regaliz
 - Deliciosas piezas en forma de rombos
-- Unidad de medida: gramo
+- Dulces de regaliz
+- Número de items: 1
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B00XAPDOVE{{</world>}}

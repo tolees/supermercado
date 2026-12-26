@@ -29,10 +29,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - La siguiente información se aplica a cada unidad del paquete
-- Color seductor e irrestible hasta 24 horas
-- Aplicador en forma de curva para adaptarse a la forma del labio
-- 2 Pasos: una bálsamo con color inalterable y top-coat para dar brillo a los labios
 - Labial permante de larga duración en dos pasos
+- 2 Pasos: una bálsamo con color inalterable y top-coat para dar brillo a los labios
+- Aplicador en forma de curva para adaptarse a la forma del labio
+- Color seductor e irrestible hasta 24 horas
 - Usa el bálsamo top-coat durante el día para mantener los labios hidratados y brillantes
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

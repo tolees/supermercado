@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Con vitaminas del grupo B, calcio, hierro y ácido fólico
 - Fuente de fibra
+- Con vitaminas del grupo B, calcio, hierro y ácido fólico
 - Sin aceite de palma, ni colorantes, ni aromas artificiales
 - Un delicioso cereal elaborado con cereales integrales con vitaminas y minerales
 - Rico sabor a chocolate que les encanta a los niños

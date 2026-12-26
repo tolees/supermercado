@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Gallina Blanca Caldo Gourmet de Pollo con Jamón Ibérico 1L | 100% Natural sin conservantes bajo en grasa y sin gluten'
-date: 2026-12-24 11:29:29
+date: 2026-12-25 18:07:12
 image: 'https://m.media-amazon.com/images/I/41lnra6c6-L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CK8GRQTP/?tag=tolees-21'
 descuento: '34.78'
-average: '1.6974285714285844'
+average: '1.7044444444444571'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

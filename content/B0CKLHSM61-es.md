@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- ☕ Café soluble con leche y azúcar
 - ⏱️ Fácil y rápido de preparar
 - ✨ Ideal para el desayuno o una pausa durante el día
 - 🥛 Se disuelve en agua o leche
 - 📦 Conservar en lugar fresco y seco
-- ☕ Café soluble con leche y azúcar
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CKLHSM61{{</world>}}

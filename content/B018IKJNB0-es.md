@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Color amarillo pálido
 - En boca es suave, goloso, fresco
-- Sin alcohol
-- Ideal como aperitivo
 - Delicado aroma frutal
+- Sin alcohol
+- Color amarillo pálido
+- Ideal como aperitivo
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B018IKJNB0{{</world>}}

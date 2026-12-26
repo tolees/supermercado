@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Conservar en lugar fresco y seco
-- Una vez abierto, conservar refrigerado
-- Ideal para el momento aperitivo o acompañar con el vermut
 - Tipo manzanilla sin hueso
+- Ideal para el momento aperitivo o acompañar con el vermut
+- Una vez abierto, conservar refrigerado
 - Aceitunas verdes rellenas con anchoa
 
 [🛒 Aquí!!!]({{< param buyurl >}})

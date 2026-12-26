@@ -28,12 +28,12 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Le informazioni seguenti si applicano a ciascuna unità della confezione
-- CERTIFICACIÓN DE SOSTENIBILIDAD: Cacao con certificación UTZ, que apoya el cultivo sostenible y el respeto por el medio ambiente.
-- La siguiente información se aplica a cada unidad del paquete
-- CANTIDAD Y PORCIONES: El envase de 3kg ofrece 214 raciones, lo que lo convierte en una opción ideal para disfrutar durante un largo periodo de tiempo. Cada porción está diseñada para ofrecer un equilibrio perfecto entre sabor y nutrición, sin comprometer la calidad.
-- DISFRUTA EN CUALQUIER MOMENTO: Sin aditivos. Ideal para el desayuno, la merienda, la cena o como snack.
 - PROCESO TRADICIONAL DEL CACAO: Cacao natural recolectado a mano, secado al sol, tostado, prensado y mezclado de manera tradicional.
+- CERTIFICACIÓN DE SOSTENIBILIDAD: Cacao con certificación UTZ, que apoya el cultivo sostenible y el respeto por el medio ambiente.
+- CANTIDAD Y PORCIONES: El envase de 3kg ofrece 214 raciones, lo que lo convierte en una opción ideal para disfrutar durante un largo periodo de tiempo. Cada porción está diseñada para ofrecer un equilibrio perfecto entre sabor y nutrición, sin comprometer la calidad.
+- Le informazioni seguenti si applicano a ciascuna unità della confezione
+- DISFRUTA EN CUALQUIER MOMENTO: Sin aditivos. Ideal para el desayuno, la merienda, la cena o como snack.
+- La siguiente información se aplica a cada unidad del paquete
 - PLACER Y NUTRICIÓN: Disfruta de un equilibrio perfecto entre sabor y beneficios nutricionales con el cacao natural que se mantiene fiel a sus raíces y a tus necesidades.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

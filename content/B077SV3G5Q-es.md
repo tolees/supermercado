@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Fideos orientales Yakisoba
-- Producto deshidratado con salsa líquida
-- Conservar en lugar fresco, seco y protegido de la luz
 - Lista en 3 minutos
+- Conservar en lugar fresco, seco y protegido de la luz
+- Producto deshidratado con salsa líquida
+- Fideos orientales Yakisoba
 - Con aroma de pollo
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- La siguiente información se aplica a cada unidad del paquete
+- Delineador de ojos con punta de fieltro.
 - Delineado intenso y duradero.
 - Liner de punta de flitro preciso y modulable.
-- La siguiente información se aplica a cada unidad del paquete
 - Fácil de desmaquillar.
-- Delineador de ojos con punta de fieltro.
 - Punta flexible que facilita la aplicación.
 
 [🛒 Aquí!!!]({{< param buyurl >}})

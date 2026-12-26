@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Sin azúcares añadidos, contiene azúcares naturalmente presentes
+- Fuente natural de calcio
 - Lácteo infantil adaptado desde los 6 meses
 - No necesita frío
-- Fuente natural de calcio
+- Sin azúcares añadidos, contiene azúcares naturalmente presentes
 - Sin colorantes ni conservantes, según la legislación vigente
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'BACI - Bombones Chocolate Negro Relleno Avellana Sin Gluten 14 uds'
-date: 2026-11-16 08:25:33
+date: 2026-12-25 09:45:55
 image: 'https://m.media-amazon.com/images/I/41mkB26GETL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

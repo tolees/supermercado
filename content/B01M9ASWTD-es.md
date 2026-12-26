@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Knorr Crema de Verduras Mediterraneas 500ml'
-date: 2026-04-09 15:45:34
+date: 2026-12-25 22:42:05
 image: 'https://m.media-amazon.com/images/I/41lxDHIJ2rL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B01M9ASWTD-es Knorr Crema de Verduras Mediterraneas 500ml'
 sku: 'B01M9ASWTD-es'
 tags: [ 'knorr','🇪🇸', ]
-actualPrice: 2.14 EUR
+actualPrice: 2.51 EUR
 currency: EUR
-price: 2.14
-comparePrice: 2.29 EUR
+price: 2.51
+comparePrice: 2.51 EUR
 prodname: 'Knorr Crema de Verduras Mediterraneas 500ml'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B01M9ASWTD/?tag=tolees-21'
-descuento: '6.55'
-average: '2.07285714285715'
+descuento: '0.00'
+average: '2.1700000000000053'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
@@ -28,11 +28,6 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Crema 100% natural
-- Deliciosa crema de verduras elaborada sin conservantes, sin colorantes, sin glutamato y apta para vegetarianos
-- Crema elaborada con verduras frescas procedentes de la agricultura sostenible
-- Con un plato de esta crema tendrás 1 de las 5 raciones diarias de fruta y verdura recomendadas*
-- Crema Knorr de Verduras Mediterraneas 500ml
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B01M9ASWTD{{</world>}}

@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Disfrútala sola, o como guarnición
+- Se debe conservar en un lugar fresco y seco
 - Óptima para aquellas personas con un ritmo de vida dinámico
 - Adecuado para toda la familia
-- Disfrútala sola, o como guarnición
 - Ensalada mediterránea de atún
-- Se debe conservar en un lugar fresco y seco
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B00MTF71DS{{</world>}}

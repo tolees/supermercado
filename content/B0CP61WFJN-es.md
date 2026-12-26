@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Referencia: S4261240
-- Color: multicolor
-- ¡Si lo que quieres es calidad al mejor precio no sigas buscando!
 - Regenerador Capilar de la marca Diamond Girl
+- Referencia: S4261240
+- ¡Si lo que quieres es calidad al mejor precio no sigas buscando!
+- Color: multicolor
 - Medidas: 9,52 x 7,64 x 11,1 centímetros
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

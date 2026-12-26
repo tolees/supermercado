@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Gillette Sensor 3+ Sensitive Maquinilla de Afeitar Hombre con 9 Recambios | 1 Mango Ergonómico + 9 Cuchillas de Afeitar Cabezal Pivotante Cuchilas con 3 Hojas Y Banda Lubricante para Piel Sensible'
-date: 2026-12-23 14:35:55
+date: 2026-12-25 18:07:54
 image: 'https://m.media-amazon.com/images/I/41a9wpbD19L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Facilita el peinado y el uso de la plancha
 - Brillo y control del encrespado
 - Efecto desenredante
+- Facilita el peinado y el uso de la plancha
 - Repara el cabello seco y dañado
 
 [🛒 Visítala!!!]({{< param buyurl >}})

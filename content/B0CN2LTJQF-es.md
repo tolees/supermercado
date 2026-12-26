@@ -29,11 +29,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - La siguiente información se aplica a cada unidad del paquete
+- Se debe conservar en un lugar fresco y seco
 - Ensalada rusa con atún
 - Disfrútala sola, o como guarnición
-- Adecuado para toda la familia
 - óptima para aquellas personas con un ritmo de vida dinámico
-- Se debe conservar en un lugar fresco y seco
+- Adecuado para toda la familia
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CN2LTJQF{{</world>}}

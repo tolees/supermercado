@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'PSI - Dominio de Pingus - Envío 24 H -Ribera del Duero - Vino Tinto - Seleccionado y enviado por Cosecha Privada 1 x Botella 75 cl PSI Funda'
-date: 2026-12-21 19:09:19
+date: 2026-12-25 06:37:33
 image: 'https://m.media-amazon.com/images/I/311zTH5zOWL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Para ducharse y lavarse
-- Protege la flora cutánea natural con un pH neutro para la piel
 - Limpia delicadamente sin jabón
+- Protege la flora cutánea natural con un pH neutro para la piel
 - Cuida la piel durante el lavado
+- Para ducharse y lavarse
 - Producto fabricado en Alemania por EUBOS, una empresa familiar fundada en 1930
 
 [🛒 Comprar!!!]({{< param buyurl >}})

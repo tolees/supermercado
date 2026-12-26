@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Finish Ultimate Plus Infinity Shine Pastillas lavavajillas - 73 cápsulas | Nuestra mejor cápsula contra manchas difíciles - Pastilla eficaz contra restos requemados - Elimina desincrusta y desengrasa'
-date: 2026-12-24 15:49:21
+date: 2026-12-25 21:20:41
 image: 'https://m.media-amazon.com/images/I/51WqXeBGlGL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0BVR7BD59/?tag=tolees-21'
 descuento: '31.52'
-average: '16.068181818181937'
+average: '16.052089552238922'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

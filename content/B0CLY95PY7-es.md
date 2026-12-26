@@ -28,16 +28,16 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Cera para cadena.
-- Limpiador de frenos de disco.
-- Kit de limpieza de bicicletas y mantenimiento completo..
-- Limpiador de bicicleta en seco.
-- Limpiador de bicicleta.
 - Líquido antipinchazos.
-- Lubricante para cadena húmedo.
-- Abrillantador.
+- Limpiador de bicicleta en seco.
+- Cera para cadena.
+- Kit de limpieza de bicicletas y mantenimiento completo..
+- Limpiador de frenos de disco.
 - Bayeta, cepillo y cesta porta productos.
+- Limpiador de bicicleta.
+- Abrillantador.
 - Desengrasante.
+- Lubricante para cadena húmedo.
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CLY95PY7{{</world>}}

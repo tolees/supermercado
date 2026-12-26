@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Sin aceite, sin fragancia
 - No obstruye los poros
-- Sensación ligera
 - A prueba de roces, a prueba del día a día
+- Sensación ligera
 - Base de maquillaje líquida
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

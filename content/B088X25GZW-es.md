@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Fórmula de hierbas de vermut rojo
 - En paladar es cremosa y fresca
 - Aromas de canela y clavo
 - Expresivo en nariz
+- Fórmula de hierbas de vermut rojo
 - De color rojo
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

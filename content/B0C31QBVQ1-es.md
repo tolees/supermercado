@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- ANACAPS REACTIV complemento alimenticio 30 cápsulas
 - 0
 - Parafarmacia
-- ANACAPS REACTIV complemento alimenticio 30 cápsulas
 - Alimentación
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

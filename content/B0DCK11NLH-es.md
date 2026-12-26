@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Acondicionador que hidrata tu cabello proporcionándole un extra de fuerza​​
-- Acondicionador con calidad profesional​
 - Cabello hidratado, suave y 10 veces más fuerte*​
+- Acondicionador que hidrata tu cabello proporcionándole un extra de fuerza​​
 - Acondicionador que nutre y fortalece con extracto natural de aceite de coco y aloe vera​
+- Acondicionador con calidad profesional​
 - Sin siliconas, ni colorantes​
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

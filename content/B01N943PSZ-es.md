@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Sólo añadir leche y agitar
-- Fácil preparación
 - 215g
+- Fácil preparación
 - Bases perfectas
 
 [🛒 Aquí!!!]({{< param buyurl >}})

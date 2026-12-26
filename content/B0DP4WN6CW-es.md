@@ -32,8 +32,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 - PROTECCIÓN FP15 – Este cacao reparador cuida y protege eficazmente los labios contra factores externos como el sol, el viento, el frío y la sequedad
 - La siguiente información se aplica a cada unidad del paquete
 - GRAN SUAVIDAD – Este bálsamo reparador hidratante realza los labios y los nutre, dejándolos bonitos y suaves y es fácil de aplicar gracias a su fórmula ligera
-- 24 HORAS DE HIDRATACIÓN – Este cacao labial se funde intensamente en tus labios y les proporciona una suavidad e hidratación intensiva y duradera hasta 24 horas
 - DELICIOSO AROMA – La fórmula con manteca de karité y vitaminas C y E de estos bálsamos labiales deleitará tus sentidos con su irresistible aroma
+- 24 HORAS DE HIDRATACIÓN – Este cacao labial se funde intensamente en tus labios y les proporciona una suavidad e hidratación intensiva y duradera hasta 24 horas
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DP4WN6CW{{</world>}}

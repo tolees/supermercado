@@ -30,8 +30,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - Bajo en grasa
 - Conservar a temperatura ambiente, en un lugar fresco y seco
-- Sin conservantes
 - Puede contener trazas de leche, huevo
+- Sin conservantes
 - Agitar antes de abrir
 
 [🛒 Visítala!!!]({{< param buyurl >}})

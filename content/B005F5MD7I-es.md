@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'L Oréal Paris - Age Perfect - Soin Jour Ré-Hydratant - Anti-Relâchement & Anti-Tâches - Peaux Matures - 50 mL'
-date: 2026-12-12 08:24:41
+date: 2026-12-25 14:02:20
 image: 'https://m.media-amazon.com/images/I/41eaCkoayLL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -12,13 +12,13 @@ tags: [ 'oréal','🇪🇸', ]
 actualPrice: 8.92 EUR
 currency: EUR
 price: 8.92
-comparePrice: 13.81 EUR
+comparePrice: 8.92 EUR
 prodname: 'L Oréal Paris - Age Perfect - Soin Jour Ré-Hydratant - Anti-Relâchement & Anti-Tâches - Peaux Matures - 50 mL'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B005F5MD7I/?tag=tolees-21'
-descuento: '35.41'
+descuento: '0.00'
 average: '8.92'
 ---
 

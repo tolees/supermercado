@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Lefant M3 MAX Robot Aspirador Lavador 20000 Pa Estación Multifuncional Doble Fregona Rotativa 200 RPM y elevable 9 mm Navegación dToF Evasión de obstáculos PSD 210min'
-date: 2026-12-22 19:20:20
+date: 2026-12-25 16:13:32
 image: 'https://m.media-amazon.com/images/I/41FGeLrTbWL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0GQH7W41C/?tag=tolees-21'
 descuento: '30.30'
-average: '332.81857142857132'
+average: '319.96499999999992'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -30,8 +30,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - Una vez abierto se debe mantener refrigerado
 - Conservar en un lugar fresco, seco y protegido del sol
-- En boca es refrescante, dulce y equilibrado
 - Presenta un color rojo brillante
+- En boca es refrescante, dulce y equilibrado
 - Tomar bien frío con hielo
 
 [🛒 Visítala!!!]({{< param buyurl >}})

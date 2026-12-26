@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Apta para vegetarianos
 - Suave
-- Tomate, cebolla y pimientos
+- Apta para vegetarianos
 - También óptimo para tus fajitas y burritos
+- Tomate, cebolla y pimientos
 - Abre un paquete de nachos, destapa la salsa y moja
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Marca del producto: Tomatin
 - Para compartir en cualquier ocasión
+- Marca del producto: Tomatin
 - Cantidad: 700 ml
 - Contenido de alcohol: 43%
 

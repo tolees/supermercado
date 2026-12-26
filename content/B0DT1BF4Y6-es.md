@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- No congelar; conservar en lugar limpio, fresco seco
 - Proteger de la luz solar y olores agresivos
-- Kas con sabor naranja
 - Contiene zumo de naranja
+- No congelar; conservar en lugar limpio, fresco seco
+- Kas con sabor naranja
 - Formato de botella individual de 2 litros
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

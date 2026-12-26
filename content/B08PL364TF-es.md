@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Crema universal, ideal para la vida cotidiana en cualquier situación en la que la piel lo necesite
 - Cuidado intensivo y protección para todo tipo de pieles
+- Crema universal, ideal para la vida cotidiana en cualquier situación en la que la piel lo necesite
 - Crema hidratante para toda la familia
-- Crema corporal y facial sin conservantes
 - Compatibilidad con la piel dermatológicamente probada
+- Crema corporal y facial sin conservantes
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B08PL364TF{{</world>}}

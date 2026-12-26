@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - Patatas fritas
 - Sabor Jamon
-- Bolsa de 160gr
 - La siguiente información se aplica a cada unidad del paquete
+- Bolsa de 160gr
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0FGJYNLL4{{</world>}}

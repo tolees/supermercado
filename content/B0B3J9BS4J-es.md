@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Naturalmente SIN LACTOSA
-- No apto para personas alérgicas a la soja y derivados
-- Deliciosa bebida 100% vegetal de soja SIN AZÚCAR AÑADIDO
 - Se presenta en pack de 6 briks individuales de 1 litro, con tapón de rosca
+- Deliciosa bebida 100% vegetal de soja SIN AZÚCAR AÑADIDO
+- No apto para personas alérgicas a la soja y derivados
+- Naturalmente SIN LACTOSA
 - Contiene azúcares NATURALMENTE presentes
 
 [🛒 Comprar!!!]({{< param buyurl >}})

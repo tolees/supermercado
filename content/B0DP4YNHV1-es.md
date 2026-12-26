@@ -28,12 +28,12 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Fácil y rápido de preparar
-- La siguiente información se aplica a cada unidad del paquete
-- Ideal para el desayuno o una pausa durante el día
 - Se disuelve en agua o leche
-- Viene en un recipiente de vidrio
 - Conservar en lugar fresco y seco
+- Ideal para el desayuno o una pausa durante el día
+- La siguiente información se aplica a cada unidad del paquete
+- Fácil y rápido de preparar
+- Viene en un recipiente de vidrio
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DP4YNHV1{{</world>}}

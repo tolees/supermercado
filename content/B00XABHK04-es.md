@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Se disuelve en agua o leche
+- Una vez abierto conservar en un recipiente hermético
 - Fácil y rápido de preparar
 - Envasado en atmósfera protectora
 - Café soluble natural
-- Una vez abierto conservar en un recipiente hermético
+- Se disuelve en agua o leche
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B00XABHK04{{</world>}}

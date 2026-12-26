@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- 140 servilletas
-- En rosa o verde
-- Buen tacto
+- Servilletas de 1 capa
 - 32 cm x 30 cm
 - Mitad color, mitad blanco decorado
-- Servilletas de 1 capa
+- Buen tacto
+- En rosa o verde
+- 140 servilletas
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B01LCV2QPM{{</world>}}

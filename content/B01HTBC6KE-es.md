@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Una vez abierto se debe mantener refrigerado
 - Producto de España
 - Leche con vitamina D, K y B12
-- Fuente de fósforo
 - Ideal para cualquier edad
+- Una vez abierto se debe mantener refrigerado
+- Fuente de fósforo
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B01HTBC6KE{{</world>}}

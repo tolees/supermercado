@@ -28,12 +28,12 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- La siguiente información se aplica a cada unidad del paquete
 - Ideal como snack
-- Auténticas patatas fritas
-- Sabor a jamón en cada bocado
-- Bueno para casa o fuera
 - Conservar en un lugar fresco y seco
+- Sabor a jamón en cada bocado
+- Auténticas patatas fritas
+- La siguiente información se aplica a cada unidad del paquete
+- Bueno para casa o fuera
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FXNDZ6CQ{{</world>}}

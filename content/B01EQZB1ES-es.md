@@ -29,9 +29,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Sin gluten & sin azúcar
+- Extractos de mejillones para fortalecer cartílagos, articulaciones y huesos
 - Comida seca para perros adultos de razas pequeños
 - Suave para el estómago y bien digerible
-- Extractos de mejillones para fortalecer cartílagos, articulaciones y huesos
 - Complejo inmunitario de mananos y glucanos para estabilizar la flora intestinal y las defensas inmunitarias (fortalecimiento del sistema inmunológico)
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
