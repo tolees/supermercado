@@ -1,0 +1,33 @@
+---
+layout: post
+title: 'H&S Menthol Fresh Champú Anticaspa Anti-picor Efecto Refrescante 2x1L | Actúa desde el Primer Lavado Hasta 100% de Protección contra la Caspa Clínicamente Probado'
+date: 2026-12-24 18:50:53
+image: 'https://m.media-amazon.com/images/I/41BVxe60wwL._SL500_._SL400_.jpg'
+comments: true
+category: ofertas
+author: 'tole.es'
+slug: 'B0CRHK7TVB-es H&S Menthol Fresh Champú Anticaspa Anti-picor Efecto...'
+sku: 'B0CRHK7TVB-es'
+tags: [ 'champú','h&s','🇪🇸', ]
+actualPrice: 16.5 EUR
+currency: EUR
+price: 16.5
+comparePrice: 24.98 EUR
+prodname: 'H&S Menthol Fresh Champú Anticaspa Anti-picor Efecto Refrescante 2x1L | Actúa desde el Primer Lavado Hasta 100% de Protección contra la Caspa Clínicamente Probado'
+country: 'es'
+flag: '🇪🇸'
+brand: ''
+buyurl: 'https://www.amazon.es/dp/B0CRHK7TVB/?tag=tolees-21'
+descuento: '33.95'
+average: '17.562894736842036'
+---
+
+Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
+
+[![{{< param prodname >}}]({{< param image >}})]({{< param buyurl >}})
+
+🔎:
+
+
+[🛒 Visítala!!!]({{< param buyurl >}})
+{{<world>}}B0CRHK7TVB{{</world>}}
