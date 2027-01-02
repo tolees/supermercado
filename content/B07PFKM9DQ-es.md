@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Modelo preciso
-- Para lápices formato estándar y formato jumbo
-- Almacenamiento integrado
 - Práctico
+- Almacenamiento integrado
+- Para lápices formato estándar y formato jumbo
 - Sacapuntas doble
 
 [🛒 Comprar!!!]({{< param buyurl >}})

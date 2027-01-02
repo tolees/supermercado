@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Gel lubricante con aroma a Chocolate: la tentación en la que hay que caer; el complemento idóneo para cualquier relación
-- No es graso, no mancha y es fácil de eliminar con agua
+- Botella de 75 ml para un más uso
 - Compatible con el uso del preservativo y con juguetes de silicona
 - El contacto oral con el lubricante no supone un riesgo
+- No es graso, no mancha y es fácil de eliminar con agua
+- Gel lubricante con aroma a Chocolate: la tentación en la que hay que caer; el complemento idóneo para cualquier relación
 - El gel lubricante control es hidratante y no tiene ni azúcar ni gluten
-- Botella de 75 ml para un más uso
 - Gel lubricante Control Chocolate íntimo de base acuosa para la sequedad vaginal y genital
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Mantener en un lugar fresco y seco
 - Envasado en España
 - Ingredientes: Té verde descafeinado.
-- Procedente de la agricultura ecológica
 - La siguiente información se aplica a cada unidad del paquete
+- Procedente de la agricultura ecológica
+- Mantener en un lugar fresco y seco
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DKTLLWHH{{</world>}}

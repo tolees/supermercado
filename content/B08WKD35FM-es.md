@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Milka Choco Trio Bizcocho de Cacao con Chocolate con Leche 150g | Bizcocho Milka de cacao con chocolate con leche para disfrutar en cualquier momento del día'
-date: 2026-12-09 08:57:21
+date: 2027-01-01 07:16:46
 image: 'https://m.media-amazon.com/images/I/41FFTcLRlaL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B08WKD35FM-es Milka Choco Trio Bizcocho de Cacao con Chocolate con Leche...'
 sku: 'B08WKD35FM-es'
 tags: [ 'bizcocho','chocolate','milka','🇪🇸', ]
-actualPrice: 3.15 EUR
+actualPrice: 2.72 EUR
 currency: EUR
-price: 3.15
-comparePrice: 3.15 EUR
+price: 2.72
+comparePrice: 2.99 EUR
 prodname: 'Milka Choco Trio Bizcocho de Cacao con Chocolate con Leche 150g | Bizcocho Milka de cacao con chocolate con leche para disfrutar en cualquier momento del día'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B08WKD35FM/?tag=tolees-21'
-descuento: '0.00'
-average: '2.4305660377358502'
+descuento: '9.03'
+average: '2.4410909090909101'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

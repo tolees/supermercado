@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Forma de los personajes del mar
 - Desayuno ideal para los niños
+- Forma de los personajes del mar
 - Con vitaminas y calcio
 
 [🛒 Aquí!!!]({{< param buyurl >}})

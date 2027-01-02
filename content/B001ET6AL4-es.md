@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Para uso diario
-- La fórmula con colágeno proporciona hidratación
 - Ofrece labios suaves y con un aspecto carnoso
 - Enriquecido con manteca de karité y aceite de jojoba
+- La fórmula con colágeno proporciona hidratación
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B001ET6AL4{{</world>}}

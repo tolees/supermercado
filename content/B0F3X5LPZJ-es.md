@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Cantidad: 1 L
-- Sabor dulce
 - Batido de la marca Puleva
+- Sabor dulce
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0F3X5LPZJ{{</world>}}

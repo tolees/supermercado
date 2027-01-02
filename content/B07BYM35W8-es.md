@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Volumen del producto: 400 ml
 - Marca: Garnier Fructis
+- Volumen del producto: 400 ml
 - El producto es para el cuidado del pelo y del cuero cabelludo
 
 [🛒 Aquí!!!]({{< param buyurl >}})

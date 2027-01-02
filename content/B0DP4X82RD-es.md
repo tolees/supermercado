@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Conservar en lugar fresco y seco
 - Su intenso frescor y sabor te ayudará a refrescarte en cualquier momento del día.
 - La siguiente información se aplica a cada unidad del paquete
-- Caja de 20 sticks de caramelos con práctico formato bolsillo para tomártelos donde y cuando quieras
+- Conservar en lugar fresco y seco
 - Caramelos duros Halls con sabor a eucalipto; Con edulcorantes, sin azúcar
 - Un consumo excesivo puede producir efectos laxantes; Contiene una fuente de fenilalanina
+- Caja de 20 sticks de caramelos con práctico formato bolsillo para tomártelos donde y cuando quieras
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0DP4X82RD{{</world>}}

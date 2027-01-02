@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Maizena Shaker Tortitas 215g'
-date: 2026-12-25 22:42:10
+date: 2027-01-01 11:33:19
 image: 'https://m.media-amazon.com/images/I/41q9uK6Vg2L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07BH8NCQ8/?tag=tolees-21'
 descuento: '0.00'
-average: '1.6991666666666667'
+average: '1.8707142857142858'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

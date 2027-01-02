@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Conservar en un lugar fresco y seco
+- Apto para dietas vegetarianas
 - Este envase contiene aproximadamente 6 porciones
 - Patatas fritas con sabor a pimentón
-- Apto para dietas vegetarianas
 - Envasado en Alemania
+- Conservar en un lugar fresco y seco
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B09HN1XXP5{{</world>}}

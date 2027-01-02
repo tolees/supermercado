@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Ideales para compartir con amigos
-- Sin conservantes
-- Con una textura crujiente
 - Tortillas redondas hechas de harina de maíz
+- Ideales para compartir con amigos
+- Con una textura crujiente
+- Sin conservantes
 - No contienen gluten
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

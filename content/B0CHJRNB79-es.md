@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Pack de 240 gramos
-- Máxima frescura garantizada
-- Fuente natural de vitamina E, Magnesio y Fósforo
 - Sin conservantes ni colorantes artificiales
+- Fuente natural de vitamina E, Magnesio y Fósforo
+- Máxima frescura garantizada
+- Pack de 240 gramos
 - Alto contenido de fibra
 - Semillas de girasol con sabor a auténtica salsa Tijuana
 

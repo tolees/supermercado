@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- El mas jugoso atún
 - Calidad desde 1887
-- País de origen: España
 - Atún en aceite de oliva
 - Certificación APR de pesca responsable por AENOR
+- País de origen: España
+- El mas jugoso atún
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0119HCNR0{{</world>}}

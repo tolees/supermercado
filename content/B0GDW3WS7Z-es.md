@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - El jabón de manos es adecuado para el uso diario
+- La siguiente información se aplica a cada unidad del paquete
 - El jabón líquido contiene aceite de almendra
 - El pH del jabón NIVEA Soft es respetuoso con la piel
-- La siguiente información se aplica a cada unidad del paquete
 - Jabón NIVEA limpia eficazmente las manos
 - Compatibilidad con la piel dermatológicamente testada
 

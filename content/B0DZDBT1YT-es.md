@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Puños : Puños acanalados
-- Artículo : Jersey de punto
-- Manga : Manga larga
 - Corte : Corte regular
+- Artículo : Jersey de punto
 - Cuello : Cuello redondo
+- Manga : Manga larga
+- Puños : Puños acanalados
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DZDBT1YT{{</world>}}

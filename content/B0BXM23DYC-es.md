@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Crema Cacahuete 100%
+- Sin Azúcar Añadido
+- Sin Gluten
 - Sin Edulcorantes
 - Tostado Artesanal
-- Sin Gluten
-- Sin Azúcar Añadido
+- Crema Cacahuete 100%
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0BXM23DYC{{</world>}}

@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Formulado sin parabenos. Infusionado con aceite de Mango
-- Cobertura total de color intenso mate
 - Lápiz labial ligero acabado mate que no reseca
+- Cobertura total de color intenso mate
+- Formulado sin parabenos. Infusionado con aceite de Mango
 - Resistente al agua, a prueba de roces y besos
 - Aplicador preciso con sacapuntas incorporado
 

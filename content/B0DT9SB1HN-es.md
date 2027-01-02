@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Envasado en atmósfera protectora
-- Ideal para llevar de picnic
-- Crujiente y salado
-- Formato familiar
 - Snack de patatas
+- Formato familiar
+- Ideal para llevar de picnic
+- Envasado en atmósfera protectora
+- Crujiente y salado
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DT9SB1HN{{</world>}}

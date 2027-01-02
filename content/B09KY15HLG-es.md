@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Oral-B Pro-Expert Protección Profesional Pasta de Dientes Pack 12x75 ml | Dentífrico con Fluoruro de Estaño Ayuda con Problemas de Encías Placa Sarro Y Sensibilidad Sabor a Menta Fresca'
-date: 2026-12-30 22:16:27
+date: 2027-01-01 09:09:57
 image: 'https://m.media-amazon.com/images/I/51YGiv+scrL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B09KY15HLG/?tag=tolees-21'
 descuento: '33.34'
-average: '23.332465753424653'
+average: '23.243333333333329'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

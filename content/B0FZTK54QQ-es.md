@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Acondicionador con calidad profesional​
-- Cabello hidratado, suave y 10 veces más fuerte*​
-- La siguiente información se aplica a cada unidad del paquete
 - Acondicionador que nutre y fortalece con extracto natural de aceite de coco y aloe vera​
 - Acondicionador que hidrata tu cabello proporcionándole un extra de fuerza​​
 - Sin siliconas, ni colorantes​
+- Acondicionador con calidad profesional​
+- Cabello hidratado, suave y 10 veces más fuerte*​
+- La siguiente información se aplica a cada unidad del paquete
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0FZTK54QQ{{</world>}}

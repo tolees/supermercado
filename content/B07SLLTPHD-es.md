@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'NESCAFÉ Dolce Gusto Espresso Intenso 90 cápsulas 3x30 630 g | Espresso intensidad 7 tueste natural selección de café arábica y robusta aromas afrutados y especiados'
-date: 2026-12-25 19:33:34
+date: 2027-01-01 02:38:11
 image: 'https://m.media-amazon.com/images/I/41lOx1XKplL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07SLLTPHD/?tag=tolees-21'
 descuento: '0.00'
-average: '23.378848484848792'
+average: '23.406047904191919'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

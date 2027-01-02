@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Un snack para fiestas y cumpleaños
 - Snacks horneados con ingredientes naturales
 - Sin aceite de palma y sin conservantes ni colorantes artificiales
+- Un snack para fiestas y cumpleaños
 - Elaborados con ajo y perejil
 - Fuente de fibra
 

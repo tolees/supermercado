@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - Conservar en lugar seco
 - Azúcar, Manteca De Cacao, Leche Desnatada En Polvo
-- La siguiente información se aplica a cada unidad del paquete
 - Proteger del calor.
+- La siguiente información se aplica a cada unidad del paquete
 - 125 g
 
 [🛒 Comprar!!!]({{< param buyurl >}})

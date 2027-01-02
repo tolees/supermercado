@@ -28,13 +28,13 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- A prueba de roces, a prueba del día a día
-- Sin aceite, sin fragancia
-- No obstruye los poros
 - Base de maquillaje líquida
 - Sensación ligera
-- Tipo de piel: Sensible
 - Nombre de la fragancia: Aromatic
+- A prueba de roces, a prueba del día a día
+- Tipo de piel: Sensible
+- Sin aceite, sin fragancia
+- No obstruye los poros
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B001GNBVU8{{</world>}}

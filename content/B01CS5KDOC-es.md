@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Evita la descamación
 - Cuero cabelludo sensible o con tendencia atópica
 - No irrita, calma el picor
+- Evita la descamación
 - Indicado para pieles atópicas
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

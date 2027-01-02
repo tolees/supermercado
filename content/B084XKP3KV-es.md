@@ -1,19 +1,19 @@
 ---
 layout: post
-title: 'Ricola - Arándano Rojo Caramelos Duros Sin Azúcar Refresca Alivia la Garganta y la Respiración 13 Hierbas Suizas y Aceites Esenciales con Edulcorantes - Caja 50 g'
-date: 2026-07-10 14:55:30
+title: 'Ricola - Arándano Rojo Caramelos Duros Sin Azúcar 50 g | 13 Hierbas Suizas Refresca Alivia la Garganta con Edulcorantes Sabor Arándano Rojo 50 g'
+date: 2027-01-01 11:22:52
 image: 'https://m.media-amazon.com/images/I/413Uq4LRA7L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
 author: 'tole.es'
-slug: 'B084XKP3KV-es Ricola - Arándano Rojo Caramelos Duros Sin Azúcar Refresca...'
+slug: 'B084XKP3KV-es Ricola - Arándano Rojo Caramelos Duros Sin Azúcar 50 g |...'
 sku: 'B084XKP3KV-es'
 tags: [ 'azúcar','🇪🇸', ]
 actualPrice: 2.24 EUR
 currency: EUR
 price: 2.24
 comparePrice: 2.81 EUR
-prodname: 'Ricola - Arándano Rojo Caramelos Duros Sin Azúcar Refresca Alivia la Garganta y la Respiración 13 Hierbas Suizas y Aceites Esenciales con Edulcorantes - Caja 50 g'
+prodname: 'Ricola - Arándano Rojo Caramelos Duros Sin Azúcar 50 g | 13 Hierbas Suizas Refresca Alivia la Garganta con Edulcorantes Sabor Arándano Rojo 50 g'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
@@ -28,11 +28,6 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Además de sus 13 hierbas, incluye zumo concentrado de arándano rojo americano y mentol, aroma natural de arándano con otros aromas naturales, aromas naturales y concentrado de Aronia
-- Plantas cultivadas utilizando métodos naturales. Los caramelos solo contienen colorantes y saborizantes naturales
-- Es ideal para consumir en cualquier momento y experimentar la sensación duradera y deliciosa. No contiene azúcar y es apto para vegetarianos. Contiene edulcorantes. Un consumo excesivo puede tener un efecto laxante
-- Contiene 13 hierbas suizas: marrubio, pimpinela, verónica, malvavisco, pie de león, flor de saúco, malva, menta, salvia, milenrama, prímula, llantén menor y tomillo
-- Ricola Arándano Rojo es un caramelo sabor afrutado, que alivia la garganta y las vías respiratorias, además de proporcionar un aliento fresco
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B084XKP3KV{{</world>}}

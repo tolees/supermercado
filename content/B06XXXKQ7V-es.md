@@ -29,10 +29,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Dispensador de jabón y detergente recargable ideal para cocina, baño y aseo para huéspedes
-- De silicona a prueba de fugas en moderno color gris
-- Medidas (ancho/profundidad x altura): Ø 6 x 14 cm
-- Capacidad aprox. 250 ml
 - Basta con apretar dispensador para la dosificar la descarga de jabón líquido o loción, detergente lavavajillas, gel de ducha, etc.
+- De silicona a prueba de fugas en moderno color gris
+- Capacidad aprox. 250 ml
+- Medidas (ancho/profundidad x altura): Ø 6 x 14 cm
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B06XXXKQ7V{{</world>}}

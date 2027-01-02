@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Creado con una innovadora combinación TRI-Proteica de concentrado de proteína de suero, aislado de proteína de suero, proteína de leche, proteína de soja e hidrolizado de proteína de suero
 - ¡Batido de proteínas de calidad superior que abre nuevos horizontes en la formulación y el sabor de las proteínas!
 - Alto en proteínas - más de 23g por dosis
 - Bajo en grasas - menos de 1.4g por dosis
+- Creado con una innovadora combinación TRI-Proteica de concentrado de proteína de suero, aislado de proteína de suero, proteína de leche, proteína de soja e hidrolizado de proteína de suero
 - Sin azúcares añadidos
 
 [🛒 Comprar!!!]({{< param buyurl >}})

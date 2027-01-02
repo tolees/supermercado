@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Pepsi zero Refresco de cola con cero azúcar y cero calorías pack de 24 latas de 330 ml 7.92 litros en total'
-date: 2026-12-30 12:31:16
+date: 2027-01-01 15:33:19
 image: 'https://m.media-amazon.com/images/I/41aW5w0hT3L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B099KVKQNV/?tag=tolees-21'
 descuento: '32.94'
-average: '14.378645833333422'
+average: '14.364387755102127'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

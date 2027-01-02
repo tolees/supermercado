@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Dual-phase fórmula se rompe incluso largo desgaste y elimina al instante
 - Rápida disolución Power con no agresivos frotar
-- Ophthalmologist probado y alergia probado
 - Seguro para el contacto lente lumínicas y ojos sensibles
+- Ophthalmologist probado y alergia probado
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0013BL1BC{{</world>}}

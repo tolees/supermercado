@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'BRUMMEL - Clásica Colonia 125 ml + After Shave 125 ml + Desodorante Spray 150 ml Estuche de Regalo Hombre Pack 3 Piezas Eau de Toilette Hombre Aroma Cítrico Fragancia Fresca de Larga Duración'
-date: 2026-12-29 17:13:05
+date: 2027-01-01 11:23:17
 image: 'https://m.media-amazon.com/images/I/410an2-22oL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B0BG2Z7QT9-es BRUMMEL - Clásica Colonia 125 ml + After Shave 125 ml +...'
 sku: 'B0BG2Z7QT9-es'
 tags: [ 'de','desodorante','eau','toilette','🇪🇸', ]
-actualPrice: 10.78 EUR
+actualPrice: 11.35 EUR
 currency: EUR
-price: 10.78
+price: 11.35
 comparePrice: 15.5 EUR
 prodname: 'BRUMMEL - Clásica Colonia 125 ml + After Shave 125 ml + Desodorante Spray 150 ml Estuche de Regalo Hombre Pack 3 Piezas Eau de Toilette Hombre Aroma Cítrico Fragancia Fresca de Larga Duración'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0BG2Z7QT9/?tag=tolees-21'
-descuento: '30.45'
-average: '10.8725'
+descuento: '26.77'
+average: '10.925555555555555'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Mahou Maestra Doble Lúpulo Cerveza Lager Tostada Pack 12 Latas x 33cl'
-date: 2026-12-25 12:58:12
+date: 2027-01-01 12:36:03
 image: 'https://m.media-amazon.com/images/I/41zfr2cXa5L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B072MKMR34/?tag=tolees-21'
 descuento: '22.56'
-average: '9.4154999999999944'
+average: '9.43619047619047'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

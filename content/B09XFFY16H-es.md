@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Milka Choco Finas Galletas con Chocolate con Leche 126g | Finas galletas Milka con chocolate con leche de los Alpes para disfrutar en cualquier momento del día'
-date: 2026-12-13 11:30:18
+date: 2027-01-01 02:47:23
 image: 'https://m.media-amazon.com/images/I/41ypaOdL+LL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B09XFFY16H/?tag=tolees-21'
 descuento: '0.00'
-average: '1.7339024390243998'
+average: '1.7602325581395439'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

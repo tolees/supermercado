@@ -29,10 +29,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Con vitamina C y E para conseguir una piel más suave e hidratada
-- Úsalo solo o añádelo a tu rutina de maquillaje
 - Fórmula ultra cremosa y muy fácil de difuminar
 - Bronzer y controur stick para conseguir un efecto esculpido y bronceado glow
 - Viene en formato stick para que te lo puedas llevar a todas partes
+- Úsalo solo o añádelo a tu rutina de maquillaje
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DNTWD8PL{{</world>}}

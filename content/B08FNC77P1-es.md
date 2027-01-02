@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Cepillo cónico para dar densidad a tus pestañas
 - Fácil de desmaquillar con agua templada
 - Captura todas las pestañas para dar un volumen óptimo
-- Cepillo cónico para dar densidad a tus pestañas
 - Volumen instantáneo y duración óptima
 - Hasta 24 horas de impacto
 

@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- No contienen gluten
-- La siguiente información se aplica a cada unidad del paquete
-- Con una textura crujiente
 - Sin conservantes
+- No contienen gluten
 - Tortillas redondas hechas de harina de maíz
+- Con una textura crujiente
+- La siguiente información se aplica a cada unidad del paquete
 - Ideales para compartir con amigos
 
 [🛒 Visítala!!!]({{< param buyurl >}})

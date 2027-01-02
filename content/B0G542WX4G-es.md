@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Ofrece labios suaves y con un aspecto carnoso
 - Enriquecido con manteca de karité y aceite de jojoba
 - La fórmula con colágeno proporciona hidratación
-- La siguiente información se aplica a cada unidad del paquete
+- Ofrece labios suaves y con un aspecto carnoso
 - Para uso diario
+- La siguiente información se aplica a cada unidad del paquete
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0G542WX4G{{</world>}}

@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Este cepillo tiene filamentos suaves que limpian profunda y delicadamente los dientes sensibles y los cuellos dentales expuestos
-- Formato: 1 Unidad
-- Cuida de tus dientes sensibles con el cepillo de dientes Elmex Sensitive
 - Este cepillo para dientes sensibles tiene un cabezal con recubrimiento suave y un mango con diseño ergonómico que lo hacen cómodo de utilizar
+- Formato: 1 Unidad
+- Este cepillo tiene filamentos suaves que limpian profunda y delicadamente los dientes sensibles y los cuellos dentales expuestos
+- Cuida de tus dientes sensibles con el cepillo de dientes Elmex Sensitive
 - El cepillo Elmex Sensitive tiene filamentos que sobresalen en forma de X para ayudarte a hacer una limpieza más efectiva entre los dientes
 
 [🛒 Aquí!!!]({{< param buyurl >}})

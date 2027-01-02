@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Listos para consmuir
-- Conservar en un lugar fresco y seco
 - Granolas crujientes vegetarianas
-- Ideales con leche
+- Conservar en un lugar fresco y seco
 - La siguiente información se aplica a cada unidad del paquete
+- Listos para consmuir
+- Ideales con leche
 - Con avena integrale y chocolate negro
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

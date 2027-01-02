@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Suavizante concentrado fragancia azul
-- La fórmula de Flor está diseñada para liberar fragancia continuamente durante semanas
 - Mantenga en un lugar seco y fresco
+- Suavizante concentrado fragancia azul
 - 10 veces más duradero
 - Formato profesional
+- La fórmula de Flor está diseñada para liberar fragancia continuamente durante semanas
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B00XAD93ES{{</world>}}

@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Color: marrón oscuro
+- Producto de calidad
 - Sabor: almendras, café, canela
 - Adecuado como regalo
-- Producto de calidad
+- Color: marrón oscuro
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B07VGK6KCN{{</world>}}

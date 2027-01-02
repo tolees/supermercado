@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Color intenso y ahumado con una fácil y suave aplicación
 - Fórmula enriquecida con pigmentos suaves para un resultado intenso desde la primera pasada
 - Hipoalergénico, fórmula agradable para los ojos enriquecida con cera natural y vitamina E
+- Color intenso y ahumado con una fácil y suave aplicación
 - Hasta 16 horas de duración
 - Khôl y delineador de ojos 2 en 1 que enfatiza perfectamente la mirada
 

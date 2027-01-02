@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Su contenido en aloe vera proporciona una acción hidratante y ayuda a disminuir la irritación
+- Exfolia la superﬁcie de la piel, ayudando a suavizar su textura y a fomentar el proceso de renovación cutánea
 - Potencía la luminosidad de la piel
 - Gel facial formulado con un 15% de ácido glicólico parcialmente neutralizado (equivalente a un 6,1% de glicólico libre)
-- Exfolia la superﬁcie de la piel, ayudando a suavizar su textura y a fomentar el proceso de renovación cutánea
+- Su contenido en aloe vera proporciona una acción hidratante y ayuda a disminuir la irritación
 - Tipo de piel: Combination
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

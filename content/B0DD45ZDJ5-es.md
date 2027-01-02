@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Galleta bañada con chocolate blanco
-- Con una textura crujiente
 - Conservar en un lugar fresco y seco
 - Con un práctico embalaje
+- Galleta bañada con chocolate blanco
+- Con una textura crujiente
 - Ideal como postre o snack
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

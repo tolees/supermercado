@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - FÓRMULA SUAVE Y VEGANA: pH neutro, limpiadores vegetales delicados, adecuados para piel sensible y uso diario.
 - ÁCIDO HIALURÓNICO: Aporta hidratación intensa, alisando y suavizando la epidermis.
-- HIDRATANTE INTENSIVO: Hidrata profundamente y suaviza la piel seca, dejándola tersa y confortable.
 - TREHALOSA: Alivia y protege la piel deshidratada, restaurando suavidad y confort.
+- HIDRATANTE INTENSIVO: Hidrata profundamente y suaviza la piel seca, dejándola tersa y confortable.
 - HIDROBIÓTICOS: Refuerzan la barrera cutánea y apoyan un microbioma saludable de la piel.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

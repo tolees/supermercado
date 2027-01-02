@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Acondiciona el cabello quebradizo y débil
 - Combina la cobertura del 100% de las canas con unos resultados de color intenso.
 - Efecto acondicionador que deja el cabello brillante y bonito
-- Acondiciona el cabello quebradizo y débil
 - Formulado con el complejo Pro Age con colágeno y Silamina.
 - Ha sido creado específicamente reada para cubir necesidades del cabello maduro
 

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Central Lechera Asturiana Leche Sin Lactosa Desnatada 0% MG Brik Pack 6x1L'
-date: 2026-12-16 17:53:23
+date: 2027-01-01 12:26:09
 image: 'https://m.media-amazon.com/images/I/51a9Z-TUfnL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B01ITRI5BG/?tag=tolees-21'
 descuento: '14.62'
-average: '5.6618181818181803'
+average: '5.7449999999999983'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

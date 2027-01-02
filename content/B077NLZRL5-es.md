@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Contiene bolsitas envueltas herméticas e individuales con triple capa
+- Infusión de jengibre con cúrcuma
 - Libre de cafeína
 - Elaborado con ingredientes naturales
+- Contiene bolsitas envueltas herméticas e individuales con triple capa
 - Conservar en lugar fresco y seco
-- Infusión de jengibre con cúrcuma
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B077NLZRL5{{</world>}}

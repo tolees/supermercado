@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Irresistible mix de sabores
 - Deliciosas piezas con formas de dinosaurios
+- Irresistible mix de sabores
 - Caramelos de goma
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Con vitaminas A, D y E
-- Batido UHT de cacao, con LECHE SEMIDESNATADA baja en lactosa .
 - Sin aditivos artificiales
+- Batido UHT de cacao, con LECHE SEMIDESNATADA baja en lactosa .
 - Descubre nuestra gama completa de productos.
 - Se presenta en PACK DE 3 MINIBRIKS DE 200 ml
 

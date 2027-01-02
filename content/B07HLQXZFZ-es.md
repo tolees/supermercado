@@ -29,10 +29,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Ingrediente de salmón n°1
-- Nutrición basada en la ciencia desarrollada con veterinarios de Purina
-- Contiene un alto nivel de antioxidantes, arginina, ácidos grasos omega 3 y 6 y prebióticos para apoyar las funciones vitales clave (inmune, renal, digestión)
-- Formulación especialmente diseñada para apoyar la salud cerebral
 - La fórmula ha sido equilibrada por expertos para apoyar el envejecimiento saludable en gatos mayores.
+- Nutrición basada en la ciencia desarrollada con veterinarios de Purina
+- Formulación especialmente diseñada para apoyar la salud cerebral
+- Contiene un alto nivel de antioxidantes, arginina, ácidos grasos omega 3 y 6 y prebióticos para apoyar las funciones vitales clave (inmune, renal, digestión)
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07HLQXZFZ{{</world>}}

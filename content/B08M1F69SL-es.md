@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Delicioso mix de diferentes piezas
 - Irresistible mix de sabores
+- Delicioso mix de diferentes piezas
 - Surtido de golosinas
 
 [🛒 Comprar!!!]({{< param buyurl >}})

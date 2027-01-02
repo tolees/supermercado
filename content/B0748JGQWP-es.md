@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Viene en botellas de 1 litro
+- Se puede servir frío o caliente
 - Café con leche listo para beber
 - Tiene un sabor agradable y aromático
-- Viene en botellas de 1 litro
 - Contiene mezcla de café arábica y robusta
-- Se puede servir frío o caliente
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0748JGQWP{{</world>}}

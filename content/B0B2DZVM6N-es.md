@@ -28,13 +28,13 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Champú ligero
-- Todo tipo de cabello
-- Cabello con cuerpo y brillo sin apelmazar
 - Pelo hasta 3 veces más suave
-- Contiene aceites de jojoba y argán
 - Limpia suavemente el cabello
+- Cabello con cuerpo y brillo sin apelmazar
+- Todo tipo de cabello
+- Champú ligero
 - Combínalo con el acondicionador Dark Oil, la mascarilla Dark Oil y el aceite Dark Oil de Sebastian Professionals
+- Contiene aceites de jojoba y argán
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0B2DZVM6N{{</world>}}

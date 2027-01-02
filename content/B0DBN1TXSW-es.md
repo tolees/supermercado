@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- 100% avena
 - Fuente de proteínas
 - Este envase contiene aproximadamente 12 porciones
-- Envasado en Alemania
 - Alto contenido de fibra
-- 100% avena
+- Envasado en Alemania
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DBN1TXSW{{</world>}}

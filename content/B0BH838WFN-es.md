@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Humedece un disco desmaquillante con Agua Micelar de Garnier para desmaquillar y limpiar tu piel
 - Para un lavado más intenso, mételo en la lavadora una vez a la semana
 - Fácil de lavar: lávalo a mano con agua y jabón después de cada uso
+- Humedece un disco desmaquillante con Agua Micelar de Garnier para desmaquillar y limpiar tu piel
 - Estíralo para secarlo
 
 [🛒 Aquí!!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Bolsillos laterales cargo y bolsillo para el móvil
-- Tejido de lino elástico
 - Entrepierna: 26,7 cm
 - Corte holgado. Rodilleras
+- Tejido de lino elástico
+- Bolsillos laterales cargo y bolsillo para el móvil
 - Con una cintura elástica que se mueve contigo
 
 [🛒 Comprar!!!]({{< param buyurl >}})

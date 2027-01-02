@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Hebilla de apertura lateral
 - Nylon Cordura de 500 deniers
 - Cordura 100% nailon
+- Hebilla de apertura lateral
 - TOTALMENTE AJUSTABLE CON AJUSTADORES DE CORREA
 
 [🛒 Comprar!!!]({{< param buyurl >}})

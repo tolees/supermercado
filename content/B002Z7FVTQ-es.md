@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Un aroma vibrante y enérgico
-- Fragancia para mujer de Dolce & Gabbana
-- Notas exóticas de sandía y kiwi
-- Parte de la gama Anthology
 - El embalaje puede variar
+- Fragancia para mujer de Dolce & Gabbana
 - Presentado en una sencilla botella de spray
+- Un aroma vibrante y enérgico
+- Parte de la gama Anthology
+- Notas exóticas de sandía y kiwi
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B002Z7FVTQ{{</world>}}

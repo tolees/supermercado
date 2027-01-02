@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Puleva Omega 3 Proessentia® Nueces brik 1L - Caja 6 litros | Leche con Omega 3 sabor nueces ayuda al funcionamiento normal del corazón. Enriquecida con vitaminas A D y E. Pack 6x1L.'
-date: 2026-12-27 09:21:04
+date: 2027-01-01 02:49:34
 image: 'https://m.media-amazon.com/images/I/5189FvDf5pL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B01HTBCGPE/?tag=tolees-21'
 descuento: '14.36'
-average: '9.0573684210526295'
+average: '9.1490476190476162'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

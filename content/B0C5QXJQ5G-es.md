@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Nestlé KitKat Cereales con Chocolate. 7 estuches de 330g | Cereales integrales con chocolate y de textura crujiente. Ideales para desayunos y meriendas con sabor a cacao.'
-date: 2026-12-27 12:24:46
+date: 2027-01-01 09:10:09
 image: 'https://m.media-amazon.com/images/I/415yOp4AYhL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B0C5QXJQ5G-es Nestlé KitKat Cereales con Chocolate. 7 estuches de 330g |...'
 sku: 'B0C5QXJQ5G-es'
 tags: [ 'chocolate','nestlé','🇪🇸', ]
-actualPrice: 17.56 EUR
+actualPrice: 18.08 EUR
 currency: EUR
-price: 17.56
+price: 18.08
 comparePrice: 25.83 EUR
 prodname: 'Nestlé KitKat Cereales con Chocolate. 7 estuches de 330g | Cereales integrales con chocolate y de textura crujiente. Ideales para desayunos y meriendas con sabor a cacao.'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0C5QXJQ5G/?tag=tolees-21'
-descuento: '32.02'
-average: '21.015714285714285'
+descuento: '30.00'
+average: '20.64875'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

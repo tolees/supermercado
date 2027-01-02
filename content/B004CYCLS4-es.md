@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Adecuado como regalo
 - Ideañ solo con hielo o como ingrediente para cócteles
 - El color es amarillo con reflejos dorados
-- Adecuado como regalo
 - En boca es dulce y suave
 - En nariz predominan las notas de vainilla y cítricos
 

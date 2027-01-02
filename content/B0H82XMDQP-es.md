@@ -1,25 +1,25 @@
 ---
 layout: post
-title: 'Juego de 102 cremas de manos crema de manos mini set de regalo para mujeres pequeña crema nutritiva para manos y pies crema hidratante para manos muy secas regalo pequeño para mujeres'
-date: 2026-10-23 17:23:06
-image: 'https://m.media-amazon.com/images/I/61Wp66reffL._SL500_._SL400_.jpg'
+title: '102 unidades de crema de manos mini set de regalo pequeños regalos de | Crema hidratante para manos y pies para manos muy secas pequeños detalles navideños para mujeres 60 x 20 ml'
+date: 2027-01-01 13:16:16
+image: 'https://m.media-amazon.com/images/I/61VC37skOmL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
 author: 'tole.es'
-slug: 'B0H82XMDQP-es Juego de 102 cremas de manos crema de manos mini set de...'
+slug: 'B0H82XMDQP-es 102 unidades de crema de manos mini set de regalo pequeños...'
 sku: 'B0H82XMDQP-es'
 tags: [ 'crema','hidratante','🇪🇸', ]
-actualPrice: 32.29 EUR
+actualPrice: 19.94 EUR
 currency: EUR
-price: 32.29
-comparePrice: 39.59 EUR
-prodname: 'Juego de 102 cremas de manos crema de manos mini set de regalo para mujeres pequeña crema nutritiva para manos y pies crema hidratante para manos muy secas regalo pequeño para mujeres'
+price: 19.94
+comparePrice: 39.99 EUR
+prodname: '102 unidades de crema de manos mini set de regalo pequeños regalos de | Crema hidratante para manos y pies para manos muy secas pequeños detalles navideños para mujeres 60 x 20 ml'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0H82XMDQP/?tag=tolees-21'
-descuento: '18.44'
-average: '32.29'
+descuento: '50.14'
+average: '26.115'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

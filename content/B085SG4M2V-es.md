@@ -31,8 +31,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 - Efecto tattoo y transferproof hasta 24H
 - Fórmula con pigmentos de tinta mate
 - Aplicador fino y súper preciso para delinear y rellenar
-- Colores súper intensos
 - Sensación de comodidad y acabado velvet
+- Colores súper intensos
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B085SG4M2V{{</world>}}

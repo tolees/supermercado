@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Con trufa negra Tuber Melanosporum
 - 430 gr - 900 gr
+- Con trufa negra Tuber Melanosporum
 - Ideal para distintos platos como pastas, pizzas, sandwiches y más.
-- 2 meses de maduración
 - Garantía de calidad
+- 2 meses de maduración
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0D8YXWLBX{{</world>}}

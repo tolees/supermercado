@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Consigue un look más premium
 - Color intenso
 - Amplia gama de tonos y acabados
 - Aplicador de trazo súper preciso
 - Fórmula que dura hasta 24H y WTP
-- Consigue un look más premium
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B086TDD8F3{{</world>}}

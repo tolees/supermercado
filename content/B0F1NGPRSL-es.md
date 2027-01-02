@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Certificado Rainforest Alliance. Descubre más en ra.org.
 - Almacenar en un lugar fresco y seco. Una vez abierto, mantener refrigerado en un recipiente hermético, lejos de olores fuertes y consumir en 14 días. Para mejor antes, ver la parte posterior del paquete.
 - Moler como se recomienda para tu tipo de máquina de café. Asegúrate siempre de seguir las instrucciones del fabricante de la máquina.
+- Certificado Rainforest Alliance. Descubre más en ra.org.
 - Granos de café tostados descafeinados, 100 % arábica, fuerza 2, suave
 - Adecuado para dietas vegetarianas y veganas
 

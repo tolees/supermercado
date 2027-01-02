@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Alhambra Especial Cerveza Lager Pack 12 Botellas x 25cl'
-date: 2026-12-29 08:09:39
+date: 2027-01-01 12:38:18
 image: 'https://m.media-amazon.com/images/I/417+MWIfxJL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07D9PM4R4/?tag=tolees-21'
 descuento: '32.82'
-average: '5.9184615384615391'
+average: '5.8933333333333344'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

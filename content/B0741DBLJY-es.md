@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Conservar en lugar fresco y seco
-- Deliciosas piezas en forma de estrellitas
 - Mix de sabores frutales
+- Deliciosas piezas en forma de estrellitas
 - Caramelos de goma
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

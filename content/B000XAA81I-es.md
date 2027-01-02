@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cuidadoso proceso de elaboración a baja temperatura para mantener su alto valor nutritivo y la estabilidad de sus vitaminas
 - Alimento completo altamente nutritivo para una dieta óptima
+- Cuidadoso proceso de elaboración a baja temperatura para mantener su alto valor nutritivo y la estabilidad de sus vitaminas
 - Aprovechamiento eficiente del alimento para reducir los residuos y la contaminación del agua
 - Peces sanos y agua transparente
 - Con concentrado de algas para aumentar la resistencia; contiene prebióticos para optimizar la digestión

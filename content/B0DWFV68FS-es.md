@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'L Oréal Paris Elvive Growth Booster Champú sin sulfatos Anticaída 200ml | Formulado con Aminexil-R™ Estimula el Crecimiento del Pelo Fortalece y Incrementa Densidad Capilar Clinicamente Testado'
-date: 2026-12-29 07:16:18
+date: 2027-01-01 14:11:50
 image: 'https://m.media-amazon.com/images/I/312c6lw6dSL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0DWFV68FS/?tag=tolees-21'
 descuento: '30.22'
-average: '4.2333333333333236'
+average: '4.2296551724137848'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

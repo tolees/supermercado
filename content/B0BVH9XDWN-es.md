@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Deja una sensación agradable en la piel
-- Uso diario Cleanser facial y corporal
-- Limpieza suave de la piel sensible y seca
 - 1 x Eucerin Baño Gel Familia Embalar - 1000ml + 400ml
+- Deja una sensación agradable en la piel
+- Limpieza suave de la piel sensible y seca
+- Uso diario Cleanser facial y corporal
 - Tensioactivos extra suaves
 
 [🛒 Comprar!!!]({{< param buyurl >}})

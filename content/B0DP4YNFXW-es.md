@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Detergente para la lavadora en formato gel con fragancia Nenuco
-- Ropa sin manchas, limpia, con un plus de luminosidad y fragancia Nenuco
-- Aroma fresco y duradero Nenuco que te transportará a tu infancia y al mundo de los bebés
-- Descubre el resto de detergentes y limpialavadoras de Colon para una colada óptima
 - La siguiente información se aplica a cada unidad del paquete
+- Aroma fresco y duradero Nenuco que te transportará a tu infancia y al mundo de los bebés
+- Ropa sin manchas, limpia, con un plus de luminosidad y fragancia Nenuco
+- Descubre el resto de detergentes y limpialavadoras de Colon para una colada óptima
+- Detergente para la lavadora en formato gel con fragancia Nenuco
 - Extra luminosidad en tus prendas blancas y de color
 
 [🛒 Comprar!!!]({{< param buyurl >}})

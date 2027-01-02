@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Sin gluten y sin azúcar
 - Bisolherbal 2 en 1 Sin azúcar alivia los síntomas tanto de tos seca como de tos productiva, en particular cuando estén asociadas a una infección de las vías respiratorias altas
+- Sin gluten y sin azúcar
 - Si los síntomas de la tos no mejoran o empeoran en una semana, consulte al médico
 - Elaborado con ingredientes de origen natural: malvavisco, tomillo y llantén
 

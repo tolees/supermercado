@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Central Lechera Asturiana Leche Semidesnatada UHT Brik Pack 6x1L'
-date: 2026-12-19 17:34:43
+date: 2027-01-01 12:27:55
 image: 'https://m.media-amazon.com/images/I/51gWn99bfbL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B01ITRIBGU/?tag=tolees-21'
 descuento: '8.77'
-average: '10.164066852367695'
+average: '10.1423268698061'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

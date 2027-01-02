@@ -30,8 +30,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - Ayuda a mantener tu gato saludable
 - Comida húmeda sin la adición de colorantes, conservantes ni saborizantes artificiales
-- Alimento 100% completo y equilibrado para gatos
 - Tiene una textura ligera y apetitosa
+- Alimento 100% completo y equilibrado para gatos
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0079F3ICQ{{</world>}}

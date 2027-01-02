@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- 40 Servilletas
 - 2 Capas
+- Tamaño Grande (39x39cm servilleta abierta)
 - Sustitutiva de las de tela
 - Color Negro
-- 40 Servilletas
-- Tamaño Grande (39x39cm servilleta abierta)
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B071V8ZSZ1{{</world>}}

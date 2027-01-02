@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Sin parabenos y con PH neutró
-- Adecuado para los recién nacidos
 - Limpie suavemente sin irritar o dañar la piel
+- Adecuado para los recién nacidos
+- Sin parabenos y con PH neutró
 - El producto viene en una botella de 200 ml
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Sin gluten y aptas para vegetarianos
-- Crujientes tortillas hechas de harina de maíz y con sabor a fajita
-- Perfectas para dippear en las salsas Old El Paso
 - Sin conservantes
+- Perfectas para dippear en las salsas Old El Paso
+- Crujientes tortillas hechas de harina de maíz y con sabor a fajita
+- Sin gluten y aptas para vegetarianos
 - Horneadas y fritas al mejor estilo mexicano
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

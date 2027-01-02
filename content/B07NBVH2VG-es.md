@@ -30,9 +30,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - Moringa oleífera, el árbol de la vida
 - La moringa es una de las plantas más prominentes y queridas de la medicina ayurvédica.
-- Moringa pertenece a las plantas más ricas en nutrientes en la Tierra
-- La moringa tiene la mayor biodisponibilidad y se considera un alimento saludable.
 - Moringa contiene más de 90 nutrientes, vitaminas, proteínas, aminoácidos, micronutrientes y mucho más.
+- La moringa tiene la mayor biodisponibilidad y se considera un alimento saludable.
+- Moringa pertenece a las plantas más ricas en nutrientes en la Tierra
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07NBVH2VG{{</world>}}

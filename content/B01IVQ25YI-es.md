@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Tomar 2 gominolas al día.
-- Seguir las instrucciones de uso
 - Número de modelo del producto: WGU.102100
 - Suplemento alimenticio
+- Seguir las instrucciones de uso
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B01IVQ25YI{{</world>}}

@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Sin amoníaco o parafinas
 - El paquete puede variar
-- Fácil de aplicar
 - 100% cobertura de canas
 - Gel de coloración permanente color 6N Rubio Oscuro
-- Sin amoníaco o parafinas
+- Fácil de aplicar
 - Formulado con ingredientes vegetales activos
 
 [🛒 Aquí!!!]({{< param buyurl >}})

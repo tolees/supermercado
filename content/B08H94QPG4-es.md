@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Maridajes: se puede servir con grandes platos de carnes rojas y quesos añejados, también puede hacer después de la cena agradable
-- Uvas: Barbera-Nebbiolo-Merlot-Cabernet Sauvignon
-- Color: rojos
 - Perfume: Varios
+- Color: rojos
+- Uvas: Barbera-Nebbiolo-Merlot-Cabernet Sauvignon
+- Maridajes: se puede servir con grandes platos de carnes rojas y quesos añejados, también puede hacer después de la cena agradable
 - Sabor: Varios
 
 [🛒 Comprar!!!]({{< param buyurl >}})

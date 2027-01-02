@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Bebida de vino y zumo de uva
-- Servir a temperatura ambiente
-- Almacenar en un sitio seco y oscuro
-- Contiene sulfitos
 - Realizado con endulcolantes
+- Almacenar en un sitio seco y oscuro
+- Bebida de vino y zumo de uva
+- Contiene sulfitos
+- Servir a temperatura ambiente
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B00XA9ATVI{{</world>}}

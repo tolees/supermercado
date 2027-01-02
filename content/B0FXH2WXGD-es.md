@@ -28,14 +28,14 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Embalaje reciclable
-- Cajita multisabor con 12 bolsitas de 85 g
-- Elaborado con ingredientes naturales
-- Comida completa y equilibrada para gatos adultos esterilizados
-- Sin cereales: con carbohidratos alternativos (boniato, garbanzos y guisantes)
 - Proteína de calidad
-- Pelaje brillate y piel sana: Omega 3 y 6 y zinc que contribuyen a un pelaje brillante y una piel cuidada
+- Elaborado con ingredientes naturales
 - Sin colorantes, conservantes ni aromas artificiales; ingredientes con trazabilidad garantizada desde el origen
+- Pelaje brillate y piel sana: Omega 3 y 6 y zinc que contribuyen a un pelaje brillante y una piel cuidada
+- Embalaje reciclable
+- Comida completa y equilibrada para gatos adultos esterilizados
+- Cajita multisabor con 12 bolsitas de 85 g
+- Sin cereales: con carbohidratos alternativos (boniato, garbanzos y guisantes)
 - Alimento húmedo completo para gatos adultos
 
 [🛒 Visítala!!!]({{< param buyurl >}})

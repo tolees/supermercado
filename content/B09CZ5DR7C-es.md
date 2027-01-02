@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Nescafé Classic Café Soluble Descafeinado 300g | Café soluble descafeinado en frasco grande sabor equilibrado ideal para consumo diario sin cafeína'
-date: 2026-12-30 10:45:10
+date: 2027-01-01 11:41:38
 image: 'https://m.media-amazon.com/images/I/41B9ibkAg1L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B09CZ5DR7C/?tag=tolees-21'
 descuento: '0.00'
-average: '11.99'
+average: '11.978000000000002'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

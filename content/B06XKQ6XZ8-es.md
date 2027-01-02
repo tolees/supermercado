@@ -30,9 +30,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - Baja carbohidratos y baja Azúcar
 - 2.3g G de Azúcar Por Barra
-- Increíble sabor
-- ALTURA EN PROTEÍNAS - 20g por Barra
 - 2.3g G de impacto CARBOHIDRATOS
+- ALTURA EN PROTEÍNAS - 20g por Barra
+- Increíble sabor
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B06XKQ6XZ8{{</world>}}

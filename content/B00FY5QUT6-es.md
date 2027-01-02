@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - El paquete puede variar
 - Dimensiones del producto: 7,6 x 5,1 x 2,5 cm
-- facil de usar
 - Deja el cabello con gran sensación de limpieza y frescor, sin grasa, con volumen y muy brillante
+- facil de usar
 - Número de modelo del producto: HA34316
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

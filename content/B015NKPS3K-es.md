@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Efecto tiza
 - Producto de calidad óptima
+- Efecto tiza
 - Fácil de aplicar
 
 [🛒 Aquí!!!]({{< param buyurl >}})

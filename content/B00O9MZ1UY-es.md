@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Adecuado para regalar
 - Fragancia personal
+- Adecuado para regalar
 - Agradable sensación en la piel
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- La siguiente información se aplica a cada unidad del paquete
-- 0% pegajoso, 0% graso.
-- La innovadora tecnología Netlock crea una malla protectora en la piel, con una fórmula que es muy resistente al agua
-- Antes de la exposición solar, aplicar generosamente y extender de manera homogénea y uniforme con movimientos circulares para cubrir bien las zonas expuestas. Reaplicar frecuentemente para mantener la protección sobre todo después de haber nadado, transpirado o secado con una toalla.
 - Muy alta protección contra los rayos UVB, UVA, y UVA largos, previniendo instantáneamente quemaduras solares y daños a largo plazo en la piel.
 - Nuestra fórmula no tiene perfume y está testada bajo control pediátrico. Garnier apoya la Liga Europea contra el Cáncer.
+- Antes de la exposición solar, aplicar generosamente y extender de manera homogénea y uniforme con movimientos circulares para cubrir bien las zonas expuestas. Reaplicar frecuentemente para mantener la protección sobre todo después de haber nadado, transpirado o secado con una toalla.
+- 0% pegajoso, 0% graso.
+- La siguiente información se aplica a cada unidad del paquete
+- La innovadora tecnología Netlock crea una malla protectora en la piel, con una fórmula que es muy resistente al agua
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CH3FPHPJ{{</world>}}

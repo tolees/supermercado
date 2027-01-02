@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- La siguiente información se aplica a cada unidad del paquete
+- Matifica tu piel
 - Fija la base de maquillaje a tu piel para una mayor duración
 - Le informazioni seguenti si applicano a ciascuna unità della confezione
-- Controlla brillos y borra poros
+- La siguiente información se aplica a cada unidad del paquete
 - Para pieles normales y grasas
-- Matifica tu piel
+- Controlla brillos y borra poros
 - Luce un acabado mate por más de 12 horas
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

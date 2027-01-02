@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Larga duración, hasta 8h
-- Comodidad
-- Textura cremosa y suave
-- La siguiente información se aplica a cada unidad del paquete
-- Tecnología Color Protect para un color inalterable
 - Color intenso
+- Tecnología Color Protect para un color inalterable
+- Textura cremosa y suave
+- Comodidad
+- La siguiente información se aplica a cada unidad del paquete
+- Larga duración, hasta 8h
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0FFSYC3HJ{{</world>}}

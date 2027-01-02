@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Verdejo D.O. Rueda
 - 👃🏻 En nariz es potente y fresco, con aromas a plátano y melocotón, así como heno fresco.
 - 👄 En boca es redondo y persistente, con notas de fruta de hueso.
+- Verdejo D.O. Rueda
 - MARIDAJE: pescado, marisco fresco y ensaladas templadas.
 - 👁 Amarillo pajizo con reflejos verdosos, brillante.
 

@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Efecto tiza
 - Producto de calidad óptima
 - Fácil de aplicar
-- Efecto tiza
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B015NKPSUS{{</world>}}

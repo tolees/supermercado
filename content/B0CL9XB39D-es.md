@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Cacahuetes seleccionados de alta calidad
 - Cubiertas con una cáscara crujiente
 - Mantener en un lugar fresco y seco
 - La siguiente información se aplica a cada unidad del paquete
+- Cacahuetes seleccionados de alta calidad
 - Ideal para compartir
 - Con delicioso chocolate con leche
 

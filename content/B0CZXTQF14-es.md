@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Lindt Nuxor bombones Chocolate con Leche y avellanas chocolate Lindt chocolate con frutos secos cremoso crujiente bombones para regalar 150 g'
-date: 2026-12-24 18:20:05
+date: 2027-01-01 09:47:58
 image: 'https://m.media-amazon.com/images/I/41fh92-RjfL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CZXTQF14/?tag=tolees-21'
 descuento: '0.00'
-average: '7.49'
+average: '7.9066666666666672'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

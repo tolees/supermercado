@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Aplicar color y mantener los labios separados hasta su secado
 - Aplicar top coat para sellar el color, hidratar y proporcionar brillo
 - Resistente a besos y roces ¡no deja rastro, ni mancha
 - Bálsamo hidratante que ofrece un acabado brillante y suave
 - Color intenso inalterable hasta 16 horas
+- Aplicar color y mantener los labios separados hasta su secado
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B07M6GDJHL{{</world>}}

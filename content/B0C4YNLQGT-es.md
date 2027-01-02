@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Las Campurrianas de siempre, ahora en tamaño Mini con chocolate y 0% azúcares
-- Delicosas en leche
-- También para compartir en familia
-- ¡No renuncies al sabor!
 - Un placer en pequeñas dosis
+- ¡No renuncies al sabor!
+- Delicosas en leche
+- Las Campurrianas de siempre, ahora en tamaño Mini con chocolate y 0% azúcares
+- También para compartir en familia
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0C4YNLQGT{{</world>}}

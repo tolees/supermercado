@@ -30,9 +30,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Perfume para mujer
 - Las notas medias son sandías, lirio de los valles y fresia
-- Cantidad por paquete: 1 pieza
 - Las notas altas de violetas y duraznos abren los sentidos
 - Adecuado para uso personal y también para regalar
+- Cantidad por paquete: 1 pieza
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B000C1ZCOG{{</world>}}

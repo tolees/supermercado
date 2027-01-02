@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Variedades: Merlot;
 - Origen: DO Penedès, España;
+- Graduación: 14 %;
+- Variedades: Merlot;
 - Maridaje: Perfecto con la ternera, el cerdo o el pato salvaje;
 - Elaborado por: FAMILIA TORRES;
-- Graduación: 14 %;
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B08LFFDZ1X{{</world>}}

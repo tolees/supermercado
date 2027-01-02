@@ -29,10 +29,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Envasado en bolsas de 1 Kg.
-- Alimento complementario para perros de todo tipo de razas, muy rico en nutrientes. 100% natural.
-- Snacks naturales para perros, en forma de tiras, con carne de pollo. 100% natural. Con un alto contenido en proteína animal y con pocas grasas (Producto Light).
-- Utilizar como un regalo o recompensa en cualquier momento, siempre dentro de una dieta equilibrada.
 - El perro debe ser supervisado en todo momento mientras se alimenta.Dejar siempre agua dulce y fresca a disposición de su mascota.
+- Snacks naturales para perros, en forma de tiras, con carne de pollo. 100% natural. Con un alto contenido en proteína animal y con pocas grasas (Producto Light).
+- Alimento complementario para perros de todo tipo de razas, muy rico en nutrientes. 100% natural.
+- Utilizar como un regalo o recompensa en cualquier momento, siempre dentro de una dieta equilibrada.
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B08YKGB3QV{{</world>}}

@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Lavar líquidos
 - Fairy 5L con limón
+- Lavar líquidos
 - Líquidos/lavavajillas.
 
 [🛒 Visítala!!!]({{< param buyurl >}})

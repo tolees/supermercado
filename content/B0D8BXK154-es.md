@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Garnier Fructis Pure Non-Stop Coconut Water Champú limpiador para pieles grasas y puntas secas, 250 ml
-- Garnier
 - Champú
+- Garnier
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0D8BXK154{{</world>}}

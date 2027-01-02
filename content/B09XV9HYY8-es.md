@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Ideal para recetas tradicionales
-- Lentejas ideales para recetas rápidas ya que no necesitan remojo y su tiempo de cocción es de unos 20 minutos
 - Las lentejas son pequeñas
+- Lentejas ideales para recetas rápidas ya que no necesitan remojo y su tiempo de cocción es de unos 20 minutos
+- Ideal para recetas tradicionales
 - Tienen una piel fina que no se desprende tras su cocción, con un sabor suave y cremosas al paladar
 - Adecuado para toda la familia
 

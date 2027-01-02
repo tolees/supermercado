@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Sin aceite de palma
-- Elaborado con ingredientes procedentes de agricultura ecológica
-- Rellenas de crema de albaricoque
 - Contiene huevos. Puede contener trazas de soja.
+- Rellenas de crema de albaricoque
 - Certificado gluten free, apto para dietas celiacas
+- Elaborado con ingredientes procedentes de agricultura ecológica
+- Sin aceite de palma
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B086RGL6ZQ{{</world>}}

@@ -29,12 +29,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Ver más detalles
-- - en el Pescado
 - - sin colorantes, conservantes y sin aromas artificiales añadidos
 - - Sopa en bolsa
+- - en el Pescado
 - - FELIX Sopa Suculenta para gatos adultos
-- - Alimento complementario para gatos adultos
 - - Preparado con ingredientes de calidad
+- - Alimento complementario para gatos adultos
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0C3MLHHS2{{</world>}}

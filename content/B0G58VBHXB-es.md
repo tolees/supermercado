@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Ideal para un café aromatico
-- Café molido descafeinado
 - Con un clik paq para conservar el aroma
 - La siguiente información se aplica a cada unidad del paquete
 - Conservar en un lugar fresco y seco
+- Ideal para un café aromatico
+- Café molido descafeinado
 - Fácil de usar
 
 [🛒 Aquí!!!]({{< param buyurl >}})

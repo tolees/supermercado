@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Sin Jabón, sin colorantes, sin ftalatos. Bajo en sulfatos
-- Ayuda a relajarse y alivia el estrés diario
 - Hidro cream aporta las vitaminas, proteínas, minerales y lípidos que tu piel necesita para mantenerse hidratada y cuidada
+- Ayuda a relajarse y alivia el estrés diario
+- Sin Jabón, sin colorantes, sin ftalatos. Bajo en sulfatos
 - Uso diario
 - Hidro-Genesse Gel de ducha
 

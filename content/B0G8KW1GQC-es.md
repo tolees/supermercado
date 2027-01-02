@@ -28,13 +28,13 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Aplica una cantidad muy pequeña bajo cada ojo dando toquecitos desde dentro hacia fuera.
-- Ofrece un acabado transparente efecto filtro.
 - Humectante de piel
-- Probado clínicamente que reduce la hinchazón y las arrugas.
-- Disfruta de unos ojos más firmes y rejuvenecidos.
-- Deshincha, Alisa y Suaviza las Bolsa de los Ojos en 15 minutos*
 - Agradable sensación en la piel
+- Ofrece un acabado transparente efecto filtro.
+- Aplica una cantidad muy pequeña bajo cada ojo dando toquecitos desde dentro hacia fuera.
+- Disfruta de unos ojos más firmes y rejuvenecidos.
+- Probado clínicamente que reduce la hinchazón y las arrugas.
+- Deshincha, Alisa y Suaviza las Bolsa de los Ojos en 15 minutos*
 - Hidratación intensa para la piel
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
