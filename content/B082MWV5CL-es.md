@@ -1,0 +1,33 @@
+---
+layout: post
+title: 'Bourjois Little Round Pot Eyeshadow Sombra de Ojos Tono 2 - 1.2g'
+date: 2026-12-28 20:03:34
+image: 'https://m.media-amazon.com/images/I/31mgO17nZTL._SL500_._SL400_.jpg'
+comments: true
+category: ofertas
+author: 'tole.es'
+slug: 'B082MWV5CL-es Bourjois Little Round Pot Eyeshadow Sombra de Ojos Tono 2...'
+sku: 'B082MWV5CL-es'
+tags: [ 'bourjois','de','ojos','sombra','🇪🇸', ]
+actualPrice: 5.99 EUR
+currency: EUR
+price: 5.99
+comparePrice: 5.99 EUR
+prodname: 'Bourjois Little Round Pot Eyeshadow Sombra de Ojos Tono 2 - 1.2g'
+country: 'es'
+flag: '🇪🇸'
+brand: ''
+buyurl: 'https://www.amazon.es/dp/B082MWV5CL/?tag=tolees-21'
+descuento: '0.00'
+average: '5.951428571428572'
+---
+
+Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
+
+[![{{< param prodname >}}]({{< param image >}})]({{< param buyurl >}})
+
+ℹ️:
+
+
+[🛒 Accede a la oferta!!]({{< param buyurl >}})
+{{<world>}}B082MWV5CL{{</world>}}

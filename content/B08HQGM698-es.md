@@ -1,0 +1,33 @@
+---
+layout: post
+title: 'KHBD Recambios Cepillos Compatible con Braun Oral B Cabezales de Precisión para de Cepillo de Dientes Eléctrico Oral B Paquete de 16 Blanco'
+date: 2026-12-27 09:50:11
+image: 'https://m.media-amazon.com/images/I/51WxF9W8moL._SL500_._SL400_.jpg'
+comments: true
+category: ofertas
+author: 'tole.es'
+slug: 'B08HQGM698-es KHBD Recambios Cepillos Compatible con Braun Oral B...'
+sku: 'B08HQGM698-es'
+tags: [ 'cepillo','de','dientes','🇪🇸', ]
+actualPrice: 8.11 EUR
+currency: EUR
+price: 8.11
+comparePrice: 8.99 EUR
+prodname: 'KHBD Recambios Cepillos Compatible con Braun Oral B Cabezales de Precisión para de Cepillo de Dientes Eléctrico Oral B Paquete de 16 Blanco'
+country: 'es'
+flag: '🇪🇸'
+brand: ''
+buyurl: 'https://www.amazon.es/dp/B08HQGM698/?tag=tolees-21'
+descuento: '9.79'
+average: '9.7269387755102255'
+---
+
+En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
+
+[![{{< param prodname >}}]({{< param image >}})]({{< param buyurl >}})
+
+🔎:
+
+
+[🛒 Aquí!!!]({{< param buyurl >}})
+{{<world>}}B08HQGM698{{</world>}}
